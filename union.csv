@@ -1,0 +1,4567 @@
+﻿id,name,name_bn,upazila_id
+1,Bamorta,বেমরতা,1
+2,Baruipara,বারুইপাড়া,1
+3,Bishnapur,বিষ্ণুপুর,1
+4,Dema,ডেমা,1
+5,Gota Para,গোটাপাড়া,1
+6,Jatharapur,যাত্রাপুর,1
+7,Kara Para,কাড়াপাড়া,1
+8,Khanpur,খানপুর,1
+9,Rakhalgachi,,1
+10,Shaitgomboj,ষাটগুম্বজ,1
+11,Bara Baria,বড়বাড়িয়া,2
+12,Char Baniari,চরবানিয়ারী,2
+13,Chitalmari,চিতলমারী,2
+14,Hizla,হিজলা,2
+15,Kalatala,কলাতলা,2
+16,Santoshpur,সন্তোষপুর,2
+17,Shibpur,শিবপুর,2
+18,Bahirdia Mansa,বাহিরদিয়া-মানসা,3
+19,Betaga,বেতাগা,3
+20,Fakirhat,ফকিরহাট,3
+21,Lakhpur,লখপুর,3
+22,Mulghar,মূলঘর,3
+23,Naldha Maubhog,নলধা-মৌভোগ,3
+24,Piljanga,পিলজংগ,3
+25,Subhadia,শুভদিয়া,3
+26,Badhal,বাধাল,4
+27,Dhopakhali,ধোপাখালী,4
+28,Gojalia,গজালিয়া,4
+29,Gopalpur,গোপালপুর,4
+30,Kachua,কচুয়া,4
+31,Maghia,মঘিয়া,4
+32,Rari Para,রাড়ীপাড়া,4
+33,Atjuri,আটজুড়ী,5
+34,Chunkhola,চুনখোলা,5
+35,Gangni,গাংনী,5
+36,Gaola,গাওলা,5
+37,Kodalia,কোদালিয়া,5
+38,Kulia,কুলিয়া,5
+39,Udaypur,উদয়পুর,5
+40,Burirdanga,বুড়িরডাঙ্গা,6
+41,Chandpi,চাঁদপাই,6
+42,Chila,চিলা,6
+43,Mithakhali,মিঠাখালী,6
+44,Sundarban,সুন্দরবন,6
+45,Suniltala,সোনাইলতলা,6
+46,Baharbunia,বহরবুনিয়া,7
+47,Balaibunia,বলইবুনিয়া,7
+48,Banagram,বনগ্রাম,7
+49,Baraikhali,বারইখালী,7
+50,Chingrakhali,চিংড়াখালী,7
+51,Daibagnyahati,দৈবজ্ঞহাটি,7
+52,Hogla Pasha,হোগলাপাশা,7
+53,Hoglabunia,হোগলাবুনিয়া,7
+54,Jiudhara,জিউধরা,7
+55,Khuolia,খাউলিয়া,7
+56,Morrelganj,মোড়েলগঞ্জ,7
+57,Nishanbaria,নিশানবাড়িয়া,7
+58,Panchakaran,পঞ্চকরণ,7
+59,Putikhali,পুটিখালী,7
+60,Ramchandrapur,রামচন্দ্রপুর,7
+61,Teligati,তেলিগাতী,7
+62,Baintala,বাইনতলা,8
+63,Bastoli,বাঁশতলী,8
+64,Bhojpatia,ভোজপাতিয়া,8
+65,Gaurambha,গৌরম্ভা,8
+66,Hurka,হুড়কা,8
+67,Malliker Ber,মল্লিকেরবেড়,8
+68,Perikhali,পেড়িখালী,8
+69,Rajnagar,রাজনগর,8
+70,Rampal,রামপাল,8
+71,Ujalkur,উজলকুড়,8
+72,Dhansagar,ধানসাগর,9
+73,Khontakata,খোন্তাকাটা,9
+74,Rayenda,রায়েন্দা,9
+75,Southkhali,সাউথখালী,9
+76,Alikadam,আলীকদম সদর,10
+77,Chokhyong,চৈক্ষ্যং,10
+78,Kurukpata,কুরকপাতা,10
+79,Nayapara,নয়াপাড়া,10
+80,Bandarban,বান্দরবান সদর,11
+81,Jamchari,জামছড়ি,11
+82,Kuhalong,কুহালং,11
+83,Rajbila,রাজবিলা,11
+84,Suwalok,সুয়ালক,11
+85,Tankabati,টংকাবতী,11
+86,Aziznagar,আজিজনগর,12
+87,Faitang,ফাইতং,12
+88,Fasiakhali,ফাসিয়াখালী,12
+89,Gajalia,গজালিয়া,12
+90,Lama,লামা সদর,12
+91,Rupushipara,রূপসীপাড়া,12
+92,Sarai,সরই,12
+93,Baishari,বাইশারী,13
+94,Duwchari,দোছড়ি,13
+95,Ghumdum,ঘুমধুম,13
+96,Naikhyongcharisadar,নাইক্ষ্যংছড়ি সদর,13
+97,Sonaychari,সোনাইছড়ি,13
+98,Alikhong,আলেক্ষ্যং,14
+99,Nawapotong,নোয়াপতং,14
+100,Rowangchhari,রোয়াংছড়ি সদর,14
+101,Tarachha,তারাছা,14
+102,Galanggya,গ্যালেংগ্যা,15
+103,Paindu,পাইন্দু,15
+104,Ramakreprangsa,রেমাক্রীপ্রাংসা,15
+105,Ruma,রুমা সদর,15
+106,Balipara,বলিপাড়া,16
+107,Remakry,রেমাক্রী,16
+108,Thanchi,থানচি সদর,16
+109,Tindu,তিন্দু,16
+110,Amtali,আমতলী,17
+111,Arpangashia,আড়পাঙ্গাশিয়া,17
+112,Atharagashia,আঠারগাছিয়া,17
+113,Chowra,চাওড়া,17
+114,Gulisakhali,গুলিশাখালী,17
+115,Haldia,হলদিয়া,17
+116,Kukua,কুকুয়া,17
+117,Bamna,বামনা,18
+118,Bukabunia,বুকাবুনিয়া,18
+119,Dauatala,ডৌয়াতলা,18
+120,Ramna,রামনা,18
+121,Ayla Patakata,আয়লা পাতাকাটা,19
+122,Badarkhali,বদরখালী,19
+123,Barguna,বরগুনা,19
+124,Burirchor,বুড়িরচর,19
+125,Dhalua,ঢলুয়া,19
+126,Gaurichanna,গৌরিচন্না,19
+127,Keorabunia,কেওড়াবুনিয়া,19
+128,M.Baliatali,এম. বালিয়াতলী,19
+129,Naltona,নলটোনা,19
+130,Phuljhury,ফুলঝুড়ি,19
+131,Betagi,বেতাগী,20
+132,Bibichini,বিবিচিনি,20
+133,Bura Mazumdar,বুড়ামজুমদার,20
+134,Hosnabad,হোসনাবাদ,20
+135,Kazirabad,কাজীরাবাদ,20
+136,Mokamia,মোকামিয়া,20
+137,Sarishamuri,সরিষামুড়ী,20
+138,Char Duani,চরদুয়ানী,21
+139,Kakchira,কাকচিঢ়া,21
+140,Kalmegha,কালমেঘা,21
+141,Kanthaltali,কাঠালতলী,21
+142,Nachna Para,নাচনাপাড়া,21
+143,Patharghata,পাথরঘাটা,21
+144,Raihanpur,রায়হানপুর,21
+145,Barabagi,বড়বগি,22
+146,Chhota Bagi,ছোটবগি,22
+147,Karaibaria,কড়ইবাড়ীয়া,22
+148,Nishanbaria,নিশানবাড়ীয়া,22
+149,Poncha Koralia,পচাকোড়ালিয়া,22
+150,Sarikkhali,শারিকখালি,22
+151,Sonakata,সোনাকাটা,22
+152,Bagdha,বাগধা,23
+153,Bakal,বাকাল,23
+154,Gaila,গৈলা,23
+155,Rajiher,রাজিহার,23
+156,Ratnapur,রত্নপুর,23
+157,Chandpasha,চাঁদপাশা,24
+158,Dehergati,দেহেরগতি,24
+159,Jahangir Nagar(Agarpur),জাহাঙ্গীর নগর,24
+160,Kedarpur,কেদারপুর,24
+161,Madhab Pasha,মাধবপাশা,24
+162,Rahmatpur,রহমতপুর,24
+163,Bhar Pasha,ভরপাশা,25
+164,Char Amaddi,চরামদ্দি,25
+165,Charadi,চরাদি,25
+166,Darial,দাড়িয়াল,25
+167,Dudhal,দুধল,25
+168,Durga Pasha,দুর্গাপাশা,25
+169,Faridpur,ফরিদপুর,25
+170,Garuria,গারুরিয়া,25
+171,Kabai,কবাই,25
+172,Kalaskati,কলসকাঠী,25
+173,Nalua,নলুয়া,25
+174,Niamati,নিয়ামতি,25
+175,Padri Shibpur,পাদ্রিশিবপুর,25
+176,Rangasree,রঙ্গশ্রী,25
+177,Baisari,বাইশারী,26
+178,Banaripara,বানারীপাড়া,26
+179,Bisarkandi,বিশারকান্দি,26
+180,Chakhar,চাখার,26
+181,Iluhar,ইলুহার,26
+182,Saidkati,সৈয়দকাঠী,26
+183,Salia Bakpur,সলিয়াবাকপুর,26
+184,Udaykati,উদয়কাঠী,26
+185,Chandpura,চাঁদপুরা,27
+186,Chandra Mohan,চন্দ্রমোহন,27
+187,Char Baria,চরবাড়িয়া,27
+188,Char Kowa,চরকাউয়া,27
+189,Char Monai,চরমোনাই,27
+190,Jagua,জাগুয়া,27
+191,Kashipur,কাশীপুর,27
+192,Roy Pasha Karapur,রায়পাশা কড়াপুর,27
+193,Shayestabad,সায়েস্তাবাদ,27
+194,Tungibaria,টুঙ্গীবাড়িয়া,27
+195,Barthi,বার্থী,28
+196,Batajore,বাটাজোর,28
+197,Chandshi,চাঁদশী,28
+198,Khanjapur,খাঞ্জাপুর,28
+199,Mahilara,মাহিলারা,28
+200,Nalchira,নলচিড়া,28
+201,Sarikal,সরিকল,28
+202,Bara Jalia,বড়জালিয়া,29
+203,Dhulkhola,ধুলখোলা,29
+204,Guabaria,গুয়াবাড়িয়া,29
+205,Harinathpur,হরিনাথপুর,29
+206,Hizla,হিজলা গৌরাব্দি,29
+207,Memania,মেমানিয়া,29
+208,Alimabad,আলিমাবাদ,30
+209,Andhar Manik,আন্দারমানিক,30
+210,Bhasan Char,ভাষানচর,30
+211,Bidyanandapur,বিদ্যানন্দনপুর,30
+212,Chandpur,চানপুর,30
+213,Char Ekkaria,চরএককরিয়া,30
+214,Char Gopalpur,চরগোপালপুর,30
+215,Dari Char Khajuria,দড়িরচর খাজুরিয়া,30
+216,Gobindapur,গোবিন্দপুর,30
+217,Jangalia,জাঙ্গালিয়া,30
+218,Joynagar,জয়নগর,30
+219,Lata,লতা,30
+220,Mehendiganj,মেহেন্দিগঞ্জ,30
+221,Ulania,উত্তর উলানিয়া,30
+222,দক্ষিণ উলানিয়া ইউনিয়ন,দক্ষিণ উলানিয়া,30
+223,শ্রীপুর ইউনিয়ন,শ্রীপুর,30
+224,Batamara,বাটামারা,31
+225,Char Kalekhan,চরকালেখা,31
+226,Gachhua,গাছুয়া,31
+227,Kazir Char,কাজিরচর,31
+228,Muladi,মুলাদী,31
+229,Nazirpur,নাজিরপুর,31
+230,Safipur,সফিপুর,31
+231,Bamrail,বামরাইল,32
+232,Borakotta,বরাকোঠা,32
+233,Guthia,গুঠিয়া,32
+234,Harta,হারতা,32
+235,Jalla,জল্লা,32
+236,Otra,ওটরা,32
+237,Satla,সাতলা,32
+238,Shikarpur,শিকারপুর উজিরপুর,32
+239,Sholak,শোলক,32
+240,Alinagar,আলীনগর,33
+241,Bapta,বাপ্তা,33
+242,Bhelu Miah,ভেলুমিয়া,33
+243,Chorsamaia,চরসামাইয়া,33
+244,Dakshin Dighaldi,দক্ষিণ দিঘলদী,33
+245,Dhonia,ধনিয়া,33
+246,Illisha,ইলিশা,33
+247,Kachia,কাচিয়া,33
+248,Paschim Ilisha,পশ্চিম ইলিশা,33
+249,Rajapur,রাজাপুর,33
+250,Sibpur,শিবপুর,33
+251,Uttar Dighaldi,উত্তর দিঘলদী,33
+252,Veduria,ভেদুরিয়া,33
+253,Bara Manika,বড় মানিকা,34
+254,Deula,দেউলা,34
+255,Gangapur,গংগাপুর,34
+256,Hassan Nagar,হাসাননগর,34
+257,Kachia,কাচিয়া,34
+258,Kutba,কুতুবা,34
+259,Pakshia,পক্ষিয়া,34
+260,Sachra,সাচড়া,34
+261,Tabgi,টবগী,34
+262,Abdullahpur,আবদুল্লাহ,35
+263,Abubakarpur,আবুবকরপুর,35
+264,Ahmedpur,আহম্মদপুর,35
+265,Aminabad,আমিনাবাদ,35
+266,Aslampur,আছলামপুর,35
+267,Awajpur,আওয়াজপুর,35
+268,Charkolmi,চরকলমী,35
+269,Charmadraj,চরমাদ্রাজ,35
+270,Charmanika,চরমানিকা,35
+271,Dalchar,ঢালচর,35
+272,Hazarigonj,হাজারীগঞ্জ,35
+273,Jahanpur,জাহানপুর,35
+274,Kukrimukri,কুকরীমূকরী,35
+275,Mujibnagar,মুজিব নগর,35
+276,Nazrulnagar,নজরুল নগর,35
+277,Nilkomol,নীলকমল,35
+278,Nurabad,নুরাবাদ,35
+279,Osmangonj,ওসমানগঞ্জ,35
+280,Rasulpur,রসুলপুর,35
+281,Zinnagor,জিন্নাগড়,35
+282,Char Khalifa,চর খলিফা,36
+283,Char Pata,চরপাতা,36
+284,Dakshin Joynagar,দক্ষিন জয়নগর,36
+285,Hazipur,হাজীপুর,36
+286,Madanpur,মদনপুর,36
+287,Medua,মেদুয়া,36
+288,Saidpur,সৈয়দপুর,36
+289,Uttar Joynagar,উত্তর জয়নগর,36
+290,Vhovanipur,ভবানীপুর,36
+291,Badarpur,বদরপুর,37
+292,Char Bhuta,চরভূতা,37
+293,Dholigournagar,ধলীগৌর নগর,37
+294,Farazganj,ফরাজগঞ্জ,37
+295,Kalma,কালমা,37
+296,Lalmohan,লালমোহন,37
+297,Lord Hardinje,লর্ড হার্ডিঞ্জ,37
+298,Paschim Char Umed,পশ্চিম চর উমেদ,37
+299,Ramagonj,রমাগঞ্জ,37
+300,Hazirhat,হাজীর হাট,38
+301,Manpura,মনপুরা,38
+302,Sakuchianorth,সাকুচিয়া উত্তর,38
+303,Sakuchiasouth,সাকুচিয়া দক্ষিন,38
+304,Bara Malancha,বড় মলংচড়া,39
+305,Chadpur,চাঁদপুর,39
+306,Chanchra,চাচঁড়া,39
+307,Shambhupur,শম্ভুপুর,39
+308,Sonapur,সোনাপুর,39
+309,Adam Dighi,আদমদিঘি,40
+310,Champapur,চাঁপাপুর,40
+311,Chhatiangram,ছাতিয়ানগ্রাম,40
+312,Kundagram,কুন্দগ্রাম,40
+313,Nasaratpur,নশরতপুর,40
+314,Shantahar,সান্তাহার,40
+315,Erulia,এরুলিয়া,41
+316,Fapore,ফাঁপোর,41
+317,Gokul,গোকুল,41
+318,Lahiri Para,লাহিড়ীপাড়া,41
+319,Namuja,নামুজা,41
+320,Nishindara,নিশিন্দারা,41
+321,Noongola,নুনগোলা,41
+322,Rajapur,রাজাপুর,41
+323,Sekherkola,শেখেরকোলা,41
+324,Shabgram,সাবগ্রাম,41
+325,Shakharia,শাখারিয়া,41
+326,Bhandarbari,ভান্ডারবাড়ী,42
+327,Chikashi,চিকাশী,42
+328,Chowkibari,চৌকিবাড়ী,42
+329,Dhunatsadar,ধুনট সদর,42
+330,Elangi,এলাঙ্গী,42
+331,Gopalnagar,গোপালনগর,42
+332,Gossainbari,গোসাইবাড়ী,42
+333,Kaler Para,কালেরপাড়া,42
+334,Mothurapur,মথুরাপুর,42
+335,Nimgachi,নিমগাছি,42
+336,Chamrul,চামরুল,43
+337,Dupchanchia,দুপচাঁচিয়া,43
+338,Gobindapur,গোবিন্দপুর,43
+339,Gunahar,গুনাহার,43
+340,Talora,তালোড়া,43
+341,Zianagar,জিয়ানগর,43
+342,Balia Dighi,বালিয়া দিঘী,44
+343,Dakshinpara,দক্ষিণপাড়া,44
+344,Durgahata,দুর্গাহাটা,44
+345,Gabtali,গাবতলি,44
+346,Kagail,কাগইল,44
+347,Mahishaban,মহিষাবান,44
+348,Naruamala,নাড়ুয়ামালা,44
+349,Nasipur,নশিপুর,44
+350,Nepaltali,নেপালতলী,44
+351,Rameshwarpur,রামেশ্বরপুর,44
+352,Sonarai,সোনারায়,44
+353,Sukhanpukur,সুখানপুকুর,44
+354,Bir Kedar,বীরকেদার,45
+355,Durgapur,দুর্গাপুর,45
+356,Jamgaon,জামগ্রাম,45
+357,Kahaloo,কাহালু,45
+358,Kalai Majh Para,কালাই,45
+359,Malancha,মালঞ্চা,45
+360,Murail,মুরইল,45
+361,Narahatta,নারহট্ট,45
+362,Paikar,পাইকড়,45
+363,Bhatgram,ভাটগ্রাম,46
+364,Bhatra,ভাটরা,46
+365,Burail,বুড়ইল,46
+366,Nandigram,নন্দিগ্রাম,46
+367,Thalta Majhgram,থালতা মাঝগ্রাম,46
+368,Bhelabari,ভেলাবাড়ী,47
+369,Bohail,বোহাইল,47
+370,Chaluabari,চালুয়াবাড়ী,47
+371,Chandan Baisha,চন্দনবাইশা,47
+372,Hat Sherpur,হাটশেরপুর,47
+373,Hatfulbari,হাটফুলবাড়ী,47
+374,Kamalpur,কামালপুর,47
+375,Karnibari,কর্ণিবাড়ী,47
+376,Kazla,কাজলা,47
+377,Kutubpur,কুতুবপুর,47
+378,Narchi,নারচী,47
+379,Sariakandi,সারিয়াকান্দি সদর,47
+380,Amrul,আমরুল,48
+381,Aria Bazar,আড়িয়া,48
+382,Asekpur,আশেকপুর,48
+383,Chopinagar,চোপিনগর,48
+384,Gohail,গোহাইল,48
+385,Kharna,খরনা,48
+386,Khotta Para,খোট্টাপাড়া,48
+387,Madla,মাদলা,48
+388,Majhira,মাঝিড়া,48
+389,Bhabanipur,ভবানীপুর,49
+390,Bishalpur,বিশালপুর,49
+391,Garidaha,গাড়িদহ,49
+392,Khamarkandi,খামারকান্দি,49
+393,Khanpur,খানপুর,49
+394,Kusumbi,কুসুম্বী,49
+395,Mirzapur,মির্জাপুর,49
+396,Shahbondegi,শাহবন্দেগী,49
+397,Shimabari,সীমাবাড়ি,49
+398,Sughat,সুঘাট,49
+399,Atmul,আটমূল,50
+400,Bihar,বিহার,50
+401,Buriganj,বুড়িগঞ্জ,50
+402,Kichok,কিচক,50
+403,Majhihatta,মাঝিহট্ট,50
+404,Pirob,পিরব,50
+405,Roynagar,রায়নগর,50
+406,Balua,বালুয়া,51
+407,Digdair,দিগদাইড়,51
+408,Jorgachha,জোড়গাছা,51
+409,Madhupur,মধুপুর,51
+410,Pakulla,পাকুল্ল্যা,51
+411,Sonatala,সোনাতলা,51
+412,Tekani Chukaina,তেকানী চুকাইনগর,51
+413,Akhauran,আখাউড়া (উঃ),52
+414,Akhauras,আখাউড়া (দঃ),52
+415,Dharkhar,ধরখার,52
+416,Mogra,মোগড়া,52
+417,Monionda,মনিয়ন্দ,52
+418,Araisidha,আড়াইসিধা,53
+419,Ashugang,আশুগঞ্জ সদর,53
+420,Char Chartala,চরচারতলা,53
+421,Durgapur,দুর্গাপুর,53
+422,Lalpur,লালপুর,53
+423,Sarifpur,শরীফপুর,53
+424,Talshaharw,তালশহর(পঃ),53
+425,Tarua,তারুয়া,53
+426,Ayubpur,আইয়ুবপুর,54
+427,Banchharampur,বাঞ্ছারামপুর,54
+428,Dariadaulat,দরিয়াদৌলত,54
+429,Darikandi,দড়িকান্দি,54
+430,Fardabad,ফরদাবাদ,54
+431,Manikpur,মানিকপুর,54
+432,Pahariakandi,পাহাড়িয়া কান্দি,54
+433,Rupasdi,রুপসদী,54
+434,Saifullakandi,ছয়ফুল্লাকান্দি,54
+435,Salimabad,ছলিমাবাদ,54
+436,Sonarampur,সোনারামপুর,54
+437,Tezkhali,তেজখালী,54
+438,Ujan Char,উজানচর,54
+439,Bhudanty,বুধন্তি,55
+440,Bishnupur,বিষ্ণুপুর,55
+441,Champaknagar,চম্পকনগর,55
+442,Chandura,চান্দুরা,55
+443,Charislampur,চর-ইসলামপুর,55
+444,Dakshin Singerbil,সিংগারবিল,55
+445,Harashpur,হরষপুর,55
+446,Paharpur,পাহাড়পুর,55
+447,Pattan,পত্তন,55
+448,Uttar Ichhapur,ইছাপুরা,55
+449,Basudeb,বাসুদেব,56
+450,Budhal,বুধল,56
+451,Machhihata,মাছিহাতা,56
+452,Majlishpur,মজলিশপুর,56
+453,Natain,নাটাই (উঃ),56
+454,Natais,নাটাই (দঃ),56
+455,Purba Talsahar,তালশহর,56
+456,Ramrail,রামরাইল,56
+457,Sadekpur,সাদেকপুর,56
+458,Shuhilpur,সুহিলপুর (দঃ),56
+459,Sultanpur,সুলতানপুর,56
+460,Badair,বাদৈর,57
+461,Bayek,বায়েক,57
+462,Binauti,বিনাউটি,57
+463,Gopinathpur,গোপীনাথপুর,57
+464,Kasbaw,কসবা(পঃ),57
+465,Kayempur,কাইমপুর,57
+466,Kherera,খাড়েরা,57
+467,Kuti,কুটি,57
+468,Mehari,মেহারী,57
+469,Mulgram,মূলগ্রাম,57
+470,Barail,বড়াইল,58
+471,Barikandi,বড়িকান্দি,58
+472,Biddyakut,বিদ্যাকুট,58
+473,Birgaon,বীরগাঁও,58
+474,Bitghar (Tiara),বিটঘর,58
+475,Ibrahimpur,ইব্রাহিমপুর,58
+476,Junedpur,জিনোদপুর,58
+477,Kaitalan,কাইতলা (উঃ),58
+478,Kaitalas,কাইতলা (দঃ),58
+479,Krishnanagar,কৃষ্ণনগর,58
+480,Laur Fatehpur,লাউরফতেপুর,58
+481,Nabinagarw,নবীনগর(পশ্চিম),58
+482,Natghar,নাটঘর,58
+483,Paschim Nabinagar,নবীনগর (পূর্ব),58
+484,Rasullabad,রসুল্লাবাদ,58
+485,Ratanpur,রতনপুর,58
+486,Salimganj,ছলিমগঞ্জ,58
+487,Satmura,সাতমোড়া,58
+488,Shibpur,শিবপুর,58
+489,Shyamgram,শ্যামগ্রাম,58
+490,Sreerampur,শ্রীরামপুর,58
+491,Bolakot,ভলাকুট,59
+492,Burishwar,বুড়িশ্বর,59
+493,Chapartala,চাপৈরতলা,59
+494,Chatalpar,চাতলপাড়,59
+495,Dhar Mandal,ধরমন্ডল,59
+496,Fandauk,ফান্দাউক,59
+497,Goalnagar,গোয়ালনগর,59
+498,Gokarna,গোকর্ণ,59
+499,Guniak,গুনিয়াউক,59
+500,Haripur,হরিপুর,59
+501,Kunda,কুন্ডা,59
+502,Nasirnagar,নাসিরনগর,59
+503,Purbabagh,পূর্বভাগ,59
+504,Aruail,অরুয়াইল,60
+505,Chunta,চুন্টা,60
+506,Kalikachchha,কালীকচ্ছ,60
+507,Noagaon,নোয়াগাঁও,60
+508,Pak Shimul,পাকশিমুল,60
+509,Sarail,সরাইল সদর,60
+510,Shahbazpur,শাহবাজপুর,60
+511,Shahjadapur,শাহজাদাপুর,60
+512,Uttar Panisar,পানিশ্বর,60
+513,Ashikati,আশিকাটি,61
+514,Baghadi,বাগাদী,61
+515,Balia,বালিয়া,61
+516,Bishnapur,বিষ্ণপুর,61
+517,Chandra,চান্দ্রা,61
+518,Hanar Char,হানারচর,61
+519,Ibrahimpur,ইব্রাহীমপুর,61
+520,Kalyanpur,কল্যাণপুর,61
+521,Laxmipurmodel,লক্ষীপুর মডেল,61
+522,Maishadi,মৈশাদী,61
+523,Rajrajeshwar,রাজরাজেশ্বর,61
+524,Rampur,রামপুর,61
+525,Shah Mahmudpur,শাহ্ মাহমুদপুর,61
+526,Tarpur Chandi,তরপুচন্ডী,61
+527,Balithubaeast,বালিথুবা পূর্ব,62
+528,Balithubawest,বালিথুবা পশ্চিম,62
+529,Chardukhiaeast,চরদুখিয়া পূর্ব,62
+530,Chardukhiawest,চরদুঃখিয়া পশ্চিম,62
+531,Faridgonjsouth,ফরিদ্গঞ্জ দক্ষিণ,62
+532,Gobindapurnorth,গোবিন্দপুর উত্তর,62
+533,Gobindapursouth,গোবিন্দপুর দক্ষিণ,62
+534,Guptieast,গুপ্টি পূর্ব,62
+535,Guptiwest,গুপ্টি পশ্চিম,62
+536,Paikparanorth,পাইকপাড়া উত্তর,62
+537,Paikparasouth,পাইকপাড়া দক্ষিণ,62
+538,Rupshanorth,রুপসা উত্তর,62
+539,Rupshasouth,রুপসা দক্ষিণ,62
+540,Subidpureast,সুবিদপুর পূর্ব,62
+541,Subidpurwest,সুবিদপুর পশ্চিম,62
+542,Algidurgapurnorth,আলগী দুর্গাপুর,63
+543,Algidurgapursouth,আলগী দুর্গাপুরদক্ষিণ,63
+544,Char Bhairabi,চরভৈরবী,63
+545,Gazipur,গাজীপুর,63
+546,Haim Char,হাইমচর,63
+547,Nilkamal,নীলকমল,63
+548,Bakila,বাকিলা,64
+549,Dadosh,দ্বাদশ গ্রাম,64
+550,Dakshin Gandharbapur,গন্ধর্ব্যপুর দক্ষিণ,64
+551,Dakshin Kalocho,কালচোঁ দক্ষিণ,64
+552,Hajiganj,হাজীগঞ্জ সদর,64
+553,Hatila Purba,হাটিলা পূর্ব,64
+554,Pachim Hatila,হাটিলা পশ্চিম,64
+555,Paschim Barkul,বড়কুল পশ্চিম,64
+556,Purba Barkul,বড়কুল পূর্ব,64
+557,Uttar Gandharabpur,গন্ধর্ব্যপুর উত্তর,64
+558,Uttar Kalocho,কালচোঁ উত্তর,64
+559,Uttar Rajargaon,রাজারগাঁও উত্তর,64
+560,Ashrafpur,আসরাফপুর,65
+561,Bitara,বিতারা,65
+562,Gohatnorth,গোহাট উত্তর,65
+563,Gohatsouth,গোহাট দক্ষিণ,65
+564,Kachuanorth,কচুয়া উত্তর,65
+565,Kachuasouth,কচুয়া দক্ষিণ,65
+566,Kadla,কাদলা,65
+567,Koroia,কড়ইয়া,65
+568,Palakhal Model,পালাখাল মডেল,65
+569,Pathair,পাথৈর,65
+570,Purba Sahadebpur,সহদেবপুর পশ্চিম,65
+571,Sachar,সাচার,65
+572,Dakhsin Nayergaon,নায়েরগাঁও দক্ষিন,66
+573,Dakshin Upadi,উপাদী দক্ষিণ,66
+574,Khadergaon,খাদেরগাঁও,66
+575,Uttar Nayergaon,নায়েরগাঁও উত্তর,66
+576,Uttar Upadi,উপাদী উত্তর,66
+577,Banganbari,বাগানবাড়ী,67
+578,Durgapur,দূর্গাপুর,67
+579,Eastfatehpur,ফতেহপুর (পূর্ব),67
+580,Eklaspur,এখলাছপুর,67
+581,Farajikandi,ফরাজীকান্দি,67
+582,Gajra,গজরা,67
+583,Islamabad,ইসলামাবাদ,67
+584,Jahirabad,জহিরাবাদ,67
+585,Kalakanda,কালাকান্দা,67
+586,Mohanpur,মোহনপুর,67
+587,Sadullapur,সাদুল্ল্যাপুর,67
+588,Satnal,ষাটনল,67
+589,Sultanabad,সুলতানাবাদ,67
+590,Westfatehpur,ফতেহপুর (পশ্চিম),67
+591,Chitoshieast,চিতোষী পূর্ব,68
+592,Chitoshiwest,চিতোষী পশ্চিম,68
+593,Mehernorth,মেহের উত্তর,68
+594,Mehersouth,মেহের দক্ষিণ,68
+595,Raysreenorth,রায়শ্রী উত্তর,68
+596,Raysreesouth,রায়শ্রী দক্ষিন,68
+597,Suchiparanorth,সুচিপাড়া উত্তর,68
+598,Suchiparasouth,সুচিপাড়া দক্ষিণ,68
+599,Tamtanorth,টামটা উত্তর,68
+600,Tamtasouth,টামটা দক্ষিণ,68
+601,Bholahat,ভোলাহাট,69
+602,Daldali,দলদলী,69
+603,Gohalbari,গোহালবাড়ী,69
+604,Jambaria,জামবাড়িয়া,69
+605,Alatuli,আলাতুলী,70
+606,Balidanga,বালিয়াডাঙ্গা,70
+607,Baragharia,বারঘরিয়া,70
+608,Char Bagdanga,চরবাগডাঙ্গা,70
+609,Charaunupnagar,চরঅনুপনগর,70
+610,Debinagar,দেবীনগর,70
+611,Gobratala,গোবরাতলা,70
+612,Islampur,ইসলামপুর,70
+613,Jhilim,ঝিলিম,70
+614,Maharajpur,মহারাজপুর,70
+615,Narayanpur,নারায়নপুর,70
+616,Ranihati,রানীহাটি,70
+617,Shahjahanpur,শাহজাহানপুর,70
+618,Sundarpur,সুন্দরপুর,70
+619,Alinagar,আলীনগর,71
+620,Bangabari,বাঙ্গাবাড়ী,71
+621,Boalia,বোয়ালিয়া,71
+622,Chowdala,চৌডালা,71
+623,Gomastapur,গোমস্তাপুর,71
+624,Parbatipur,পার্বতীপুর,71
+625,Radhanagar,রাধানগর,71
+626,Rohanpur,রহনপুর,71
+627,Fatehpur,ফতেপুর,72
+628,Kasba,কসবা,72
+629,Nachole,নাচোল,72
+630,Nizampur,নেজামপুর,72
+631,Binodpur,বিনোদপুর,73
+632,Chak Kirti,চককির্তী,73
+633,Chhatrajitpur,ছত্রাজিতপুর,73
+634,Daipukuria,দাইপুকুরিয়া,73
+635,Dhainagar,ধাইনগর,73
+636,Durlovpur,দুর্লভপুর,73
+637,Ghorapakhia,ঘোড়াপাখিয়া,73
+638,Kansat,কানসাট,73
+639,Mobarakpur,মোবারকপুর,73
+640,Monakasha,মনাকষা,73
+641,Noyalavanga,নয়ালাভাঙ্গা,73
+642,Panka,পাঁকা,73
+643,Shahabajpur,শাহাবাজপুর,73
+644,Shyampur,শ্যামপুর,73
+645,Ujirpur,উজিরপুর,73
+646,Anowara,আনোয়ারা,74
+647,Anwara,আনোয়ারা,74
+648,Barakhain,বারখাইন,74
+649,Barasat,বারশত,74
+650,Barumchara,বরুমচড়া,74
+651,Battali,বটতলী,74
+652,Boirag,বৈরাগ,74
+653,Chatari,চাতরী,74
+654,Haildhar,হাইলধর,74
+655,Juidandi,জুঁইদন্ডী,74
+656,Paraikora,পরৈকোড়া,74
+657,Baharchhara,বাহারছড়া,75
+658,Bailchhari,বৈলছড়ি,75
+659,Chambal,চাম্বল,75
+660,Chhanua,ছনুয়া,75
+661,Gandamara,গন্ডামারা,75
+662,Kalipur,কালীপুর,75
+663,Katharia,কাথরিয়া,75
+664,Khankhanabad,খানখানাবাদ,75
+665,Puichhari,পুঁইছড়ি,75
+666,Pukuria,পুকুরিয়া,75
+667,Sadhanpur,সাধনপুর,75
+668,Saral,সরল,75
+669,Sekherkhil,শেখেরখীল,75
+670,Silkup,শীলকুপ,75
+671,Ahla Karaldanga,আহল্লা করলডেঙ্গা,76
+672,Amuchia,আমুচিয়া,76
+673,Charandwip,চরনদ্বীপ,76
+674,Kandhurkhil,কধুরখীল,76
+675,Paschim Gomdandi,পশ্চিম গোমদন্ডী,76
+676,Popadia,পোপাদিয়া,76
+677,Sakpura,শাকপুরা,76
+678,Saroatali,সারোয়াতলী,76
+679,Sreepur Kharandwip,শ্রীপুর-খরণ্দ্বীপ,76
+680,Bailtali,বৈলতলী,77
+681,Barama,বরমা,77
+682,Barkal,বরকল,77
+683,Dhopachhari,ধোপাছড়ী,77
+684,Hashimpur,হাশিমপুর,77
+685,Joara,জোয়ারা,77
+686,Kanchanabad,কাঞ্চনাবাদ,77
+687,Satbaria,,77
+688,Abdullapur,আবদুল্লাপুর,78
+689,Baktapur,বক্তপুর,78
+690,Dharmapur,,78
+691,Jafarnagar,জাফতনগর,78
+692,Kanchannagor,কাঞ্চনগর,78
+693,Lelang,লেলাং,78
+694,Nanupur,নানুপুর,78
+695,Paindong,পাইনদং,78
+696,Roushangiri,রোসাংগিরী,78
+697,Samitirhat,সমিতির হাট,78
+698,Sunderpur,সুনদরপুর,78
+699,Burischar,বুড়িশ্চর,79
+700,Chhibatali,ছিপাতলী,79
+701,Chikandandi,চিকনদন্ডী,79
+702,Dakshin Madarsha,দক্ষিন মাদার্শা,79
+703,Dhalai,ধলই,79
+704,Fatehpur,,79
+705,Forhadabad,ফরহাদাবাদ,79
+706,Garduara,গড়দুয়ারা,79
+707,Guman Mardan,গুমান মর্দ্দন,79
+708,Mekhal,মেখল,79
+709,Mirzapur,মির্জাপুর,79
+710,Nangalmora,নাঙ্গলমোড়া,79
+711,Shikarpur,শিকারপুর,79
+712,Uttar Madarsa,উত্তর মাদার্শা,79
+713,Bara Uthan,বড় উঠান,80
+714,Char Lakshya,চরলক্ষ্যা,80
+715,Char Patharghata,চরপাথরঘাটা,80
+716,Juldha,জুলধা,80
+717,Sikalbaha,শিকলবাহা,80
+718,Adhunagar,আধুনগর,81
+719,Amirabad,আমিরাবাদ,81
+720,Barahatia,বড়হাতিয়া,81
+721,Charamba,চরম্বা,81
+722,Chunati,চুনতি,81
+723,Kalauzan,কলাউজান,81
+724,Lohagara,লোহাগাড়া,81
+725,Padua,পদুয়া,81
+726,Putibila,পুটিবিলা,81
+727,Dhum,ধুম,82
+728,Durgapur,দূর্গাপুর,82
+729,Haitkandi,হাইতকান্দি,82
+730,Hinguli,হিংগুলি,82
+731,Ichhakhali,ইছাখালী,82
+732,Karerhat,করেরহাট,82
+733,Katachhara,কাটাছরা,82
+734,Khaiyachhara,খৈয়াছরা,82
+735,Maghadia,মঘাদিয়া,82
+736,Mayani,মায়ানী,82
+737,Mirsharai,মীরসরাই,82
+738,Mithanala,মিঠানালা,82
+739,Osmanpur,ওসমানপুর ইউনিযন,82
+740,Saherkhali,সাহেরখালী,82
+741,Wahedpur,ওয়াহেদপুর,82
+742,Zorwarganj,জোরারগঞ্জ,82
+743,Asia,আশিয়া,83
+744,Baralia,বরলিয়া,83
+745,Bhatikhain,ভাটিখাইন,83
+746,Chanhara,ছনহরা,83
+747,Dakhin D.Bhurshi,দক্ষিণ ভূর্ষি,83
+748,Dhalghat,ধলঘাট,83
+749,Habilas Dwip,হাবিলাসদ্বীপ,83
+750,Haidgaon,হাইদগাঁও,83
+751,Janglukhain,জঙ্গলখাইন,83
+752,Jiri,জিরি,83
+753,Kachuai,কাচুয়াই,83
+754,Kasiais,কাশিয়াইশ,83
+755,Kelishahar,কেলিশহর,83
+756,Kharana,খরনা,83
+757,Kolagaon,কোলাগাঁও,83
+758,Kusumpura,কুসুমপুরা,83
+759,Sobhandandi,শোভনদন্ডী,83
+760,Betagi,বেতাগী,84
+761,Chandraghona Kadamtali,চন্দ্রঘোনা,84
+762,Hosnabad,হোছনাবাদ,84
+763,Islampur,ইসলামপুর,84
+764,Kodala,কোদালা,84
+765,Lalanagar,লালানগর,84
+766,Mariumnagar,মরিয়মনগর,84
+767,Padua,পদুয়া,84
+768,Parua,পারুয়া ইউিনয়ন,84
+769,Pomara,পোমরা,84
+770,Rajanagar,রাজানগর,84
+771,Sarapbhata,সরফভাটা,84
+772,Silok,শিলক,84
+773,Southrajanagar,দক্ষিণ রাজানগর,84
+774,Swanirborrangunia,স্বনির্ভর রাঙ্গুনিয়া,84
+775,Bagoan,বাগোয়ান,85
+776,Binajuri,বিনাজুরী,85
+777,Chikdair,চিকদাইর,85
+778,Dabua,ডাবুয়া,85
+779,Gohira,গহিরা,85
+780,Holdia,হলদিয়া,85
+781,Kodolpur,কদলপূর,85
+782,Noa Para,নোয়াপাড়া,85
+783,Noajishpur,নোয়াজিষপুর,85
+784,Pahartali,পাহাড়তলী,85
+785,Paschim Guzara,পশ্চিম গুজরা,85
+786,Purba Guzara,পূর্ব গুজরা,85
+787,Raozan,রাউজান,85
+788,Urkirchar,উড়কিরচর,85
+789,Amanullah,আমানউল্যা,86
+790,Azimpur,,86
+791,Bauria,বাউরিয়া,86
+792,Gachhua,গাছুয়া,86
+793,Haramia,হারামিয়া,86
+794,Harispur,হরিশপুর,86
+795,Kalapania,কালাপানিয়া,86
+796,Magdhara,মগধরা,86
+797,Maitbhanga,মাইটভাঙ্গা,86
+798,Musapur,মুছাপুর,86
+799,Rahmatpur,রহমতপুর,86
+800,Santoshpur,,86
+801,Sarikait,সারিকাইত,86
+802,Urirchar,উড়িরচর,86
+803,Amilaisi,আমিলাইশ,87
+804,Bazalia,বাজালিয়া,87
+805,Charati,চরতী,87
+806,Dharmapur,ধর্মপুর,87
+807,Dhemsa,ঢেমশা,87
+808,Eochia,এওচিয়া,87
+809,Kaliais,কালিয়াইশ,87
+810,Kanchana,কাঞ্চনা,87
+811,Keochia,কেঁওচিয়া,87
+812,Khagaria,খাগরিয়া,87
+813,Madarsa,মাদার্শা,87
+814,Nalua,নলুয়া,87
+815,Paschim Dhemsa,পশ্চিম ঢেমশা,87
+816,Puranagar,পুরানগড়,87
+817,Sadaha,ছদাহা,87
+818,Satkania,সাতকানিয়া,87
+819,Sonakania,সোনাকানিয়া,87
+820,Banshbaria,বাঁশবাড়ীয়া,88
+821,Barabkunda,বারবকুন্ড,88
+822,Baraiyadhala,বারৈয়াঢালা,88
+823,Bhatiari,ভাটিয়ারী,88
+824,Kumira,কুমিরা,88
+825,Muradpur,মুরাদপুর,88
+826,Salimpur,সালিমপুর,88
+827,Sonaichhari,সোনাইছড়ি,88
+828,Syedpur,সৈয়দপুর,88
+829,Ailhas,আইলহাঁস,89
+830,Baradi,বাড়াদী,89
+831,Belgachhi,বেলগাছি,89
+832,Bhangabaria,ভাংবাড়ীয়া,89
+833,Chitla,চিৎলা,89
+834,Dauki,ডাউকী,89
+835,Gangni,গাংনী,89
+836,Hardi,হারদী,89
+837,Jamjami,জামজামি,89
+838,Jehala,জেহালা,89
+839,Kalidashpur,কালিদাসপুর,89
+840,Khadimpur,খাদিমপুর,89
+841,Khaskara,খাসকররা,89
+842,Kumari,কুমারী,89
+843,Nagdaha,নাগদাহ,89
+844,Alukdia,আলুকদিয়া,90
+845,Begampur,বেগমপুর,90
+846,Goraitupi,গড়াইটুপি,90
+847,Kutubpur,কুতুবপুর,90
+848,Makhaldanga,মাখালডাঙ্গা,90
+849,Mominpur,মোমিনপুর,90
+850,Padmabila,পদ্মবিলা,90
+851,Shankar Chandra,শংকরচন্দ্র,90
+852,Titudaha,তিতুদহ,90
+853,Damurhuda,দামুড়হুদা,91
+854,Hawli,হাওলী,91
+855,Juranpur,জুড়ানপুর,91
+856,Kapasadanga,কার্পাসডাঙ্গা,91
+857,Kurulgachhi,কুড়ালগাছী,91
+858,Natodaha,নতিপোতা,91
+859,Natudah,নাটুদহ,91
+860,Perkrishnapur Madna,পারকৃষ্ণপুর মদনা,91
+861,Andulbaria,আন্দুলবাড়ীয়া,92
+862,Banka,বাঁকা,92
+863,Hasadah,হাসাদাহ,92
+864,Kdk,কেডিকে,92
+865,Monohorpur,মনোহরপুর,92
+866,Raypur,রায়পুর,92
+867,Simanta,সীমান্ত,92
+868,Uthali,উথলী,92
+869,Badarkhali,বদরখালী,93
+870,Bamo Bilchari,বামু বিলছড়ি,93
+871,Baraitali,বড়ইতলী,93
+872,Bheola Manik Char,ভেওলা মানিকচর,93
+873,Chiringa,চিরিঙ্গা,93
+874,Demusia,ঢেমুশিয়া,93
+875,Dulahazara,ডুলাহাজারা,93
+876,Fashiakhali,ফাঁসিয়াখালী,93
+877,Harbang,হারবাঙ্গ,93
+878,Kaiarbil,কৈয়ারবিল,93
+879,Kakhara,কাকারা,93
+880,Khuntakhali,খুটাখালী,93
+881,Konakhali,কোনাখালী,93
+882,Lakhyarchar,লক্ষ্যার চর,93
+883,Paschim Bara Bheola,পশ্চিম বড় ভেওলা,93
+884,Purba Barabheola,পূর্ব বড় ভেওলা,93
+885,Saharbil,শাহারবিল,93
+886,Surajpur Manikpur,সুরজপুর মানিকপুর,93
+887,Chowfaldandi,চৌফলদন্ডী,94
+888,Jhilongjha,ঝিলংঝা,94
+889,Khurushkul,খুরুশকুল,94
+890,Pmkhali,পিএমখালী,94
+891,Varuakhali,ভারুয়াখালী,94
+892,Eidgaon,ঈদগাঁও,95
+893,Islamabad,ইসলামাবাদ,95
+894,Islampur,ইসলামপুর,95
+895,Jalalabad,জালালাবাদ,95
+896,Pokkhali,পোকখালী,95
+897,Ali Akbar Deil,আলি আকবর ডেইল,96
+898,Baraghop,বড়ঘোপ,96
+899,Dakshin Dhurung,দক্ষিণ ধুরুং,96
+900,Kaiyarbil,কৈয়ারবিল,96
+901,Lemsikhali,লেমসিখালী,96
+902,Uttar Dhurung,উত্তর ধুরুং,96
+903,Bara Maheskhali,বড় মহেশখালী,97
+904,Chhotamohes Khali,ছোট মহেশখালী,97
+905,Dhalghata,ধলঘাটা,97
+906,Hoanak,হোয়ানক,97
+907,Kalarmarchhara,কালারমারছড়া,97
+908,Kutubjom,কুতুবজোম,97
+909,Matarbari,মাতারবাড়ী,97
+910,Saflapur,শাপলাপুর,97
+911,Bara Bakia,বড় বাকিয়া,98
+912,Magnama,মগনামা,98
+913,Pekua,পেকুয়া,98
+914,Rajakhali,রাজাখালী,98
+915,Shilkhali,শীলখালী,98
+916,Taitong,টইটং,98
+917,Ujantia,উজানটিয়া,98
+918,Chakmarkul,চাকমারকুল,99
+919,Dakkhinmithachhari,দক্ষিণ মিঠাছড়ি,99
+920,Eidghar,ঈদগড়,99
+921,Fotekharkul,ফতেখাঁরকুল,99
+922,Garjoniya,গর্জনিয়া,99
+923,Jouarianala,জোয়ারিয়া নালা,99
+924,Kacchapia,কচ্ছপিয়া,99
+925,Kauwarkhop,কাউয়ারখোপ,99
+926,Khuniapalong,খুনিয়াপালং,99
+927,Rajarkul,রাজারকুল,99
+928,Rashid Nagar,রশীদনগর,99
+929,Baharchara,বাহারছড়া,100
+930,Nhilla,হ্নীলা,100
+931,Sabrang,সাবরাং,100
+932,St.Martin Dwip,সেন্ট মার্টিন,100
+933,Teknaf,টেকনাফ সদর,100
+934,Whykong,হোয়াইক্যং,100
+935,Holdiapalong,হলদিয়াপালং,101
+936,Jalia Palong,জালিয়াপালং,101
+937,Palong Khali,পালংখালী,101
+938,Raja Palong,রাজাপালং,101
+939,Ratna Palong,রত্নাপালং,101
+940,Amratali,আমড়াতলী,102
+941,Dakshin Durgapur,দুর্গাপুর (দক্ষিন),102
+942,Jagannathpur,জগন্নাথপুর,102
+943,Kalir Bazar,কালীর বাজার,102
+944,Panchthubi,পাঁচথুবী,102
+945,Uttar Durgapur,দুর্গাপুর (উত্তর),102
+946,Adda,আড্ডা,103
+947,Adra,আদ্রা,103
+948,Aganagar,আগানগর,103
+949,Bhabanipur,ভবানীপুর,103
+950,Bhauksar,ভাউকসার,103
+951,Chitadda,চিতড্ডা,103
+952,Galimpur,গালিমপুর,103
+953,Jalam,ঝলম,103
+954,Khoshbasnorth,খোশবাস (উ:),103
+955,Khoshbassouth,খোশবাস (দ:),103
+956,Lakshmipur,লক্ষীপুর,103
+957,Shakpur,শাকপুর,103
+958,Shilmurinorth,শিলমুড়ি (উ:),103
+959,Shilmurisouth,শিলমুড়ি (দ:),103
+960,Uttar Payalgachha,পয়ালগাছা,103
+961,Brahmanparasadar,ব্রাহ্মনপাড়া সদর,104
+962,Chandla,চান্দলা,104
+963,Dulalpur,দুলালপুর (২),104
+964,Madhabpur,মাধবপুর,104
+965,Malapara,মালাপাড়া,104
+966,Sahebabad,সাহেবাবাদ,104
+967,Shashidal,শশীদল,104
+968,Sidlai,শিদলাই,104
+969,Baksimail,বাকশীমূল,105
+970,Bharella North,ভারেল্লা উত্তর,105
+971,Bharella South,ভারেল্লা দক্ষিণ,105
+972,Burichangsadar,বুড়িচং সদর,105
+973,Mokam,মোকাম,105
+974,Moynamoti,ময়নামতি,105
+975,Pir Jatrapur,পীরযাত্রাপুর,105
+976,Rajapur,রাজাপুর,105
+977,Sholanal,ষোলনল,105
+978,Atbar Pur,এতবারপুর,106
+979,Bara Karai,বরকরই,106
+980,Barera,বাড়েরা,106
+981,Barkait,বরকইট,106
+982,Bataghashi,বাতাঘাসি,106
+983,Dollai Nowabab Pur,দোল্লাই নবাবপুর,106
+984,Gallai,গল্লাই,106
+985,Joag,জোয়াগ,106
+986,Keronkhal,কেরণখাল,106
+987,Madhaiya,মাধাইয়া,106
+988,Mahichal,মহিচাইল,106
+989,Maijkhar,মাইজখার,106
+990,Suhilpur,সুহিলপুর,106
+991,Alkara,আলকরা,107
+992,Batisha,বাতিসা,107
+993,Cheora,চিওড়া,107
+994,Ghulpasha,ঘোলপাশা,107
+995,Gunabati,গুনবতী,107
+996,Jagannath Dighi,জগন্নাথদিঘী,107
+997,Kalikapur,কালিকাপুর,107
+998,Kankapait,কনকাপৈত,107
+999,Kashinagar,কাশিনগর,107
+1000,Moonshirhat,মুন্সীরহাট,107
+1001,Shuvapur,শুভপুর,107
+1002,Sreepur,শ্রীপুর,107
+1003,Ujirpur,উজিরপুর,107
+1004,Barapara,বারপাড়া,108
+1005,Biteshwar,বিটেশ্বর,108
+1006,Daudkandi Uttar,দাউদকান্দি (উত্তর),108
+1007,Doulotpur,দৌলতপুর,108
+1008,Eliotgonjnorth,ইলিয়টগঞ্জ (উত্তর),108
+1009,Eliotgonjsouth,ইলিয়টগঞ্জ (দক্ষিন),108
+1010,Gauripur,গৌরীপুর,108
+1011,Goalmari,গোয়ালমারী,108
+1012,Jinglatali,জিংলাতলী,108
+1013,Maligaon,মালিগাঁও,108
+1014,Maruka,মারুকা,108
+1015,Mohammadpur Paschim,মোহাম্মদপুর (পশ্চিম),108
+1016,Passgaciawest,পাচঁগাছিয়া (পশ্চিম),108
+1017,Podua,পদুয়া,108
+1018,Sundolpur,সুন্দলপুর,108
+1019,Barkamta,বরকামতা,109
+1020,Bhani,ভানী,109
+1021,Boroshalghor,বড়শালঘর,109
+1022,Dhamti,ধামতী,109
+1023,Elahabad,এলাহাবাদ,109
+1024,Fatehabad,ফতেহাবাদ,109
+1025,Gunaighornorth,গুনাইঘর (উত্তর),109
+1026,Gunaighorsouth,গুনাইঘর (দক্ষিণ),109
+1027,Isab Pur,ইউসুফপুর,109
+1028,Jafarganj,জাফরগঞ্জ,109
+1029,Mohanpur,,109
+1030,Rajamehar,রাজামেহার,109
+1031,Rasulpur,রসুলপুর,109
+1032,Subil,সুবিল,109
+1033,Sultanpur,সুলতানপুর,109
+1034,Asadpur,আছাদপুর,110
+1035,Bhasania,ভাষানিয়া,110
+1036,Chanderchor,চান্দেরচর,110
+1037,Dulal Pur,দুলালপুর,110
+1038,Garmora,ঘারমোড়া,110
+1039,Ghagutia,ঘাগুটিয়া,110
+1040,Joypur,জয়পুর,110
+1041,Mathabanga,মাথাভাঙ্গা,110
+1042,Nilakhi,নিলখী,110
+1043,Ajgara,আজগরা,111
+1044,Bakai,বাকই,111
+1045,Gobindapur,গোবিন্দপুর,111
+1046,Kandirpar,কান্দিরপাড়,111
+1047,Laksam,লাকসাম পুর্ব,111
+1048,Mudafargonj North,মুদাফফর গঞ্জ উত্তর,111
+1049,Mudafargonj South,মুদাফফরগঞ্জ দক্ষিণ,111
+1050,Uttardah,উত্তরদা,111
+1051,Bagmaranorth,বাগমারা (উত্তর),112
+1052,Bagmarasouth,বাগমারা (দক্ষিন),112
+1053,Bakoi (North),বাকই (উত্তর),112
+1054,Belgornorth,বেলঘর (উত্তর),112
+1055,Belgorsouth,বেলঘর (দক্ষিন),112
+1056,Bhuloinnorth,ভূলইন (উত্তর),112
+1057,Bhuloinsouth,ভূলইন (দক্ষিন),112
+1058,Perulnorth,পেরুল (উত্তর),112
+1059,Perulsouth,পেরুল (দক্ষিন),112
+1060,Baishgaon,বাইশগাঁও,113
+1061,Bipulasar,বিপুলাসার,113
+1062,Hasnabad,হাসনাবাদ,113
+1063,Jhalam (Uttar),উত্তর হাওলা,113
+1064,Jholamnorth,ঝলম উত্তর,113
+1065,Jholamsouth,ঝলম দক্ষিন,113
+1066,Khila,খিলা,113
+1067,Lokkhanpur,লক্ষনপুর,113
+1068,Moishatua,মৈশাতুয়া,113
+1069,Nather Petua,নাথেরপেটুয়া,113
+1070,Sarashpur,সরসপুর,113
+1071,Barakanda,বড়কান্দা,114
+1072,Chalibanga,চালিভাঙ্গা,114
+1073,Chandanpur,চন্দনপুর,114
+1074,Govindapur,গোবিন্দপুর,114
+1075,Luter Char,লুটেরচর,114
+1076,Manikarchar,মানিকারচর,114
+1077,Radanagar,রাধানগর,114
+1078,Vaorkhola,ভাওরখোলা,114
+1079,Babuti Para,বাবুটিপাড়া,115
+1080,Camalla,কামাল্লা,115
+1081,Darora,দারোরা,115
+1082,Dhamghar,ধামঘর,115
+1083,Jahapur,জাহাপুর,115
+1084,Jatrapur,যাত্রাপুর,115
+1085,Muradnagar,মুরাদনগর সদর,115
+1086,Nobipureast,নবীপুর (পুর্ব),115
+1087,Nobipurwest,নবীপুর (পশ্চিম),115
+1088,Paharpur,পাহাড়পুর,115
+1089,Ramachandrapursouth,রামচন্দ্রপুর (দক্ষিন),115
+1090,Salikandi,ছালিয়াকান্দি,115
+1091,Adra North,আদ্রা উত্তর,116
+1092,Adra South,আদ্রা দক্ষিন,116
+1093,Bangodda,বাঙ্গড্ডা,116
+1094,Battali,বটতলী,116
+1095,Boxgonj,বক্সগঞ্জ,116
+1096,Dhalua,ঢালুয়া,116
+1097,Doulkha,দৌলখাঁড়,116
+1098,Hesakhal,হেসাখাল,116
+1099,Judda,জোড্ডা পূর্ব,116
+1100,Judda West,জোড্ডা পচ্চিম,116
+1101,Mokara,মোকরা,116
+1102,Mokrabpur,মক্রবপুর,116
+1103,Paria,পেরিয়া,116
+1104,Raykot North,রায়কোট উত্তর,116
+1105,Raykot South,রায়কোট দক্ষিন,116
+1106,Satbaria,সাতবাড়ীয়া,116
+1107,Baropara,বারপাড়া,117
+1108,Bijoypur,বিজয়পুর,117
+1109,Chouara,চৌয়ারা,117
+1110,Goliara (North),গলিয়ারা (উওর),117
+1111,Goliara(South),গলিয়ারা (দক্ষিন),117
+1112,Jorkanoneast,জোড়কানন (পুর্ব),117
+1113,Jorkanonwest,জোড়কানন (পশ্চিম),117
+1114,Balorampur,বলরামপুর,118
+1115,Jagatpur,জগতপুর,118
+1116,Kalakandi,কলাকান্দি,118
+1117,Karikandi,কড়িকান্দি,118
+1118,Majidpur,মজিদপুর,118
+1119,Narayandia,নারান্দিয়া,118
+1120,Satani,সাতানী,118
+1121,Vitikandi,ভিটিকান্দি,118
+1122,Zearkandi,জিয়ারকান্দি,118
+1123,Amta,আমতা,119
+1124,Baisakanda,বাইশাকান্দা,119
+1125,Balia,বালিয়া,119
+1126,Chauhat,চৌহাট,119
+1127,Dhamrai,ধামরাই,119
+1128,Gangutia,গাংগুটিয়া,119
+1129,Jadabpur,যাদবপুর,119
+1130,Kulla,কুল্লা,119
+1131,Kushura,কুশুরা,119
+1132,Nannar,নান্নার,119
+1133,Rowail,রোয়াইল,119
+1134,Sanora,সানোড়া,119
+1135,Sombhag,সোমভাগ,119
+1136,Suapur,সুয়াপুর,119
+1137,Suti Para,সূতিপাড়া,119
+1138,Vararia,ভাড়ারিয়া,119
+1139,Bilaspur,বিলাসপুর,120
+1140,Kushumhati,কুসুমহাটি,120
+1141,Mahmudpur,মাহমুদপুর,120
+1142,Muksudpur,মুকসুদপুর,120
+1143,Narisha,নারিশা,120
+1144,Nayabari,নয়াবাড়ী,120
+1145,Roypara,রাইপাড়া,120
+1146,Sutar Para,সুতারপাড়া,120
+1147,Aganagar,আগানগর,121
+1148,Basta,বাস্তা,121
+1149,Hazratpur,হযরতপুর,121
+1150,Kalatia,কলাতিয়া,121
+1151,Kalindi,কালিন্দি,121
+1152,Konda,কোন্ডা,121
+1153,Ruhitpur,রোহিতপুর,121
+1154,Sakta,শাক্তা,121
+1155,Subhadya,শুভাঢ্যা,121
+1156,Taghoria,তেঘরিয়া,121
+1157,Taranagar,তারানগর,121
+1158,Zinjira,জিনজিরা,121
+1159,Agla,আগলা,122
+1160,Bakshanagar,বক্সনগর,122
+1161,Bandura,বান্দুরা,122
+1162,Barrah,বাহ্রা,122
+1163,Baruakhali,বারুয়াখালী,122
+1164,Churain,চুড়াইন,122
+1165,Galimpur,গালিমপুর,122
+1166,Jantrail,যন্ত্রাইল,122
+1167,Joykrishnapur,জয়কৃষ্ণপুর,122
+1168,Kailail,কৈলাইল,122
+1169,Kalakopa,কলাকোপা,122
+1170,Nayansree,নয়নশ্রী,122
+1171,Shikari Para,শিকারীপাড়া,122
+1172,Sholla,শোল্লা,122
+1173,Amin Bazar,আমিনবাজার,123
+1174,Ashulia,আশুলিয়া,123
+1175,Banagram,বনগাঁও,123
+1176,Bhakurta,ভাকুর্তা,123
+1177,Biralia,বিরুলিয়া,123
+1178,Dhamsona,ধামসোনা,123
+1179,Kaundia,কাউন্দিয়া,123
+1180,Pathalia,পাথালিয়া,123
+1181,Savar,সাভার,123
+1182,Shimulia,শিমুলিয়া,123
+1183,Tetuljhora,তেঁতুলঝোড়া,123
+1184,Yearpur,ইয়ারপুর,123
+1185,Benail,বিনাইল,124
+1186,Deor,দিওড়,124
+1187,Jotbani,জোতবানী,124
+1188,Katla,কাটলা,124
+1189,Khanpur,খানপুর,124
+1190,Mukundapur,মুকুন্দপুর,124
+1191,Pali Prayagpur,পলিপ্রয়াগপুর,124
+1192,Bhognagar,ভোগনগর,125
+1193,Maricha,মরিচা,125
+1194,Mohammadpur,মোহাম্মদপুর,125
+1195,Mohanpur,মোহনপুর,125
+1196,Nijpara,নিজপাড়া,125
+1197,Palashbari,পলাশবাড়ী,125
+1198,Paltapur,পাল্টাপুর,125
+1199,Satair,সাতোর,125
+1200,Shatagram,শতগ্রাম,125
+1201,Shibrampur,শিবরামপুর,125
+1202,Sujalpur,সুজালপুর,125
+1203,Azimpur,আজিমপুর,126
+1204,Bhandara,ভান্ডারা,126
+1205,Bijora,বিজোড়া,126
+1206,Biral,বিরল,126
+1207,Dhamair,ধামইর,126
+1208,Dharmapur,ধর্মপুর,126
+1209,Farakkabad,ফরাক্কাবাদ,126
+1210,Mangalpur,মঙ্গলপুর,126
+1211,Palashbari,পলাশবাড়ী,126
+1212,Rajarampur,রাজারামপুর,126
+1213,Ranipukur,রাণীপুকুর,126
+1214,Shohorgram,শহরগ্রাম,126
+1215,Atgaon,আটগাঁও,127
+1216,Chhatail,ছাতইল,127
+1217,Ishania,ঈশানিয়া,127
+1218,Mushidhat,মুর্শিদহাট,127
+1219,Nafanagar,নাফানগর,127
+1220,Rangaon,রনগাঁও,127
+1221,Abdulpur,আব্দুলপুর,128
+1222,Alokdihi,আলোকডিহি,128
+1223,Amarpur,অমরপুর,128
+1224,Aulia Pukur,আউলিয়াপুকুর,128
+1225,Bhiail,ভিয়াইল,128
+1226,Fatehjanapur,ফতেজংপুর,128
+1227,Isabpur,ইসবপুর,128
+1228,Nasratpur,নশরতপুর,128
+1229,Punatti,পুনট্টি,128
+1230,Saintara,সাইতারা,128
+1231,Satnala,সাতনালা,128
+1232,Tentulia,তেতুলিয়া,128
+1233,Askorpur,আস্করপুর,129
+1234,Auliapur,,129
+1235,Chehelgazi,চেহেলগাজী,129
+1236,Fazilpur,ফাজিলপুর,129
+1237,Kamalpur,কমলপুর,129
+1238,Sekhpura,শেখপুরা,129
+1239,Shankarpur,শংকরপুর,129
+1240,Shashara,শশরা,129
+1241,Sundorbon,,129
+1242,Uthrail,উথরাইল,129
+1243,Aladipur,আলাদিপুর,130
+1244,Betdighi,বেতদিঘী,130
+1245,Daulatpur,দৌলতপুর,130
+1246,Eluary,এলুয়াড়ী,130
+1247,Kazihal,কাজীহাল,130
+1248,Khayerbari,খয়েরবাড়ী,130
+1249,Shibnagor,শিবনগর,130
+1250,Bulakipur,বুলাকীপুর,131
+1251,Ghoraghat,ঘোড়াঘাট,131
+1252,Palsa,পালশা,131
+1253,Singra,সিংড়া,131
+1254,Alihat,আলীহাট,132
+1255,Boaldar,বোয়ালদার,132
+1256,Khatta Madhab Para,খট্টামাধবপাড়া,132
+1257,Dabor,ডাবোর,133
+1258,Mukundapur,,133
+1259,Ramchandrapur,,133
+1260,Rasulpur,রসুলপুর,133
+1261,Sundarpur,সুন্দরপুর,133
+1262,Targaon,তারগাঁও,133
+1263,Alokjhari,আলোকঝাড়ী,134
+1264,Angar Para,আঙ্গারপাড়া,134
+1265,Bhabki,ভাবকী,134
+1266,Bherbheri,ভেড়ভেড়ী,134
+1267,Goaldihi,গোয়ালডিহি,134
+1268,Khamar Para,খামারপাড়া,134
+1269,Bhaduria,ভাদুরিয়া,135
+1270,Binodnagar,বিনোদনগর,135
+1271,Daudpur,দাউদপুর,135
+1272,Golapganj,গোলাপগঞ্জ,135
+1273,Joypur,জয়পুর,135
+1274,Kushdaha,কুশদহ,135
+1275,Mahmudpur,মাহামুদপুর,135
+1276,Putimara,পুটিমারা,135
+1277,Shalkhuria,শালখুরিয়া,135
+1278,Belaichandi,বেলাইচন্ডি,136
+1279,Chandipur,চন্ডীপুর,136
+1280,Habra,হাবড়া,136
+1281,Hamidpur,হামিদপুর,136
+1282,Harirampur,হরিরামপুর,136
+1283,Manmathapur,মন্মথপুর,136
+1284,Mominpur,মোমিনপুর,136
+1285,Mostafapur,মোস্তফাপুর,136
+1286,Palashbari,পলাশবাড়ী,136
+1287,Rampur,রামপুর,136
+1288,Alfadanga,আলফাডাঙ্গা,137
+1289,Bana,বানা,137
+1290,Buraich,বুড়াইচ,137
+1291,Gopalpur,গোপালপুর,137
+1292,Panchuria,পাঁচুড়িয়া,137
+1293,Tagarbanda,টগরবন্দ,137
+1294,Algi,আলগী,138
+1295,Azimnagar,আজিমনগর,138
+1296,Chandra,চান্দ্রা,138
+1297,Chumordi,চুমুরদী,138
+1298,Gharua,ঘারুয়া,138
+1299,Hamirdi,হামিরদী,138
+1300,Kalamridha,কালামৃধা,138
+1301,Kawlibera,কাউলিবেড়া,138
+1302,Manikdaha,মানিকদহ,138
+1303,Nasirabad,নাছিরাবাদ,138
+1304,Nurullagonj,নুরুল্যাগঞ্জ,138
+1305,Tuzarpur,তুজারপুর,138
+1306,Boalmari,বোয়ালমারী,139
+1307,Chatul,চতুল,139
+1308,Dadpur,দাদপুর,139
+1309,Ghoshpur,ঘোষপুর,139
+1310,Gunbaha,গুনবহা,139
+1311,Moyna,ময়না,139
+1312,Parameshwardi,পরমেশ্বরদী,139
+1313,Rupapat,রূপাপাত,139
+1314,Satair,সাতৈর,139
+1315,Shekhar,শেখর,139
+1316,Charbhadrasan,চর ভদ্রাসন,140
+1317,Charharirampur,চর হরিরামপুর,140
+1318,Charjahukanda,চর ঝাউকান্দা,140
+1319,Gazirtek,গাজীরটেক,140
+1320,Aliabad,আলিয়াবাদ,141
+1321,Ambikapur,অম্বিকাপুর,141
+1322,Chandpur,,141
+1323,Char Madhabdia,চরমাধবদিয়া,141
+1324,Decreerchar,ডিক্রিরচর,141
+1325,Greda,গেরদা,141
+1326,Ishan Gopalpur,ঈশানগোপালপুর,141
+1327,Kaijuri,কৈজুরী,141
+1328,Kanaipur,কানাইপুর,141
+1329,Krishnanagar,কৃষ্ণনগর,141
+1330,Majchar,মাচ্চর,141
+1331,Uttar Channel,নর্থচ্যানেল,141
+1332,Arpara,আড়পাড়া,142
+1333,Bagat,বাগাট,142
+1334,Dumain,ডুমাইন,142
+1335,Gajna,গাজনা,142
+1336,Jahapur,জাহাপুর,142
+1337,Kamarkhali,কামারখালী,142
+1338,Korakdi,কোরকদি,142
+1339,Madhukhali,কামালদিয়া,142
+1340,Megchami,মেগচামী,142
+1341,Nowpara,নওপাড়া,142
+1342,Raipur,রায়পুর,142
+1343,Char Jasordi,চরযশোরদী,143
+1344,Dangi,ডাঙ্গী,143
+1345,Kaichail,কাইচাইল,143
+1346,Kodalia Shohidnagar,কোদালিয়া শহিদনগর,143
+1347,Laskardia,লস্করদিয়া,143
+1348,Phulsuti,ফুলসুতি,143
+1349,Pura Para,পুরাপাড়া,143
+1350,Ramnagar,রামনগর,143
+1351,Talma,তালমা,143
+1352,Akoterchar,আকোটের চর,144
+1353,Bhashanchar,ভাষানচর,144
+1354,Charbisnopur,চর বিষ্ণুপুর,144
+1355,Charmanair,চর মানাইর,144
+1356,Charnasirpur,চর নাসিরপুর,144
+1357,Dheukhali,ঢেউখালী,144
+1358,Krishnapur,কৃষ্ণপুর,144
+1359,Narikelbaria,নারিকেল বাড়িয়া,144
+1360,Sadarpur,সদরপুর,144
+1361,Atghar,আটঘর,145
+1362,Ballabhdi,বল্লভদী,145
+1363,Bhawal,ভাওয়াল,145
+1364,Gatti,গট্টি,145
+1365,Jadunandi,যদুনন্দী,145
+1366,Majhardia,মাঝারদিয়া,145
+1367,Ramkantapur,রামকান্তপুর,145
+1368,Sonapur,সোনাপুর,145
+1369,Gopal,ঘোপাল,146
+1370,Mohamaya,মহামায়া,146
+1371,Pathannagar,পাঠাননগর,146
+1372,Radhanagar,রাধানগর,146
+1373,Subhapur,শুভপুর,146
+1374,Daganbhuiyan,দাগনভূঞা,147
+1375,Jayloskor,জায়লস্কর,147
+1376,Mathu Bhuiyan,মাতুভূঞা,147
+1377,Purba Chandrapur,পূর্বচন্দ্রপুর,147
+1378,Rajapur,রাজাপুর,147
+1379,Ramnagar,রামনগর,147
+1380,Sindurpur,সিন্দুরপুর,147
+1381,Yakubpur,ইয়াকুবপুর,147
+1382,Baligaon,বালিগাঁও,148
+1383,Dhalia,ধলিয়া,148
+1384,Dharmapur,ধর্মপুর,148
+1385,Farhadnagar,ফরহাদনগর,148
+1386,Fazilpur,,148
+1387,Kalidah,কালিদহ,148
+1388,Kazirbag,কাজিরবাগ,148
+1389,Lemua,লেমুয়া,148
+1390,Matabi,মোটবী,148
+1391,Panchgachia,পাঁচগাছিয়া,148
+1392,Sanua,ছনুয়া,148
+1393,Sharshadi,শর্শদি,148
+1394,Amzadhat,আমজাদহাট,149
+1395,Anandapur,আনন্দপুর,149
+1396,Darbarpur,দরবারপুর,149
+1397,Fulgazi,ফুলগাজী,149
+1398,Gmhat,"জি,এম, হাট",149
+1399,Munshirhat,মুন্সিরহাট,149
+1400,Baksh Mohammad,বক্সমাহমুদ,150
+1401,Chithalia,চিথলিয়া,150
+1402,Mirzanagar,মির্জানগর,150
+1403,Amirabad,আমিরাবাদ,151
+1404,Bagadana,বগাদানা,151
+1405,Chardorbesh,চরদরবেশ,151
+1406,Charmozlishpur,চরমজলিশপুর,151
+1407,Chorchandia,চরচান্দিয়া,151
+1408,Mangalkandi,মঙ্গলকান্দি,151
+1409,Matiganj,মতিগঞ্জ,151
+1410,Nawabpur,নবাবপুর,151
+1411,Sonagazi,সোনাগাজী,151
+1412,Erendabari,এরেন্ডাবাড়ী,152
+1413,Fazlupur,ফজলুপুর,152
+1414,Fulchhari,ফুলছড়ি,152
+1415,Gazaria,গজারিয়া,152
+1416,Kanchi Para,কঞ্চিপাড়া,152
+1417,Udakhali,উদাখালী,152
+1418,Uria,উড়িয়া,152
+1419,Badiakhali,বাদিয়াখালী,153
+1420,Ballamjhar,বল্লমঝাড়,153
+1421,Boali,বোয়ালী,153
+1422,Ghagoa,ঘাগোয়া,153
+1423,Gidari,গিদারী,153
+1424,Kamarjani,কামারজানি,153
+1425,Kholahati,খোলাহাটী,153
+1426,Kuptala,কুপতলা,153
+1427,Lakshmipur,লক্ষ্মীপুর,153
+1428,Malibari,মালীবাড়ী,153
+1429,Mollar Char,মোল্লারচর,153
+1430,Ramchandrapur,,153
+1431,Saha Para,সাহাপাড়া,153
+1432,Dorbosto,দরবস্ত,154
+1433,Gumaniganj,গুমানীগঞ্জ,154
+1434,Horirampur,হরিরামপুর,154
+1435,Kamardaha,কামারদহ,154
+1436,Kamdia,কামদিয়া,154
+1437,Katabari,কাটাবাড়ী,154
+1438,Kochasahar,কোচাশহর,154
+1439,Mahimaganj,মহিমাগঞ্জ,154
+1440,Nakai,নাকাই,154
+1441,Phulbari,ফুলবাড়ী,154
+1442,Rajahar,রাজাহার,154
+1443,Rakhal Buruz,রাখালবুরুজ,154
+1444,Sapmara,সাপমারা,154
+1445,Shakhahar,শাখাহার,154
+1446,Shalmara,শালমারা,154
+1447,Shibpur,শিবপুর,154
+1448,Taluk Kanupur,তালুককানুপুর,154
+1449,Barisal,বরিশাল,155
+1450,Betkapa,বেতকাপা,155
+1451,Harinathpur,হরিণাথপুর,155
+1452,Hossainpur,হোসেনপুর,155
+1453,Kishoregari,কিশোরগাড়ী,155
+1454,Manoharpur,মনোহরপুর,155
+1455,Mohadipur,মহদীপুর,155
+1456,Pabnapur,পবনাপুর,155
+1457,Banagram,বনগ্রাম,156
+1458,Bhatgram,ভাতগ্রাম,156
+1459,Damodarpur,দামোদরপুর,156
+1460,Dhaperhat,ধাপেরহাট,156
+1461,Faridpur,ফরিদপুর,156
+1462,Idilpur,ইদিলপুর,156
+1463,Jamalpur,জামালপুর,156
+1464,Kamar Para,কামারপাড়া,156
+1465,Khurda Kamarpur,খোদকোমরপুর,156
+1466,Noldanga,নলডাংগা,156
+1467,Rasulpur,রসুলপুর,156
+1468,Bhartkhali,ভরতখালী,157
+1469,Bonar Para,বোনারপাড়া,157
+1470,Ghuridaha,ঘুরিদহ,157
+1471,Haldia,হলদিয়া,157
+1472,Jummerbari,জুমারবাড়ী,157
+1473,Kachua,কচুয়া,157
+1474,Kamaler Para,কামালেরপাড়া,157
+1475,Muktanagar,মুক্তিনগর,157
+1476,Padumsahar,পদুমশহর,157
+1477,Saghata,সাঘাটা,157
+1478,Bamandanga,বামনডাঙ্গা,158
+1479,Belka,বেলকা,158
+1480,Chandipur,চন্ডিপুর,158
+1481,Chaporhati,ছাপরহাটী,158
+1482,Dahabanda,দহবন্দ,158
+1483,Dhopadanga,ধোপাডাঙ্গা,158
+1484,Haripur,হরিপুর,158
+1485,Kanchibari,কঞ্চিবাড়ী,158
+1486,Kapasia,কাপাসিয়া,158
+1487,Ramjiban,রামজীবন,158
+1488,Sarbananda,সর্বানন্দ,158
+1489,Shantiram,শান্তিরাম,158
+1490,Sonaroy,সোনারায়,158
+1491,Sreepur,শ্রীপুর,158
+1492,Tarapur,তারাপুর,158
+1493,Baria,বাড়িয়া,159
+1494,Bhawalgarh,ভাওয়াল গড়,159
+1495,Mirzapur,মির্জাপুর,159
+1496,Pirujali,পিরুজালী,159
+1497,Atabaha,আটাবহ,160
+1498,Boali,বোয়ালী,160
+1499,Chapair,চাপাইর,160
+1500,Dhaljora,ঢালজোড়া,160
+1501,Fulbaria,ফুলবাড়ীয়া,160
+1502,Madhyapara,মধ্যপাড়া,160
+1503,Mouchak,মৌচাক,160
+1504,Sreefaltali,শ্রীফলতলী,160
+1505,Sutrapur,সূত্রাপুর,160
+1506,Bahadursadi,বাহাদুরশাদী,161
+1507,Baktarpur,বক্তারপুর,161
+1508,Jamalpur,জামালপুর,161
+1509,Jangalia,জাঙ্গালিয়া,161
+1510,Moktarpur,মোক্তারপুর,161
+1511,Nagari,নাগরী,161
+1512,Tumulia,তুমুলিয়া,161
+1513,Barishaba,বারিষাব,162
+1514,Chandpur,চাঁদপুর,162
+1515,Durgapur,দূর্গাপুর,162
+1516,Ghagotia,ঘাগটিয়া,162
+1517,Kapasia,কাপাসিয়া,162
+1518,Karihata,কড়িহাতা,162
+1519,Rayed,রায়েদ,162
+1520,Singasree,সিংহশ্রী,162
+1521,Sonmania,সনমানিয়া,162
+1522,Targaon,তরগাঁও,162
+1523,Toke,টোক,162
+1524,Barmi,বরমী,163
+1525,Gazipur,গাজীপুর,163
+1526,Gosinga,গোসিংগা,163
+1527,Kaoraid,কাওরাইদ,163
+1528,Maona,মাওনা,163
+1529,Prahladpur,প্রহলাদপুর,163
+1530,Rajabari,রাজাবাড়ী,163
+1531,Telihati,তেলিহাটী,163
+1532,Baultali,বৌলতলী,164
+1533,Borashi,বোড়াশী,164
+1534,Chandra Dighalia,চন্দ্রদিঘলিয়া,164
+1535,Durgapur,দুর্গাপুর,164
+1536,Gobra,গোবরা,164
+1537,Gopinathpur,গোপীনাথপুর,164
+1538,Haridaspur,হরিদাসপুর,164
+1539,Jalalabad,জালালাবাদ,164
+1540,Kajulia,কাজুলিয়া,164
+1541,Karpara,করপাড়া,164
+1542,Kati,কাঠি,164
+1543,Latifpur,লতিফপুর,164
+1544,Majhigati,মাঝিগাতী,164
+1545,Nizra,নিজড়া,164
+1546,Paikkandi,পাইককান্দি,164
+1547,Raghunathpur,রঘুনাথপুর,164
+1548,Sahapur,সাহাপুর,164
+1549,Satpar,সাতপাড়,164
+1550,Suktail,শুকতাইল,164
+1551,Ulpur,উলপুর,164
+1552,Urafi,উরফি,164
+1553,Bethuri,বেথুড়ী,165
+1554,Fukura,ফুকরা,165
+1555,Hatiara,হাতিয়াড়া,165
+1556,Kashiani,কাশিয়ানী,165
+1557,Maheshpur,মহেশপুর,165
+1558,Mamudpur,মাহমুদপুর,165
+1559,Nijamkandi,নিজামকান্দি,165
+1560,Orakandi,ওড়াকান্দি,165
+1561,Parulia,পারুলিয়া,165
+1562,Puisur,পুইশুর,165
+1563,Rajpat,রাজপাট,165
+1564,Ratail,রাতইল,165
+1565,Sajail,সাজাইল,165
+1566,Singa,সিংগা,165
+1567,Amtali,আমতলী,166
+1568,Bandhabari,বান্ধাবাড়ী,166
+1569,Hiran,হিরণ,166
+1570,Kandi,কান্দি,166
+1571,Kolabari,কলাবাড়ী,166
+1572,Kushla,কুশলা,166
+1573,Pinjuri,পিঞ্জুরী,166
+1574,Radhaganj,রাধাগঞ্জ,166
+1575,Ramshil,রামশীল,166
+1576,Sadullapur,সাদুল্লাপুর,166
+1577,Suagram,শুয়াগ্রাম,166
+1578,Bahugram,বহুগ্রাম,167
+1579,Banshbaria,বাশঁবাড়িয়া,167
+1580,Batikamari,বাটিকামারী,167
+1581,Bhabrasur,ভাবড়াশুর,167
+1582,Dignagar,দিগনগর,167
+1583,Gobindapur,গোবিন্দপুর,167
+1584,Gohala,গোহালা,167
+1585,Jalirpar,জলিরপাড়,167
+1586,Kasalia,কাশালিয়া,167
+1587,Khandarpara,খান্দারপাড়া,167
+1588,Maharajpur,মহারাজপুর,167
+1589,Mochna,মোচনা,167
+1590,Nanikshir,ননীক্ষীর,167
+1591,Pasargati,পশারগাতি,167
+1592,Raghdi,রাঘদী,167
+1593,Ujani,উজানী,167
+1594,Barni,বর্ণি,168
+1595,Dumaria,ডুমরিয়া,168
+1596,Gopalpur,গোপালপুর,168
+1597,Kushli,কুশলী,168
+1598,Patgati,পাটগাতী,168
+1599,Ajmiriganj,আজমিরীগঞ্জ সদর,169
+1600,Badalpur,বদলপুর,169
+1601,Jalsuka,জলসুখা,169
+1602,Kakailseo,কাকাইলছেও,169
+1603,Shibpasha,শিবপাশা,169
+1604,Bahubal,বাহুবল সদর,170
+1605,Bhadeshwar,ভাদেশ্বর,170
+1606,Lamatashi,লামাতাশী,170
+1607,Mirpur,মিরপুর,170
+1608,Putijuri,পুটিজুরী,170
+1609,Satkapan,সাতকাপন,170
+1610,Snanghat,স্নানঘাট,170
+1611,Baniachongnortheast,বানিয়াচং উত্তর পূর্ব,171
+1612,Baniachongnorthwest,বানিয়াচং উত্তর পশ্চিম,171
+1613,Baniachongsoutheast,বানিয়াচং দক্ষিণ পূর্ব,171
+1614,Baniachongsouthwest,বানিয়াচং দক্ষিণ পশ্চিম,171
+1615,Baraiuri,বড়ইউড়ি,171
+1616,Daulatpur,দৌলতপুর,171
+1617,Kagapasha,কাগাপাশা,171
+1618,Khagaura,খাগাউড়া,171
+1619,Makrampur,মক্রমপুর,171
+1620,Mandari,মন্দরী,171
+1621,Muradpur,মুরাদপুর,171
+1622,Pailarkandi,পৈলারকান্দি,171
+1623,Pukhra,পুকড়া,171
+1624,Subidpur,সুবিদপুর,171
+1625,Sujatpur,সুজাতপুর,171
+1626,Ahmadabad,আহম্মদাবাদ,172
+1627,Chunarughat,চুনারুঘাট,172
+1628,Deorgachh,দেওরগাছ,172
+1629,Gazipur,গাজীপুর,172
+1630,Mirahi,মিরাশী,172
+1631,Paik Para,পাইকপাড়া,172
+1632,Ranigaon,রাণীগাঁও,172
+1633,Sankhola,শানখলা,172
+1634,Shatiajuri,সাটিয়াজুরী,172
+1635,Ubahata,উবাহাটা,172
+1636,Gopaya,গোপায়া,173
+1637,Laskarpur,লস্করপুর,173
+1638,Lukhra,লুকড়া,173
+1639,Nizampur,নিজামপুর,173
+1640,Poil,পইল,173
+1641,Raziura,রাজিউড়া,173
+1642,Richi,রিচি,173
+1643,Tegharia,তেঘরিয়া,173
+1644,Bamai,বামৈ,174
+1645,Bulla,বুল্লা,174
+1646,Karab,করাব,174
+1647,Lakhai,লাখাই,174
+1648,Murakari,মোড়াকরি,174
+1649,Muriauk,মুড়িয়াউক,174
+1650,Adair,আদাঐর,175
+1651,Andiurauk,আন্দিউড়া,175
+1652,Bagasura,বাঘাসুরা,175
+1653,Bahara,বহরা,175
+1654,Bulla,বুল্লা,175
+1655,Chhatiain,ছাতিয়াইন,175
+1656,Chowmohani,চৌমুহনী,175
+1657,Dharmaghar,ধর্মঘর,175
+1658,Jagadishpur,জগদীশপুর,175
+1659,Noapara,নোয়াপাড়া,175
+1660,Shahjahanpur,শাহজাহানপুর,175
+1661,Auskandi,আউশকান্দি,176
+1662,Bausha,বাউসা,176
+1663,Debpara,দেবপাড়া,176
+1664,Dighalbak,দীঘলবাক,176
+1665,Gaznapur,গজনাইপুর,176
+1666,Inathganj,ইনাতগঞ্জ,176
+1667,Kalair Banga,কালিয়ারভাংগা,176
+1668,Kargaon,করগাঁও,176
+1669,Kurshi,কুর্শি,176
+1670,Nabiganj,নবীগঞ্জ সদর,176
+1671,Paniunda,পানিউমদা,176
+1672,Purba Bara Bakhair,বড় ভাকৈর (পূর্ব),176
+1673,Brahmandura,ব্রাহ্মণডুরা,177
+1674,Nurpur,নুরপুর,177
+1675,Shayestaganj,শায়েস্তাগঞ্জ,177
+1676,Bagar Char,বগারচর,178
+1677,Bakshigonj,বকসীগঞ্জ,178
+1678,Battajore,বাট্রাজোড়,178
+1679,Danua,ধানুয়া,178
+1680,Merur Char,মেরুরচর,178
+1681,Nilakhia,নিলক্ষিয়া,178
+1682,Shadurpara,সাধুরপাড়া,178
+1683,Bahadurabad,বাহাদুরাবাদ,179
+1684,Charamkhawa,চরআমখাওয়া,179
+1685,Chikajani,চিকাজানী,179
+1686,Chukaibari,চুকাইবাড়ী,179
+1687,Dewangonj,দেওয়ানগঞ্জ,179
+1688,Dungdhara,ডাংধরা,179
+1689,Hatibanga,হাতীভাঙ্গা,179
+1690,Par Ramrampur,পাররাম রামপুর,179
+1691,Belghacha,বেলগাছা,180
+1692,Char Goalini,চরগোয়ালিনী,180
+1693,Char Putimari,চরপুটিমারী,180
+1694,Chinaduli,চিনাডুলী,180
+1695,Gaibandha,গাইবান্ধা,180
+1696,Gualerchar,গোয়ালেরচর,180
+1697,Islampur,ইসলামপুর,180
+1698,Kulkandi,কুলকান্দি,180
+1699,Noarpara,নোয়ারপাড়া,180
+1700,Palabandha,পলবান্ধা,180
+1701,Partharshi,পাথশী,180
+1702,Shapdari,সাপধরী,180
+1703,Bashchara,বাশঁচড়া,181
+1704,Digpaith,দিগপাইত,181
+1705,Ghoradap,ঘোড়াধাপ,181
+1706,Itail,ইটাইল,181
+1707,Kendua,কেন্দুয়া,181
+1708,Laxirchar,লক্ষীরচর,181
+1709,Mesta,মেষ্টা,181
+1710,Narundi,নরুন্দী,181
+1711,Ranagacha,রানাগাছা,181
+1712,Rashidpur,রশিদপুর,181
+1713,Shahbajpur,শাহবাজপুর,181
+1714,Sharifpur,শরিফপুর,181
+1715,Sheepur,শ্রীপুর,181
+1716,Titpalla,তিতপল্লা,181
+1717,Tolshirchar,তুলশীরচর,181
+1718,Adarvita,আদারভিটা,182
+1719,Balijuri,বালিজুড়ী,182
+1720,Char Pakerdaha,চরপাকেরদহ,182
+1721,Gunaritala,গুনারীতলা,182
+1722,Jorekhali,জোড়খালী,182
+1723,Karaichara,কড়ইচড়া,182
+1724,Sidhuli,সিধুলী,182
+1725,Adra,আদ্রা,183
+1726,Charbanipakuria,চরবানী পাকুরিয়া,183
+1727,Durmot,দুরমুট,183
+1728,Fulkucha,ফুলকোচা,183
+1729,Ghuserpara,ঘোষেরপাড়া,183
+1730,Jhaugara,ঝাউগড়া,183
+1731,Kulia,কুলিয়া,183
+1732,Mahmudpur,মাহমুদপুর,183
+1733,Nangla,নাংলা,183
+1734,Nayanagar,নয়ানগর,183
+1735,Shuampur,শ্যামপুর,183
+1736,Aona,আওনা,184
+1737,Bhatara,ভাটারা,184
+1738,Doail,ডোয়াইল,184
+1739,Kamrabad,কামরাবাদ,184
+1740,Mahadan,মহাদান,184
+1741,Pingna,পিংনা,184
+1742,Pogaldigha,পোগলদিঘা,184
+1743,Satpoa,সাতপোয়া,184
+1744,Baghutia,বাঘুটিয়া,185
+1745,Chalishia,চলিশিয়া,185
+1746,Payra,পায়রা,185
+1747,Prambag,প্রেমবাগ,185
+1748,Siddhipasha,সিদ্দিপাশা,185
+1749,Sreedharpur,শ্রীধরপুর,185
+1750,Subharara,শুভরাড়া,185
+1751,Sundoli,সুন্দলী,185
+1752,Bandabilla,বন্দবিলা,186
+1753,Basuari,বাসুয়াড়ী,186
+1754,Darajhat,দরাজহাট,186
+1755,Dhalgram,ধলগ্রাম,186
+1756,Dohakula,দোহাকুলা,186
+1757,Jaharpur,জহুরপুর,186
+1758,Jamdia,জামদিয়া,186
+1759,Narikelbaria,নারিকেলবাড়ীয়া,186
+1760,Roypur,রায়পুর,186
+1761,Chaugachha,চৌগাছা,187
+1762,Dhuliani,ধুলিয়ানী,187
+1763,Hakimpur,হাকিমপুর,187
+1764,Jagadishpur,জগদীশপুর,187
+1765,Narayanpur,নারায়নপুর,187
+1766,Pashapole,পাশাপোল,187
+1767,Patibila,পাতিবিলা,187
+1768,Phulsara,ফুলসারা,187
+1769,Singhajhuli,সিংহঝুলি,187
+1770,Sukpukhuria,সুখপুকুরিয়া,187
+1771,Swarupdaha,সরুপদাহ,187
+1772,Arabpur,আরবপুর,188
+1773,Basundia,বসুন্দিয়া,188
+1774,Chanchra,চাঁচড়া,188
+1775,Churamankati,চূড়ামনকাটি,188
+1776,Dearamodel,দেয়ারা মডেল,188
+1777,Fathehpur,ফতেপুর,188
+1778,Haibatpur,হৈবতপুর,188
+1779,Ichhali,ইছালী,188
+1780,Kachua,কচুয়া,188
+1781,Kashimpur,কাশিমপুর,188
+1782,Lebutala,লেবুতলা,188
+1783,Narendrapur,নরেন্দ্রপুর,188
+1784,Noapara,নওয়াপাড়া,188
+1785,Ramnagar,রামনগর,188
+1786,Upasahar,উপশহর,188
+1787,Bankra,বাঁকড়া,189
+1788,Gadkhali,গদখালী,189
+1789,Ganganandapur,গংগানন্দপুর,189
+1790,Hajirbagh,হাজিরবাগ,189
+1791,Jhikargachha,ঝিকরগাছা,189
+1792,Magura,মাগুরা,189
+1793,Nabharan,নাভারন,189
+1794,Nibaskhola,নির্বাসখোলা,189
+1795,Panisara,পানিসারা,189
+1796,Shankarpur,শংকরপুর,189
+1797,Shimulia,শিমুলিয়া,189
+1798,Bidyanandakati,বিদ্যানন্দকাটি,190
+1799,Gaurighona,গৌরীঘোনা,190
+1800,Hasanpur,হাসানপুর,190
+1801,Keshabpur,কেশবপুর,190
+1802,Majidpur,মজিদপুর,190
+1803,Mongolkot,মঙ্গলকোট,190
+1804,Panjia,পাঁজিয়া,190
+1805,Sagardari,সাগরদাঁড়ী,190
+1806,Satbaria,সাতবাড়িয়া,190
+1807,Sufalakati,সুফলাকাটি,190
+1808,Trimohini,ত্রিমোহিনী,190
+1809,Bhojgati,ভোজগাতি,191
+1810,Chaluahati,চালুয়াহাটি,191
+1811,Dhakuria,ঢাকুরিয়া,191
+1812,Durbadanga,দুর্বাডাংগা,191
+1813,Haridaskati,হরিদাসকাটি,191
+1814,Hariharnagar,হরিহরনগর,191
+1815,Jhanpa,ঝাঁপা,191
+1816,Kashimnagar,কাশিমনগর,191
+1817,Khanpur,খানপুর,191
+1818,Kheda Para,খেদাপাড়া,191
+1819,Kultia,কুলটিয়া,191
+1820,Manirampur,মনিরামপুর,191
+1821,Manoharpur,মনোহরপুর,191
+1822,Maswimnagar,মশ্মিমনগর,191
+1823,Nehalpur,নেহালপুর,191
+1824,Rohita,রোহিতা,191
+1825,Shyamkur,শ্যামকুড়,191
+1826,Bagachra,বাগআচড়া,192
+1827,Bahadurpur,বাহাদুরপুর,192
+1828,Benapole,বেনাপোল,192
+1829,Dihi,ডিহি,192
+1830,Goga,গোগা,192
+1831,Kayba,কায়বা,192
+1832,Lakshmanpur,লক্ষণপুর,192
+1833,Nizampur,নিজামপুর,192
+1834,Putkhali,পুটখালী,192
+1835,Sharsha,শার্শা,192
+1836,Ulshi,উলশী,192
+1837,Basanda,বাসন্ডা,193
+1838,Binoykati,বিনয়কাঠী,193
+1839,Gabha Ramchandrapur,গাভারামচন্দ্রপুর,193
+1840,Gabkhan Dhansiri,গাবখান ধানসিঁড়ি,193
+1841,Keora,কেওড়া,193
+1842,Kirtipasha,কীর্ত্তিপাশা,193
+1843,Nabagram,নবগ্রাম,193
+1844,Nathullabad,নথুলল্লাবাদ,193
+1845,Ponabalia,পোনাবালিয়া,193
+1846,Sekherhat,শেখেরহাট,193
+1847,Amua,আমুয়া,194
+1848,Awrabunia,আওরাবুনিয়া,194
+1849,Chenchri Rampur,চেঁচরীরামপুর,194
+1850,Kanthalia,কাঠালিয়া,194
+1851,Patkhalghata,পাটিখালঘাটা,194
+1852,Saulajalia,শৌলজালিয়া,194
+1853,Bharabpasha,ভৈরবপাশা,195
+1854,Dapdapia,দপদপিয়া,195
+1855,Kulkathi,কুলকাঠী,195
+1856,Kusanghal,কুশঙ্গল,195
+1857,Magar,মগর,195
+1858,Mollahat,মোল্লারহাট,195
+1859,Nachan Mohal,নাচনমহল,195
+1860,Ranapasha,রানাপাশা,195
+1861,Siddhakati,সিদ্ধকাঠী,195
+1862,Subidpur,সুবিদপুর,195
+1863,Baraia,বড়ইয়া,196
+1864,Galua,গালুয়া,196
+1865,Mathbari,মঠবাড়ী,196
+1866,Rajapur,রাজাপুর,196
+1867,Saturia,সাতুরিয়া,196
+1868,Suktagarh,শুক্তাগড়,196
+1869,Bhayna,ভায়না,197
+1870,Chandpur,চাঁদপুর,197
+1871,Daulatpur,দৌলতপুর,197
+1872,Joradaha,জোড়াদহ,197
+1873,Kapashatia,কাপাশহাটিয়া,197
+1874,Phalsi,ফলসী,197
+1875,Raghunathpur,রঘুনাথপুর,197
+1876,Taherhuda,তাহেরহুদা,197
+1877,Dogachhi,দোগাছি,198
+1878,Fursandi,ফুরসন্দি,198
+1879,Ganna,গান্না,198
+1880,Ghorshal,ঘোড়শাল,198
+1881,Halidhani,হলিধানী,198
+1882,Harishankarpur,হরিশংকরপুর,198
+1883,Kalicharanpur,কালীচরণপুর,198
+1884,Kumrabaria,কুমড়াবাড়ীয়া,198
+1885,Madhuhati,মধুহাটী,198
+1886,Moharajpur,মহারাজপুর,198
+1887,Naldanga,নলডাঙ্গা,198
+1888,Padmakar,পদ্মাকর,198
+1889,Paglakanai,পাগলাকানাই,198
+1890,Porahati,পোড়াহাটী,198
+1891,Sadhuhati,সাধুহাটী,198
+1892,Saganna,সাগান্না,198
+1893,Surat,সুরাট,198
+1894,Bara Bazar,বারবাজার,199
+1895,Jamal,জামাল,199
+1896,Kashtabhanga,কাষ্টভাঙ্গা,199
+1897,Kola,কোলা,199
+1898,Maliat,মালিয়াট,199
+1899,Niamatpur,নিয়ামতপুর,199
+1900,Rakhalgachhi,রাখালগাছি,199
+1901,Roygram,রায়গ্রাম,199
+1902,Simla Rokonpur,শিমলা-রোকনপুর,199
+1903,Sundarpur Durgapur,সুন্দরপুর-দূর্গাপুর,199
+1904,Trilochanpur,ত্রিলোচনপুর,199
+1905,Baluhar,বলুহর,200
+1906,Dora,দোড়া,200
+1907,Elangi,এলাঙ্গী,200
+1908,Kushna,কুশনা,200
+1909,Sabdalpur,সাবদালপুর,200
+1910,Azampur,আজমপুর,201
+1911,Banshbaria,বাঁশবাড়ীয়া,201
+1912,Fatehpur,ফতেপুর,201
+1913,Jadabpur,যাদবপুর,201
+1914,Kazirber,কাজীরবেড়,201
+1915,Manderbari,মান্দারবাড়ীয়া,201
+1916,Natima,নাটিমা,201
+1917,Nepa,নেপা,201
+1918,Pantha Para,পান্থপাড়া,201
+1919,Sbk,"এস, বি, কে",201
+1920,Shyamkur,শ্যামকুড়,201
+1921,Swaruppur,স্বরুপপুর,201
+1922,Abaipur,আবাইপুর,202
+1923,Bagura,বগুড়া,202
+1924,Dhalhara Chandra,ধলহরাচন্দ্র,202
+1925,Dignagar,দিগনগর,202
+1926,Dudhsar,দুধসর,202
+1927,Fulhari,ফুলহরি,202
+1928,Hakimpur,হাকিমপুর,202
+1929,Kancherkol,কাঁচেরকোল,202
+1930,Manoharpur,মনোহরপুর,202
+1931,Mirzapur,মির্জাপুর,202
+1932,Nityanandapur,নিত্যানন্দপুর,202
+1933,Sarutia,সারুটিয়া,202
+1934,Tribeni,ত্রিবেনী,202
+1935,Umedpur,উমেদপুর,202
+1936,Gopinathpur,গোপীনাথপুর,203
+1937,Raikali,রায়কালী,203
+1938,Rukindipur,রুকিন্দীপুর,203
+1939,Sonamukhi,সোনামূখী,203
+1940,Tilakpur,তিলকপুর,203
+1941,Amdai,আমদই,204
+1942,Bambu,বম্বু,204
+1943,Bhadsha,ভাদসা,204
+1944,Chak Barkat,চকবরকত,204
+1945,Dhalahar,ধলাহার,204
+1946,Dogachhi,দোগাছি,204
+1947,Jamalpur,জামালপুর,204
+1948,Mohammadabad,মোহাম্মদাবাদ,204
+1949,Puranapail,পুরানাপৈল,204
+1950,Ahmmedabad,আহম্মেদাবাদ,205
+1951,Matrai,মাত্রাই,205
+1952,Punat,পুনট,205
+1953,Udaypur,উদয়পুর,205
+1954,Zindarpur,জিন্দারপুর,205
+1955,Alampur,আলমপুর,206
+1956,Borail,বড়াইল,206
+1957,Boratara,বড়তারা,206
+1958,Mamudpur,মামুদপুর,206
+1959,Tulshiganga,তুলশীগংগা,206
+1960,Aolai,আওলাই,207
+1961,Atapur,আটাপুর,207
+1962,Aymarasulpur,আয়মারসুলপুর,207
+1963,Bagjana,বাগজানা,207
+1964,Balighata,বালিঘাটা,207
+1965,Dharanji,ধরঞ্জি,207
+1966,Kusumba,কুসুম্বা,207
+1967,Mohammadpur,মোহাম্মদপুর,207
+1968,Babuchhara,বাবুছড়া,208
+1969,Boalkhali,বোয়ালখালী,208
+1970,Dighinala,দিঘীনালা,208
+1971,Kabakhali,কবাখালী,208
+1972,Merung,মেরুং,208
+1973,Guimara,গুইমারা,209
+1974,Hafchari,হাফছড়ি,209
+1975,Sindukchari,সিন্দুকছড়ি,209
+1976,Golabari,গোলাবাড়ী,210
+1977,Kamalchhari,কমলছড়ি,210
+1978,Perachhara,পেরাছড়া,210
+1979,Sadar,খাগরাছড়ি সদর,210
+1980,Vaibonchora,ভাইবোনছড়া,210
+1981,Barmachhari,বর্মাছড়ি,211
+1982,Dulyatali,দুল্যাতলী,211
+1983,Lakshmichhari,লক্ষীছড়ি,211
+1984,Kayangghat,ক্যায়াংঘাট,212
+1985,Mahalchhari,মহালছড়ি,212
+1986,Maschhari,মাইসছড়ি,212
+1987,Mubachhari,মুবাছড়ি,212
+1988,Batnatoli,বাটনাতলী,213
+1989,Joggosola,যোগ্যছোলা,213
+1990,Manikchhari,মানিকছড়ি,213
+1991,Tinhatari,তিনটহরী,213
+1992,Amtali,আমতলি,214
+1993,Belchhari,বেলছড়ি,214
+1994,Bornal,বড়নাল,214
+1995,Gomti,গোমতি,214
+1996,Matiranga,মাটিরাঙ্গা,214
+1997,Taindang,তাইন্দং,214
+1998,Tubalchhari,তবলছড়ি,214
+1999,Chengi,চেংগী,215
+2000,Latiban,লতিবান,215
+2001,Logang,লোগাং,215
+2002,Panchhari,পানছড়ি,215
+2003,Ultachari,উল্টাছড়ি,215
+2004,Pathachhara,পাতাছড়া,216
+2005,Ramgarh,রামগড়,216
+2006,Amirpur,আমিরপুর,217
+2007,Baliadanga,বালিয়াডাঙ্গা,217
+2008,Batiaghata,বটিয়াঘাটা,217
+2009,Bhanderkote,ভান্ডারকোট,217
+2010,Gongarampur,গঙ্গারামপুর,217
+2011,Jalma,জলমা,217
+2012,Surkhali,সুরখালী,217
+2013,Bajua,বাজুয়া,218
+2014,Banishanta,বানিশান্তা,218
+2015,Dacope,দাকোপ,218
+2016,Kailasganj,কৈলাশগঞ্জ,218
+2017,Kamarkhola,কামারখোলা,218
+2018,Laudubi,লাউডোব,218
+2019,Pankhali,পানখালী,218
+2020,Sutarkhali,সুতারখালী,218
+2021,Tildanga,তিলডাঙ্গা,218
+2022,Arong Ghata,আড়ংঘাটা,219
+2023,Barakpur,বারাকপুর,219
+2024,Dighalia,দিঘলিয়া,219
+2025,Gazir Hat,গাজীরহাট,219
+2026,Jogipol,যোগীপোল,219
+2027,Senhati,সেনহাটি,219
+2028,Atlia,আটলিয়া,220
+2029,Dhamalia,ধামালিয়া,220
+2030,Dumuria,ডুমুরিয়া,220
+2031,Ghutudia,গুটুদিয়া,220
+2032,Khornia,খর্ণিয়া,220
+2033,Maguraghona,মাগুরাঘোনা,220
+2034,Magurkhali,মাগুরখালি,220
+2035,Raghunathpur,রঘুনাথপুর,220
+2036,Rangpur,রংপুর,220
+2037,Rudaghara,রুদাঘরা,220
+2038,Sahas,সাহস,220
+2039,Sarappur,শরাফপুর,220
+2040,Sobhana,শোভনা,220
+2041,Vandarpara,ভান্ডারপাড়া,220
+2042,Amadi,আমাদি,221
+2043,Bagali,বাগালী,221
+2044,Dakshin Bedkashi,দক্ষিণ বেদকাশী,221
+2045,Koyra,কয়রা,221
+2046,Maharajpur,মহারাজপুর,221
+2047,Maheshwaripur,মহেশ্বরীপুর,221
+2048,Uttar Bedkashi,উত্তর বেদকাশী,221
+2049,Chandkhali,চাঁদখালী,222
+2050,Deluti,দেলুটি,222
+2051,Gadaipur,গদাইপুর,222
+2052,Goroikhali,গড়ইখালী,222
+2053,Haridhali,হরিঢালী,222
+2054,Kapilmuni,কপিলমুনি,222
+2055,Laskar,লস্কর,222
+2056,Lata,লতা,222
+2057,Raruli,রাড়ুলী,222
+2058,Sholadana,সোলাদানা,222
+2059,Atragilatola,আটরা গিলাতলা,223
+2060,Damodar,দামোদর,223
+2061,Jamira,জামিরা,223
+2062,Phultala,ফুলতলা,223
+2063,Aijganti,আইচগাতী,224
+2064,Ghatbhogh,ঘাটভোগ,224
+2065,Naihati,নৈহাটি,224
+2066,Sreefaltala,শ্রীফলতলা,224
+2067,Tsb,টিএসবি,224
+2068,Ajgora,আজগড়া,225
+2069,Barasat,বারাসাত,225
+2070,Chagladoho,ছাগলাদহ,225
+2071,Madhupur,মধুপুর,225
+2072,Sochiadaho,সাচিয়াদাহ,225
+2073,Terokhada,তেরখাদা,225
+2074,Adampur,আদমপুর,226
+2075,Austagram,অষ্টগ্রাম সদর,226
+2076,Bangal Para,বাঙ্গালপাড়া,226
+2077,Deoghar,দেওঘর,226
+2078,Kalma,কলমা,226
+2079,Kastail,কাস্তুল,226
+2080,Khyerpurabdullahpur,খয়েরপুর-আব্দুল্লাপুর,226
+2081,Purba Austagram,পূর্ব অষ্টগ্রাম,226
+2082,Baliardi,বলিয়ার্দী,227
+2083,Dighirpar,দিঘীরপাড়,227
+2084,Dilalpur,দিলালপুর,227
+2085,Gazir Char,গাজিরচর,227
+2086,Halimpur,হালিমপুর,227
+2087,Hilachia,হিলচিয়া,227
+2088,Humaipur,হুমাইপুর,227
+2089,Kailag,কৈলাগ,227
+2090,Maij Char,মাইজচর,227
+2091,Pirijpur,পিরিজপুর,227
+2092,Sarar Char,সরারচর,227
+2093,Aganagar,আগানগর,228
+2094,Gazaria,গজারিয়া,228
+2095,Kalika Prasad,কালিকা প্রসাদ,228
+2096,Sadakpur,সাদেকপুর,228
+2097,Shibpur,শিবপুর,228
+2098,Shimulkandi,শিমুলকান্দি,228
+2099,Sreenagar,শ্রীনগর,228
+2100,Araibaria,আড়াইবাড়িয়া,229
+2101,Gobindapur,গোবিন্দপুর,229
+2102,Jinari,জিনারী,229
+2103,Pumdi,পুমদি,229
+2104,Sahedal,সাহেদল,229
+2105,Sidhla,সিদলা,229
+2106,Alonjori,এলংজুরী,230
+2107,Badla,বাদলা,230
+2108,Boribari,বড়িবাড়ি,230
+2109,Chauganga,চৌগাংগা,230
+2110,Dhanpur,ধনপুর,230
+2111,Itna,ইটনা,230
+2112,Joy Siddhi,জয়সিদ্ধি,230
+2113,Mriga,মৃগা,230
+2114,Raituti,রায়টুটি,230
+2115,Barogharia,বারঘড়িয়া,231
+2116,Dehunda,দেহুন্দা,231
+2117,Gujadia,গুজাদিয়া,231
+2118,Gundhar,গুনধর,231
+2119,Jafarabad,জাফরাবাদ,231
+2120,Joyka,জয়কা,231
+2121,Kadir Jangal,কাদিরজঙ্গল,231
+2122,Kiratan,কিরাটন,231
+2123,Niamatpur,নিয়ামতপুর,231
+2124,Noabad,নোয়াবাদ,231
+2125,Sutar Para,সুতারপাড়া,231
+2126,Achmita,আচমিতা,232
+2127,Banagram,বনগ্রাম,232
+2128,Chandpur,চান্দপুর,232
+2129,Jalalpur,জালালপুর,232
+2130,Kargaon,কারগাঁও,232
+2131,Lohajuri,লোহাজুরী,232
+2132,Masua,মসূয়া,232
+2133,Mumurdia,মুমুরদিয়া,232
+2134,Shahasram Dhuldia,সহশ্রাম ধুলদিয়া,232
+2135,Baulai,বৌলাই,233
+2136,Binnati,বিন্নাটি,233
+2137,Chauddasata,চৌদ্দশত,233
+2138,Dana Patali,দানাপাটুলী,233
+2139,Jasodal,যশোদল,233
+2140,Korsha Kariail,কর্শাকড়িয়াইল,233
+2141,Latibabad,লতিবাবাদ,233
+2142,Mahinanda,মহিনন্দ,233
+2143,Maij Khapan,মাইজখাপন,233
+2144,Maria,মারিয়া,233
+2145,Rashidabad,রশিদাবাদ,233
+2146,Chhaysuti,ছয়সূতী,234
+2147,Faridpur,ফরিদপুর,234
+2148,Gobaria Abdullahpur,গোবরিয়া আব্দুল্লাহপুর,234
+2149,Osmanpur,উছমানপুর,234
+2150,Ramdi,রামদী,234
+2151,Salua,সালুয়া,234
+2152,Bairati,বৈরাটি,235
+2153,Dhaki,ঢাকী,235
+2154,Ghagra,ঘাগড়া,235
+2155,Gopedighi,গোপদিঘী,235
+2156,Keorjori,কেওয়ারজোর,235
+2157,Khatkhal,কাটখাল,235
+2158,Mithamain,মিঠামইন,235
+2159,Chhatir Char,ছাতিরচর,236
+2160,Dampara,দামপাড়া,236
+2161,Gurai,গুরই,236
+2162,Jaraitala,জারইতলা,236
+2163,Karpasha,কারপাশা,236
+2164,Nikli,নিকলী সদর,236
+2165,Singpur,সিংপুর,236
+2166,Burudia,বুরুদিয়া,237
+2167,Chandi Pasha,চন্ডিপাশা,237
+2168,Char Faradi,চরফরাদি,237
+2169,Egarasindur,এগারসিন্দুর,237
+2170,Hosendi,হোসেনদি,237
+2171,Jangalia,জাঙ্গালিয়া,237
+2172,Narandi,নারান্দি,237
+2173,Patuavabga,পাটুয়াভাঙ্গা,237
+2174,Sukhia,সুখিয়া,237
+2175,Damiha,দামিহা,238
+2176,Dhala,ধলা,238
+2177,Digdair,দিগদাইর,238
+2178,Jawar,জাওয়ার,238
+2179,Rauti,রাউতি,238
+2180,Talganga,তালজাঙ্গা,238
+2181,Tarail Sachail,তাড়াইল-সাচাইল,238
+2182,Andharirjhar,আন্ধারীরঝাড়,239
+2183,Bangasonahat,বঙ্গসোনাহাট,239
+2184,Bhurungamari,ভূরুঙ্গামারী,239
+2185,Boldia,বলদিয়া,239
+2186,Char Bhurungamari,চরভূরুঙ্গামারী,239
+2187,Joymanirhat,জয়মনিরহাট,239
+2188,Paiker Chhara,পাইকেরছড়া,239
+2189,Pathordubi,পাথরডুবি,239
+2190,Shilkhuri,শিলখুড়ি,239
+2191,Tilai,তিলাই,239
+2192,Austomirchar,অষ্টমীর চর,240
+2193,Chilmari,,240
+2194,Nayerhat,নয়ারহাট,240
+2195,Ramna,রমনা,240
+2196,Raniganj,রাণীগঞ্জ,240
+2197,Thanahat,থানাহাট,240
+2198,Belgacha,বেলগাছা,241
+2199,Bhogdanga,ভোগডাঙ্গা,241
+2200,Ghogadaha,ঘোগাদহ,241
+2201,Holokhana,হলোখানা,241
+2202,Jatrapur,,241
+2203,Kanthalbari,কাঁঠালবাড়ী,241
+2204,Mogalbachha,মোগলবাসা,241
+2205,Panchgachi,পাঁচগাছি,241
+2206,Ballabher Khas,বল্লভেরখাস,242
+2207,Bamandanga,বামনডাঙ্গা,242
+2208,Berubari,বেরুবাড়ী,242
+2209,Bhitarband,ভিতরবন্দ,242
+2210,Hasnabad,হাসনাবাদ,242
+2211,Kachakata,কঁচাকাঁটা,242
+2212,Kaliganj,কালীগঞ্জ,242
+2213,Kedar,কেদার,242
+2214,Narayanpur,নারায়নপুর,242
+2215,Newashi,নেওয়াশী,242
+2216,Noonkhawa,নুনখাওয়া,242
+2217,Ramkhana,রামখানা,242
+2218,Royganj,রায়গঞ্জ,242
+2219,Santoshpur,সন্তোষপুর,242
+2220,Baravita,বড়ভিটা,243
+2221,Bhangamor,ভাঙ্গামোড়,243
+2222,Kashipur,কাশিপুর,243
+2223,Nawdanga,নাওডাঙ্গা,243
+2224,Phulbari,ফুলবাড়ী,243
+2225,Shimulbari,শিমুলবাড়ী,243
+2226,Bidyananda,বিদ্যানন্দ,244
+2227,Chakirpashar,চাকিরপশার,244
+2228,Chhinai,ছিনাই,244
+2229,Gharialdanga,ঘড়িয়ালডাঙ্গা,244
+2230,Nazimkhan,নাজিমখাঁন,244
+2231,Omar Majid,উমর মজিদ,244
+2232,Rajarhat,রাজারহাট,244
+2233,Char Rajibpur,রাজিবপুর,245
+2234,Kodailkati,কোদালকাটি,245
+2235,Mohanganj,মোহনগঞ্জ,245
+2236,Bandaber,বন্দবেড়,246
+2237,Char Shoulemari,চর শৌলমারী,246
+2238,Dantbhanga,দাঁতভাঙ্গা,246
+2239,Jadurchar,যাদুরচর,246
+2240,Raumari,রৌমারী,246
+2241,Saulmari,শৌলমারী,246
+2242,Bazra,বজরা,247
+2243,Begumganj,বেগমগঞ্জ,247
+2244,Buraburi,বুড়াবুড়ী,247
+2245,Daldalia,দলদলিয়া,247
+2246,Dhamserni,ধামশ্রেণী,247
+2247,Dharanibari,ধরণীবাড়ী,247
+2248,Durgapur,দুর্গাপুর,247
+2249,Gunaigachh,গুনাইগাছ,247
+2250,Hatia,হাতিয়া,247
+2251,Pandul,পান্ডুল,247
+2252,Saheber Alga,সাহেবের আলগা,247
+2253,Tabakpur,তবকপুর,247
+2254,Thetroy,থেতরাই,247
+2255,Bahadurpur,বাহাদুরপুর,248
+2256,Bahir Char,বাহিরচর,248
+2257,Chandgram,চাঁদগ্রাম,248
+2258,Dharampur,ধরমপুর,248
+2259,Juniadaha,জুনিয়াদহ,248
+2260,Mokarimpur,মোকারিমপুর,248
+2261,Adabaria,আদাবাড়ীয়া,249
+2262,Aria,আড়িয়া,249
+2263,Boalia,বোয়ালিয়া,249
+2264,Chilmari,চিলমারী,249
+2265,Daulatpur,দৌলতপুর,249
+2266,Hogalbaria,হোগলবাড়ীয়া,249
+2267,Khalishakundi,খলিশাকুন্ডি,249
+2268,Maricha,মরিচা,249
+2269,Mathurapur,মথুরাপুর,249
+2270,Pearpur,পিয়ারপুর,249
+2271,Philipnagar,ফিলিপনগর,249
+2272,Pragpur,প্রাগপুর,249
+2273,Ramkrishnapur,রামকৃষ্ণপুর,249
+2274,Refaitpur,রিফাইতপুর,249
+2275,Ambaria,আমবাড়ীয়া,250
+2276,Betbaria,বেতবাড়ীয়া,250
+2277,Gopagram,গোপগ্রাম,250
+2278,Janipur,জানিপুর,250
+2279,Joyntihazra,জয়ন্তীহাজরা,250
+2280,Khoksa,খোকসা,250
+2281,Osmanpur,ওসমানপুর,250
+2282,Samaspur,শোমসপুর,250
+2283,Shimulia,শিমুলিয়া,250
+2284,Bagulat,বাগুলাট,251
+2285,Chandpur,চাঁদপুর,251
+2286,Chapra,চাপড়া,251
+2287,Charsadipur,চরসাদীপুর,251
+2288,Jadu Boyra,যদুবয়রা,251
+2289,Jagannathpur,জগন্নাথপুর,251
+2290,Kaya,কয়া,251
+2291,Nandalalpur,নন্দলালপুর,251
+2292,Panti,পান্টি,251
+2293,Sadaki,সদকী,251
+2294,Shelaidaha,শিলাইদহ,251
+2295,Abdulpur,আব্দালপুর,252
+2296,Ailchara,আইলচারা,252
+2297,Alampur,আলামপুর,252
+2298,Bottail,বটতৈল,252
+2299,Gosind Durgapur,গোস্বামী দুর্গাপুর,252
+2300,Harinarayanpur,হরিনারায়নপুর,252
+2301,Hatas Haripur,হাটশ হরিপুর,252
+2302,Jhaudia,ঝাউদিয়া,252
+2303,Kanchanpur,কাঞ্চনপুর,252
+2304,Manohardia,মনোহরদিয়া,252
+2305,Paitkabari,পাটিকাবাড়ী,252
+2306,Ujangram,উজানগ্রাম ইউনিযন,252
+2307,Ziaraakhi,জিয়ারাখী,252
+2308,Ambaria,আমবাড়ীয়া,253
+2309,Amla,আমলা,253
+2310,Bahalbaria,বহলবাড়ীয়া,253
+2311,Baruipara,বারুইপাড়া,253
+2312,Chhatian,ছাতিয়ান,253
+2313,Chithulia,চিথলিয়া,253
+2314,Dhubail,ধূবইল,253
+2315,Fulbaria,ফুলবাড়ীয়া,253
+2316,Kursha,কুর্শা,253
+2317,Malihad,মালিহাদ,253
+2318,Poradaha,পোড়াদহ,253
+2319,Sardarpur,সদরপুর,253
+2320,Talbaria,তালবাড়ীয়া,253
+2321,Charfolcon,চর ফলকন,254
+2322,Charkadira,চর কাদিরা,254
+2323,Charkalkini,চর কালকিনি,254
+2324,Charlorench,চর লরেঞ্চ,254
+2325,Charmartin,চর মার্টিন,254
+2326,Hajirhat,হাজিরহাট,254
+2327,Patarir Hat,পাটারীরহাট,254
+2328,Saheberhat,সাহেবেরহাট,254
+2329,Torabgang,তোরাবগঞ্জ,254
+2330,Bangakha,বাঙ্গাখাঁ,255
+2331,Bhabaniganj,ভবানীগঞ্জ,255
+2332,Char Ruhita,চররুহিতা,255
+2333,Charramani Mohan,চররমনী মোহন,255
+2334,Dakshin Hamchadi,দক্ষিন হামছাদী,255
+2335,Dalal Bazar,দালাল বাজার,255
+2336,Laharkandi,লাহারকান্দি,255
+2337,Parbatinagar,পার্বতীনগর,255
+2338,Shak Char,শাকচর,255
+2339,Tiariganj,তেয়ারীগঞ্জ,255
+2340,Tum Char,টুমচর,255
+2341,Uttar Hamchadi,উত্তর হামছাদী,255
+2342,Bamni,বামনী,256
+2343,Charmohana,চর মোহনা,256
+2344,Charpata,চর পাতা,256
+2345,Keroa,কেরোয়া,256
+2346,Northcharababil,উত্তর চর আবাবিল,256
+2347,Northcharbangshi,উত্তর চর বংশী,256
+2348,Roypur,রায়পুর,256
+2349,Sonapur,সোনাপুর,256
+2350,South Char Bangshi,দক্ষিন চর বংশী,256
+2351,Southcharababil,দক্ষিন চর আবাবিল,256
+2352,Bhadur,ভাদুর,257
+2353,Bhatra,ভাটরা,257
+2354,Bholakot,ভোলাকোট,257
+2355,Chandipur,,257
+2356,Darbeshpur,দরবেশপুর,257
+2357,Ichhapur,ইছাপুর,257
+2358,Kanchanpur,কাঞ্চনপুর,257
+2359,Karpara,করপাড়া,257
+2360,Lamchar,লামচর,257
+2361,Noagaon,নোয়াগাঁও,257
+2362,Alekgander,আলেকজান্ডার,258
+2363,Borokheri,বড়খেড়ী,258
+2364,Char Gazi,চরগাজী,258
+2365,Charabdullah,চর আবদুল্যাহ,258
+2366,Charalgi,চর আলগী,258
+2367,Charbadam,চর বাদাম,258
+2368,Charporagacha,চর পোড়াগাছা,258
+2369,Charramiz,চর রমিজ,258
+2370,Bhadai,ভাদাই,259
+2371,Bhelabari,ভেলাবাড়ী,259
+2372,Durgapur,দূর্গাপুর,259
+2373,Kamalabari,কমলাবাড়ী,259
+2374,Mohishkhocha,মহিষখোচা,259
+2375,Palashi,পলাশী,259
+2376,Saptibari,সাপ্টিবাড়ী,259
+2377,Sarpukur,সারপুকুর,259
+2378,Barakhata,বড়খাতা,260
+2379,Bhalaguri,ভেলাগুড়ি,260
+2380,Daoabari,ডাউয়াবাড়ী,260
+2381,Fakir Para,ফকিরপাড়া,260
+2382,Goddimari,গড্ডিমারী,260
+2383,Gotamari,গোতামারী,260
+2384,Nowdabash,নওদাবাস,260
+2385,Patika Para,পাটিকাপাড়া,260
+2386,Saniajan,সানিয়াজান,260
+2387,Shingimari,সিংগীমারী,260
+2388,Sindurna,সিন্দুর্ণা,260
+2389,Tangbhanga,টংভাঙ্গা,260
+2390,Bhotemari,ভোটমারী,261
+2391,Chalbala,চলবলা,261
+2392,Chandrapur,চন্দ্রপুর,261
+2393,Dalagram,দলগ্রাম,261
+2394,Goral,গোড়ল,261
+2395,Kakina,কাকিনা,261
+2396,Modati,মদাতী,261
+2397,Tushbhandar,তুষভান্ডার,261
+2398,Barabari,বড়বাড়ী,262
+2399,Gokunda,গোকুন্ডা,262
+2400,Harati,হারাটি,262
+2401,Khuniagachh,খুনিয়াগাছ,262
+2402,Kulaghat,কুলাঘাট,262
+2403,Mahendranagar,মহেন্দ্রনগর,262
+2404,Mogalhat,মোগলহাট,262
+2405,Panchagram,পঞ্চগ্রাম,262
+2406,Rajpur,রাজপুর,262
+2407,Baura,বাউড়া,263
+2408,Burimari,বুড়িমারী,263
+2409,Dahagram,দহগ্রাম,263
+2410,Jagatber,জগতবেড়,263
+2411,Jongra,জোংড়া,263
+2412,Kuchlibari,কুচলিবাড়ী,263
+2413,Patgram,পাটগ্রাম,263
+2414,Sreerampur,শ্রীরামপুর,263
+2415,Baligram,বালীগ্রাম,264
+2416,Dasar,ডাসার,264
+2417,Gopalpur,গোপালপুর,264
+2418,Kazibakai,কাজীবাকাই,264
+2419,Nabagram,নবগ্রাম,264
+2420,Alinagar,আলীনগর,265
+2421,Basgari,বাঁশগাড়ী,265
+2422,Char Daulat Khan,চরদৌলতখান,265
+2423,Enayetnagor,এনায়েতনগর,265
+2424,Koyaria,কয়ারিয়া,265
+2425,Laxmipur,লক্ষীপুর,265
+2426,Purbo Enayetnagor,পূর্ব এনায়েতনগর,265
+2427,Ramjanpur,রমজানপুর,265
+2428,Sahebrampur,সাহেবরামপুর,265
+2429,Shikar Mangal,শিকারমঙ্গল,265
+2430,Bahadurpur,বাহাদুরপুর,266
+2431,Chilar Char,ছিলারচর,266
+2432,Dhurail,ধুরাইল,266
+2433,Dudkhali,দুধখালী,266
+2434,Ghatmajhi,ঘটমাঝি,266
+2435,Jhaoudi,ঝাউদী,266
+2436,Kalikapur,কালিকাপুর,266
+2437,Kendua,কেন্দুয়া,266
+2438,Khoajpur,খোয়াজপুর,266
+2439,Kunia,কুনিয়া,266
+2440,Mustafapur,মস্তফাপুর,266
+2441,Panchkhola,পাঁচখোলা,266
+2442,Pearpur,পেয়ারপুর,266
+2443,Rasti,রাস্তি,266
+2444,Sirkhara,শিড়খাড়া,266
+2445,Amgram,আমগ্রাম,267
+2446,Badar Pasha,বদরপাশা,267
+2447,Bajitpur,বাজিতপুর,267
+2448,Haridasdi Mahendradi,হরিদাসদী-মহেন্দ্রদী,267
+2449,Hossainpur,হোসেনপুর,267
+2450,Isibpur,ইশিবপুর,267
+2451,Kabirajpur,কবিরাজপুর,267
+2452,Kadambari,কদমবাড়ী,267
+2453,Khalia,খালিয়া,267
+2454,Paik Para,পাইকপাড়া,267
+2455,Rajoir,রাজৈর,267
+2456,Baheratalanorth,বহেরাতলা উত্তর,268
+2457,Baheratalasouth,বহেরাতলা দক্ষিণ,268
+2458,Bandarkhola,বন্দরখোলা,268
+2459,Banshkandi,বাঁশকান্দি,268
+2460,Bhadrasan,ভদ্রাসন,268
+2461,Bhandarikandi,ভান্ডারীকান্দি,268
+2462,Char Janajat,চরজানাজাত,268
+2463,Datta Para,দত্তপাড়া,268
+2464,Ditiyakhanda,দ্বিতীয়খন্ড,268
+2465,Kadirpur,কাদিরপুর,268
+2466,Kanthalbari,কাঁঠালবাড়ী,268
+2467,Kutubpur,কুতুবপুর,268
+2468,Matbarer Char,মাদবরেরচর,268
+2469,Nilakhi,নিলখি,268
+2470,Panch Char,পাঁচচর,268
+2471,Sannyasir Char,সন্যাসিরচর,268
+2472,Siruail,শিরুয়াইল,268
+2473,Umedpur,উমেদপুর,268
+2474,Atharokhada,আঠারখাদা,269
+2475,Birail Palita,বেরইল পলিতা,269
+2476,Bogia,বগিয়া,269
+2477,Chaulia,চাউলিয়া,269
+2478,Gopalgram,গোপালগ্রাম,269
+2479,Hazipur,হাজীপুর,269
+2480,Hazrapur,হাজরাপুর,269
+2481,Jagdal,জগদল,269
+2482,Kasundi,কছুন্দী,269
+2483,Kuchiamora,কুচিয়ামো,269
+2484,Maghi,মঘী,269
+2485,Raghobdair,রাঘবদাইড়,269
+2486,Satrijitpur,শত্রুজিৎপুর,269
+2487,Babukhali,বাবুখালী,270
+2488,Balidia,বালিদিয়া,270
+2489,Binodepur,বিনোদপুর,270
+2490,Digha,দীঘা,270
+2491,Mohammadpur,মহম্মদপুর,270
+2492,Nahata,নহাটা,270
+2493,Palashbaria,পলাশবাড়ীয়া,270
+2494,Rajapur,রাজাপুর,270
+2495,Arpara,আড়পাড়া,271
+2496,Bunagati,বুনাগাতী,271
+2497,Dhaneshwargati,ধনেশ্বরগাতী,271
+2498,Gongarampur,,271
+2499,Shalikha,শালিখা,271
+2500,Shatakhali,শতখালী,271
+2501,Talkhari,তালখড়ি,271
+2502,Amalsar,আমলসার,272
+2503,Dariapur,দ্বারিয়াপুর,272
+2504,Gayeshpur,গয়েশপুর,272
+2505,Kadir Para,কাদিরপাড়া,272
+2506,Nakol,নাকোল,272
+2507,Sabdalpur,সব্দালপুর,272
+2508,Sreekol,শ্রীকোল,272
+2509,Sreepur,শ্রীপুর,272
+2510,Bachamara,বাচামারা,273
+2511,Baghutia,বাঘুটিয়া,273
+2512,Chak Mirpur,চকমিরপুর,273
+2513,Charkatari,চরকাটারী,273
+2514,Dhamsar,ধামশ্বর,273
+2515,Jiyanpur,জিয়নপুর,273
+2516,Kalia,কলিয়া,273
+2517,Khalsi,খলশী,273
+2518,Baliakhora,বালিয়াখোড়া,274
+2519,Baniajuri,বানিয়াজুড়ী,274
+2520,Baratia,বড়টিয়া,274
+2521,Ghior,ঘিওর,274
+2522,Nali,নালী,274
+2523,Paila,পয়লা,274
+2524,Singjuri,সিংজুড়ী,274
+2525,Azimnagar,আজিমনগর,275
+2526,Baira,বয়রা,275
+2527,Balara,বলড়া,275
+2528,Balla,বাল্লা,275
+2529,Chala,চালা,275
+2530,Dhulsunra,ধূলশুড়া,275
+2531,Gala,গালা,275
+2532,Gopinathpur,গোপীনাথপুর,275
+2533,Harukandi,হারুকান্দি,275
+2534,Kanchanpur,কাঞ্চনপুর,275
+2535,Lesraganj,লেছড়াগঞ্জ,275
+2536,Ramkrishnapur,রামকৃঞ্চপুর,275
+2537,Sutalari,সুতালড়ী,275
+2538,Atigram,আটিগ্রাম,276
+2539,Betila Mitara,বেতিলা-মিতরা,276
+2540,Bhararia,ভাড়ারিয়া,276
+2541,Dighi,দিঘী,276
+2542,Garpara,গড়পাড়া,276
+2543,Hati Para,হাটিপাড়া,276
+2544,Jaigir,জাগীর,276
+2545,Krishnapur,কৃঞ্চপুর,276
+2546,Nabagram,নবগ্রাম,276
+2547,Putail,পুটাইল,276
+2548,Baliyati,বালিয়াটি,277
+2549,Baraid,বরাইদ,277
+2550,Daragram,দড়গ্রাম,277
+2551,Dhankora,ধানকোড়া,277
+2552,Dighalia,দিঘুলিয়া,277
+2553,Fukurhati,ফুকুরহাটি,277
+2554,Hargaz,হরগজ,277
+2555,Saturia,সাটুরিয়া,277
+2556,Tilli,তিল্লী,277
+2557,Arua,আরুয়া,278
+2558,Mohadebpur,মহাদেবপুর,278
+2559,Shibalaya,শিবালয়,278
+2560,Shimulia,শিমুলিয়া,278
+2561,Teota,তেওতা,278
+2562,Ulail,উলাইল,278
+2563,Uthali,উথলী,278
+2564,Baldhara,বলধারা,279
+2565,Boyra,বায়রা,279
+2566,Chandhar,চান্দহর,279
+2567,Charigram,চারিগ্রাম,279
+2568,Dhalla,ধল্লা,279
+2569,Jamirta,জার্মিতা,279
+2570,Jamsha,জামশা,279
+2571,Joy Mantap,জয়মন্টপ,279
+2572,Saista,শায়েস্তা,279
+2573,Singair,সিংগাইর,279
+2574,Talibpur,তালেবপুর,279
+2575,Bamondi,বামন্দী,280
+2576,Dhankhola,ধানখোলা,280
+2577,Kathuli,কাথুলী,280
+2578,Kazipur,কাজিপুর,280
+2579,Matmura,মটমুড়া,280
+2580,Raipur,,280
+2581,Shaharbati,সাহারবাটী,280
+2582,Shola Taka,ষোলটাকা,280
+2583,Tentulbaria,তেঁতুলবাড়ীয়া,280
+2584,Amda,আমদহ,281
+2585,Amjhupi,আমঝুপি,281
+2586,Buripota,বুড়িপোতা,281
+2587,Kutubpur,কতুবপুর,281
+2588,Pirojpur,পিরোজপুর,281
+2589,Bagowan,বাগোয়ান,282
+2590,Dariapur,দারিয়াপুর,282
+2591,Mahajanpur,মহাজনপুর,282
+2592,Monakhali,মোনাখালী,282
+2593,Barlekha,বড়লেখা,283
+2594,Barni,বর্ণি,283
+2595,Dakshinbhagdakshin,দক্ষিণভাগ (দক্ষিণ),283
+2596,Dakshinbhaguttar,দক্ষিণভাগ (উত্তর),283
+2597,Dasher Bazar,দাসেরবাজার,283
+2598,Nij Bahadurpur,নিজবাহাদুরপুর,283
+2599,Shahbajpurdakshin,দক্ষিণ শাহবাজপুর,283
+2600,Sujanagar,সুজানগর,283
+2601,Talimpur,তালিমপুর,283
+2602,Uttar Dakshinbhag,উত্তর শাহবাজপুর,283
+2603,Eastjuri,পূর্ব জুড়ী,284
+2604,Fultala,ফুলতলা,284
+2605,Goalbari,গোয়ালবাড়ী,284
+2606,Jaifarnagar,জায়ফরনগর,284
+2607,Paschim Juri,পশ্চিম জুড়ী,284
+2608,Sagarnal,সাগরনাল,284
+2609,Adampur,আদমপুর,285
+2610,Alinagar,আলী নগর,285
+2611,Islampur,ইসলামপুর,285
+2612,Kamalganj,কমলগঞ্জ,285
+2613,Madhabpur,মাধবপুর,285
+2614,Munshibazar,মুন্সিবাজার,285
+2615,Patanushar,পতনঊষার,285
+2616,Rahimpur,রহিমপুর,285
+2617,Shamshernagar,শমশেরনগর,285
+2618,Baramchal,বরমচাল,286
+2619,Bhatera,ভাটেরা,286
+2620,Bhukshimail,ভূকশিমইল,286
+2621,Brahman Bazar,ব্রাহ্মণবাজার,286
+2622,Hajipur,হাজীপুর,286
+2623,Joychandi,জয়চন্ডি,286
+2624,Kadirpur,কাদিপুর,286
+2625,Karmadha,কর্মধা,286
+2626,Kulaura,কুলাউড়া,286
+2627,Prithim Pasha,পৃথিমপাশা,286
+2628,Routhgaon,রাউৎগাঁও,286
+2629,Sharifpur,শরীফপুর,286
+2630,Tilagaon,টিলাগাঁও,286
+2631,Akhailkura,আখাইলকুড়া,287
+2632,Amtail,আমতৈল,287
+2633,Chandighat,চাঁদনীঘাট,287
+2634,Ekatuna,একাটুনা,287
+2635,Giasnagar,গিয়াসনগর,287
+2636,Kamalpur,কামালপুর,287
+2637,Kanakpur,কনকপুর,287
+2638,Khalilpur,খলিলপুর,287
+2639,Manumukh,মনুমুখ,287
+2640,Mostafapur,,287
+2641,Nazirabad,নাজিরাবাদ,287
+2642,Upper Kagabala,আপার কাগাবলা,287
+2643,Fatehpur,ফতেপুর,288
+2644,Kamar Chak,কামারচাক,288
+2645,Mansurnagar,মনসুরনগর,288
+2646,Munsibazar,মুন্সিবাজার,288
+2647,Panchgaon,পাঁচগাঁও,288
+2648,Rajnagar,রাজনগর,288
+2649,Tengra,টেংরা,288
+2650,Uttarbhag,উত্তরভাগ,288
+2651,Ashidron,আশিদ্রোন,289
+2652,Bhunabir,ভূনবীর,289
+2653,Kalapur,কালাপুর,289
+2654,Kalighat,কালীঘাট,289
+2655,Mirzapur,মির্জাপুর,289
+2656,Rajghat,রাজঘাট,289
+2657,Satgoan,সাতগাঁও,289
+2658,Sindurkhan,সিন্দুরখান,289
+2659,Sreemangal,শ্রীমঙ্গল,289
+2660,Baluakandi,বালুয়াকান্দী,290
+2661,Bausia,বাউশিয়া,290
+2662,Gazaria,গজারিয়া,290
+2663,Guagachhia,গুয়াগাছিয়া,290
+2664,Hossaindi,হোসেন্দী,290
+2665,Imampur,ইমামপুর,290
+2666,Tengarchar,টেংগারচর,290
+2667,Vaberchar,ভবেরচর,290
+2668,Baultali,বৌলতলী,291
+2669,Bejgaon,বেজগাঁও,291
+2670,Gaodia,গাওদিয়া,291
+2671,Haldia,হলদিয়া,291
+2672,Kalma,কলমা,291
+2673,Kanaksar,কনকসার,291
+2674,Khidir Para,খিদিরপাড়া,291
+2675,Kumarbhog,কুমারভোগ,291
+2676,Lohajang Teotia,লৌহজং-তেওটিয়া,291
+2677,Medini Mandal,মেদিনীমন্ডল,291
+2678,Adhara,আধারা,292
+2679,Bajra Jogini,বজ্রযোগিনী,292
+2680,Bangla Bazar,বাংলাবাজার,292
+2681,Char Kewar,চরকেওয়ার,292
+2682,Mahakali,মহাকালী,292
+2683,Mollahkandi,মোল্লাকান্দি,292
+2684,Panchasar,পঞ্চসার,292
+2685,Rampal,রামপাল,292
+2686,Silai,শিলই,292
+2687,Balur Char,বালুচর,293
+2688,Basail,বাসাইল,293
+2689,Bayaragadi,বয়রাগাদি,293
+2690,Chitrakot,চিত্রকোট,293
+2691,Ichhapur,ইছাপুরা,293
+2692,Jainsar,জৈনসার,293
+2693,Kayain,কেয়াইন,293
+2694,Kola,কোলা,293
+2695,Latabdi,লতাব্দী,293
+2696,Madhyapara,মধ্যপাড়া,293
+2697,Malkhanagar,মালখানগর,293
+2698,Rajanagar,রাজানগর,293
+2699,Rasunia,রশুনিয়া,293
+2700,Sekhornagar,শেখরনগার,293
+2701,Atpara,আটপাড়া,294
+2702,Baghra,বাঘড়া,294
+2703,Baraikhali,বাড়ৈখালী,294
+2704,Bhagyakul,ভাগ্যকুল,294
+2705,Birtara,বীরতারা,294
+2706,Hasara,হাসাড়া,294
+2707,Kola Para,কোলাপাড়া,294
+2708,Kukutia,কুকুটিয়া,294
+2709,Patabhog,পাটাভোগ,294
+2710,Rarikhal,রাঢ়ীখাল,294
+2711,Shamshiddi,শ্যামসিদ্দি,294
+2712,Sholaghar,ষোলঘর,294
+2713,Sreenagar,শ্রীনগর,294
+2714,Tantar,তন্তর,294
+2715,Abdullahpur,আব্দুল্লাপুর,295
+2716,Arial,আড়িয়ল,295
+2717,Autshahi,আউটশাহী,295
+2718,Baligaon,বালিগাঁও,295
+2719,Betka,বেতকা,295
+2720,Dhipur,ধীপুর,295
+2721,Dighir Para,দিঘীরপাড়,295
+2722,Hasail Banari,হাসাইল বানারী,295
+2723,Jashalong,যশলং,295
+2724,Kamarkhara,কামারখাড়া,295
+2725,Kathadia Shimulia,কাঠাদিয়া শিমুলিয়া,295
+2726,Panchgaon,পাঁচগাও,295
+2727,Sonarang Tongibari,সোনারং টংগিবাড়ী,295
+2728,Bhaluka,ভালুকা,296
+2729,Birunia,বিরুনিয়া,296
+2730,Dakatia,ডাকাতিয়া,296
+2731,Dhitpur,ধীতপুর,296
+2732,Habirbari,হবিরবাড়ী,296
+2733,Kachina,কাচিনা,296
+2734,Mallikbari,মল্লিকবাড়ী,296
+2735,Meduary,মেদুয়ারী,296
+2736,Rajai,রাজৈ,296
+2737,Uthura,উথুরা,296
+2738,Varadoba,ভরাডোবা,296
+2739,Baghber,বাঘবেড়,297
+2740,Dakshin Maij Para,দক্ষিণ মাইজপাড়া,297
+2741,Dobaura,ধোবাউড়া,297
+2742,Gamaritala,গামারীতলা,297
+2743,Ghoshgaon,ঘোষগাঁও,297
+2744,Goatala,গোয়াতলা,297
+2745,Pora Kandulia,পোড়াকান্দুলিয়া,297
+2746,Asimpatuli,আছিমপাটুলী,298
+2747,Bakta,বাক্তা,298
+2748,Balian,বালিয়ান,298
+2749,Bhabanipur,ভবানীপুর,298
+2750,Deokhola,দেওখোলা,298
+2751,Enayetpur,এনায়েতপুর,298
+2752,Fulbaria,ফুলবাড়ীয়া,298
+2753,Kaladaha,কালাদহ,298
+2754,Kushmail,কুশমাইল,298
+2755,Naogaon,নাওগাঁও,298
+2756,Putijana,পুটিজানা,298
+2757,Radhakanai,রাধাকানাই,298
+2758,Rangamatia,রাঙ্গামাটিয়া,298
+2759,Balia,বালিয়া,299
+2760,Baola,বওলা,299
+2761,Bhaitkandi,ভাইটকান্দি,299
+2762,Payari,পয়ারী,299
+2763,Phulpur,ফুলপুর,299
+2764,Rahimganj,রহিমগঞ্জ,299
+2765,Rambhadrapur,রামভদ্রপুর,299
+2766,Rupasi,রূপসী,299
+2767,Sandhara,ছনধরা,299
+2768,Singheshwar,সিংহেশ্বর,299
+2769,Barabaria,বারবাড়িয়া,300
+2770,Barobaria,বারবারিয়া,300
+2771,Char Algi,চরআলগী,300
+2772,Datter Bazar,দত্তেরবাজার,300
+2773,Gaffargaon,গফরগাঁও,300
+2774,Jessora,যশরা,300
+2775,Langair,লংগাইর,300
+2776,Mashakhali,মশাখালী,300
+2777,Nigair,নিগুয়ারী,300
+2778,Paithal,পাইথল,300
+2779,Panchbhag,পাঁচবাগ,300
+2780,Raona,রাওনা,300
+2781,Saltia,সালটিয়া,300
+2782,Tengaba,টাংগাব,300
+2783,Usthi,উস্থি,300
+2784,Achintapur,অচিন্তপুর,301
+2785,Bhangnamari,ভাংনামারী,301
+2786,Bokainagar,বোকাইনগর,301
+2787,Douhakhola,ডৌহাখলা,301
+2788,Gouripur,গৌরীপুর,301
+2789,Mailakanda,মইলাকান্দা,301
+2790,Maoha,মাওহা,301
+2791,Ramgopalpur,রামগোপালপুর,301
+2792,Sahanati,সহনাটি,301
+2793,Sidhla,সিধলা,301
+2794,Amtail,আমতৈল,302
+2795,Bhubankura,ভূবনকুড়া,302
+2796,Bildora,বিলডোরা,302
+2797,Dhara,ধারা,302
+2798,Dhurail,ধুরাইল,302
+2799,Gazir Bhita,গাজিরভিটা,302
+2800,Haluaghat,হালুয়াঘাট,302
+2801,Jugli,জুগলী,302
+2802,Kaichapur,কৈচাপুর,302
+2803,Narail,নড়াইল,302
+2804,Sakuai,শাকুয়াই,302
+2805,Swadeshi,স্বদেশী,302
+2806,Atharabari,আঠারবাড়ী,303
+2807,Barahit,বড়হিত,303
+2808,Ishwarganj,ঈশ্বরগঞ্জ,303
+2809,Jatia,জাটিয়া,303
+2810,Maijbagh,মাইজবাগ,303
+2811,Mogtola,মগটুলা,303
+2812,Rajibpur,রাজিবপুর,303
+2813,Sarisha,সরিষা,303
+2814,Sohagi,সোহাগী,303
+2815,Tarundia,তারুন্দিয়া,303
+2816,Uchakhila,উচাখিলা,303
+2817,Baragram,বড়গ্রাম,304
+2818,Basati,বাশাটি,304
+2819,Daogaon,দাওগাঁও,304
+2820,Dulla,দুল্লা,304
+2821,Ghoga,ঘোগা,304
+2822,Kashimpur,কাশিমপুর,304
+2823,Kheruajani,খেরুয়াজানী,304
+2824,Kumarghata,কুমারগাতা,304
+2825,Mankon,মানকোন,304
+2826,Tarati,তারাটি,304
+2827,Ashtadhar,অষ্টধার,305
+2828,Bhabkhali,ভাবখালী,305
+2829,Borar Char,চর ঈশ্বরদিয়া,305
+2830,Bororchar,বোররচর,305
+2831,Charnilaxmia,চরনিলক্ষিয়া,305
+2832,Dapunia,দাপুনিয়া,305
+2833,Ghagra,ঘাগড়া,305
+2834,Khagdahar,খাগডহর,305
+2835,Kushtia,কুষ্টিয়া,305
+2836,Paranganj,পরানগঞ্জ,305
+2837,Sirta,সিরতা,305
+2838,Achargaon,আচারগাঁও,306
+2839,Batagoir,চর বেতাগৈর,306
+2840,Chandipasha,চন্ডীপাশা,306
+2841,Gangail,গাংগাইল,306
+2842,Jahangirpur,জাহাঙ্গীরপুর,306
+2843,Kharua,খারুয়া,306
+2844,Muajjempur,মোয়াজ্জেমপুর,306
+2845,Musuli,মুশুল্লী,306
+2846,Nandail,নান্দাইল,306
+2847,Rajgati,রাজগাতী,306
+2848,Sherpur,শেরপুর,306
+2849,Singrail,সিংরইল,306
+2850,বীর বেতাগৈর ইউনিয়ন,বীর বেতাগৈর,306
+2851,Balikhan,বালিখা,307
+2852,Banihala,বানিহালা,307
+2853,Biska,বিস্কা,307
+2854,Dhakua,ঢাকুয়া,307
+2855,Galagaon,গালাগাঁও,307
+2856,Kakni,কাকনী,307
+2857,Kamargaon,কামারগাঁও,307
+2858,Kamaria,কামারিয়া,307
+2859,Rampur,রামপুর,307
+2860,Tarakanda,তারাকান্দা,307
+2861,Amirabari,আমিরাবাড়ী,308
+2862,Bailar,বৈলর,308
+2863,Bali Para,বালিপাড়া,308
+2864,Dhanikhola,ধানীখোলা,308
+2865,Harirampur,হরিরামপুর,308
+2866,Kanihari,কানিহারী,308
+2867,Kanthal,কাঁঠাল,308
+2868,Mathbari,মঠবাড়ী,308
+2869,Mokshapur,মোক্ষপুর,308
+2870,Rampur,রামপুর,308
+2871,Sakhua,সাখুয়া,308
+2872,Trishal,ত্রিশাল,308
+2873,Ahsanganj,আহসানগঞ্জ,309
+2874,Bhopara,ভোঁপাড়া,309
+2875,Bisha,বিশা,309
+2876,Hatkalu Para,হাটকালুপাড়া,309
+2877,Kalikapur,কালিকাপুর,309
+2878,Maniari,মনিয়ারী,309
+2879,Panchupur,পাঁচুপুর,309
+2880,Sahagola,শাহাগোলা,309
+2881,Adhaipur,আধাইপুর,310
+2882,Badalgachhi,বদলগাছী,310
+2883,Balubhara,বালুভরা,310
+2884,Bilasbari,বিলাশবাড়ী,310
+2885,Kola,কোলা,310
+2886,Mathurapur,মথুরাপুর,310
+2887,Mithapur,মিঠাপুর,310
+2888,Pahar Pur,পাহাড়পুর,310
+2889,Agra Digun,আগ্রাদ্বিগুন,311
+2890,Alampur,আলমপুর,311
+2891,Aranagar,আড়ানগর,311
+2892,Dhamoirhat,ধামইরহাট,311
+2893,Isabpur,ইসবপুর,311
+2894,Jahanpur,জাহানপুর,311
+2895,Khelna,খেলনা,311
+2896,Omar,উমার,311
+2897,Bhimpur,ভীমপুর,312
+2898,Chandas,চাঁন্দাশ,312
+2899,Cheragpur,চেরাগপুর,312
+2900,Enayetpur,এনায়েতপুর,312
+2901,Hatur,হাতুড়,312
+2902,Khajur,খাজুর,312
+2903,Mahadebpur,মহাদেবপুর,312
+2904,Roygaon,রাইগাঁ,312
+2905,Safapur,সফাপুর,312
+2906,Uttargram,উত্তরগ্রাম,312
+2907,Bhalain,ভালাইন,313
+2908,Bharso,ভারশো,313
+2909,Bisnopur,বিষ্ণপুর,313
+2910,Ganeshpur,গনেশপুর,313
+2911,Kalikapur,কালিকাপুর,313
+2912,Kanso Para,কাঁশোপাড়া,313
+2913,Kashab,কশব,313
+2914,Kosomba,কুসুম্বা,313
+2915,Mainani,মৈনম,313
+2916,Manda,মান্দা,313
+2917,Nurullabad,নূরুল্যাবাদ,313
+2918,Paranpur,পরানপুর,313
+2919,Prasadpur,প্রসাদপুর,313
+2920,Tentulia,তেঁতুলিয়া,313
+2921,Baktiarpur,বক্তারপুর,314
+2922,Balihar,বলিহার,314
+2923,Barshail,বর্ষাইল,314
+2924,Boalia,বোয়ালিয়া,314
+2925,Chandipur,চন্ডিপুর,314
+2926,Dubalhati,দুবলহাটী,314
+2927,Hapania,হাপানিয়া,314
+2928,Hashaighari,হাঁসাইগাড়ী,314
+2929,Kritipur,কির্ত্তিপুর,314
+2930,Sailgachhi,শৈলগাছী ইউনিযন,314
+2931,Sekherpur,শিকারপুর,314
+2932,Tilakpur,তিলোকপুর,314
+2933,Bahadurpur,বাহাদুরপুর,315
+2934,Bhabicha,ভাবিচা,315
+2935,Chandan Nagar,চন্দননগর,315
+2936,Hajinagar,হাজীনগর,315
+2937,Niamatpur,নিয়ামতপুর,315
+2938,Paroil,পাড়ইল,315
+2939,Rasulpur,রসুলপুর,315
+2940,Sreemantapur,শ্রীমন্তপুর,315
+2941,Akbarpur,আকবরপুর,316
+2942,Amair,আমাইড়,316
+2943,Dibar,দিবর,316
+2944,Ghasnagar,ঘষনগর,316
+2945,Krishnapur,কৃষ্ণপুর,316
+2946,Matindhar,মাটিন্দর,316
+2947,Nazipur,নজিপুর,316
+2948,Nirmail,নিমইল,316
+2949,Patichrara,পাটিচড়া,316
+2950,Patnitala,পত্নীতলা,316
+2951,Shihara,শিহাড়া,316
+2952,Chhaor,ছাওড়,317
+2953,Ganguria,গাঙ্গুরিয়া,317
+2954,Ghatnagar,ঘাটনগর,317
+2955,Masidpur,মশিদপুর,317
+2956,Nithpur,নিতপুর,317
+2957,Tentulia,তেঁতুলিয়া,317
+2958,Borgoca,বরগাছা,318
+2959,Ekdala,একডালা,318
+2960,Gona,গোনা,318
+2961,Kaligram,কালিগ্রাম,318
+2962,Kashimpur,কাশিমপুর,318
+2963,Khatteshawr,খট্টেশ্বর রাণীনগর,318
+2964,Mirat,মিরাট,318
+2965,Parail,পারইল,318
+2966,Aihai,আইহাই,319
+2967,Goala,গোয়ালা,319
+2968,Pathari,পাতাড়ী,319
+2969,Sapahar,সাপাহার,319
+2970,Shironti,শিরন্টী,319
+2971,Tilna,তিলনা,319
+2972,Babrahasla,বাবরা-হাচলা,320
+2973,Bauisena,বাঐসোনা,320
+2974,Boronaleliasabad,বড়নাল-ইলিয়াছাবাদ,320
+2975,Chacuri,চাচুড়ী,320
+2976,Hamidpur,হামিদপুর,320
+2977,Joynagar,জয়নগর,320
+2978,Kalabaria,কলাবাড়ীয়া,320
+2979,Khashial,খাসিয়াল,320
+2980,Mauli,মাউলী,320
+2981,Pahardanga,পহরডাঙ্গা,320
+2982,Patchgram,পাঁচগ্রাম,320
+2983,Peruli,পেড়লী,320
+2984,Purulia,পুরুলিয়া,320
+2985,Salamabad,সালামাবাদ,320
+2986,Dighalia,দিঘলিয়া,321
+2987,Itna,ইতনা,321
+2988,Joypur,জয়পুর,321
+2989,Kashipur,কাশিপুর,321
+2990,Kotakul,কোটাকোল,321
+2991,Lahuria,লাহুড়িয়া,321
+2992,Lakshmipasha,লক্ষীপাশা,321
+2993,Lohagara,লোহাগড়া,321
+2994,Mallikpur,মল্লিকপুর,321
+2995,Naldi,নলদী,321
+2996,Noagram,নোয়াগ্রাম,321
+2997,Shalnagar,শালনগর,321
+2998,Auria,আউড়িয়া,322
+2999,Bashgram,বাশগ্রাম,322
+3000,Bhadrabila,ভদ্রবিলা,322
+3001,Bichhali,বিছালী,322
+3002,Chandibarpur,চন্ডিবরপুর,322
+3003,Habokhali,হবখালী,322
+3004,Kalora,কলোড়া,322
+3005,Maij Para,মাইজপাড়া,322
+3006,Mulia,মুলিয়া,322
+3007,Sahabad,শাহাবাদ,322
+3008,Sheikhati,সেখহাটী,322
+3009,Singasolpur,সিঙ্গাশোলপুর,322
+3010,Tularampur,তুলারামপুর,322
+3011,Bishnandi,বিশনন্দী,323
+3012,Brahammandi,ব্রা‏হ্মন্দী,323
+3013,Duptara,দুপ্তারা,323
+3014,Fatehpur,ফতেপুর,323
+3015,Haizadi,হাইজাদী,323
+3016,Kala Paharia,কালাপাহাড়িয়া,323
+3017,Khagakanda,খাগকান্দা,323
+3018,Mahmudpur,মাহমুদপুর,323
+3019,Satgram,সাতগ্রাম,323
+3020,Uchitpura,উচিৎপুরা,323
+3021,Bandar,বন্দর,324
+3022,Dhamgar,ধামগড়,324
+3023,Kolagathia,কলাগাছিয়া,324
+3024,Madanpur,মদনপুর,324
+3025,Musapur,মুছাপুর,324
+3026,Alir Tek,আলিরটেক,325
+3027,Baktaballi,বক্তাবলী,325
+3028,Enayetnagar,এনায়েত নগর,325
+3029,Fatullah,ফতুল্লা,325
+3030,Gognagar,গোগনগর,325
+3031,Kashipur,কাশীপুর,325
+3032,Kutubpur,কুতুবপুর,325
+3033,Bholaba,ভোলাব,326
+3034,Bhulta,ভূলতা,326
+3035,Daudpur,দাউদপুর,326
+3036,Golakandail,গোলাকান্দাইল,326
+3037,Kayet Para,কায়েতপাড়া,326
+3038,Mura Para,মুড়াপাড়া,326
+3039,Rupganj,রূপগঞ্জ,326
+3040,Baidyer Bazar,বৈদ্যেরবাজার,327
+3041,Baradi,বারদী,327
+3042,Jampur,জামপুর,327
+3043,Kanchpur,কাচপুর,327
+3044,Mugra Para,মোগরাপাড়া,327
+3045,Noagaon,নোয়াগাঁও,327
+3046,Pirijpur,পিরোজপুর,327
+3047,Sadipur,সাদীপুর,327
+3048,Sanmandi,সনমান্দি,327
+3049,Shambhupura,শম্ভুপুরা,327
+3050,Amlaba,আমলাব,328
+3051,Bajnaba,বাজনাব,328
+3052,Belabo,বেলাব,328
+3053,Binyabaid,বিন্নাবাইদ,328
+3054,Charuzilab,চরউজিলাব,328
+3055,Naraynpur,নারায়ণপুর,328
+3056,Patuli,পাটুলী,328
+3057,Sallabad,সল্লাবাদ,328
+3058,Bara Chapa,বড়চাপা,329
+3059,Chalak Char,চালাকচর,329
+3060,Chandanbari,চন্দনবাড়ী,329
+3061,Char Mandalia,চরমান্দালিয়া,329
+3062,Daulatpur,দৌলতপুর,329
+3063,Ekduaria,একদুয়ারিয়া,329
+3064,Gotashia,গোতাশিয়া,329
+3065,Kanchikata,কাচিকাটা,329
+3066,Khidirpur,খিদিরপুর,329
+3067,Krishnapur,কৃষ্ণপুর,329
+3068,Lebutala,লেবুতলা,329
+3069,Shukundi,শুকুন্দি,329
+3070,Alokbali,আলোকবালী,330
+3071,Amdia,আমদিয়া,330
+3072,Char Dighaldi,চরদিঘলদী ইউনয়ন,330
+3073,Chinishpur,চিনিশপুর,330
+3074,Hajipur,হাজীপুর,330
+3075,Karimpur,করিমপুর,330
+3076,Khathalia,কাঠালিয়া,330
+3077,Mahishasura,মহিষাশুড়া,330
+3078,Meher Para,মেহেড়পাড়া,330
+3079,Nazarpur,নজরপুর,330
+3080,Nuralapur,নূরালাপুর,330
+3081,Paikar Char,পাইকারচর,330
+3082,Panchdona,পাঁচদোনা,330
+3083,Silmandi,শিলমান্দী,330
+3084,Char Sindur,চরসিন্দুর,331
+3085,Danga,ডাংঙ্গা,331
+3086,Gazaria,গজারিয়া,331
+3087,Jinardi,জিনারদী,331
+3088,Adiabad,আদিয়াবাদ,332
+3089,Alipura,অলিপুরা,332
+3090,Amirganj,আমিরগঞ্জ,332
+3091,Banshgari,বাঁশগাড়ী,332
+3092,Chanderkandi,চান্দেরকান্দি,332
+3093,Chandpur,চানপুর,332
+3094,Char Aralia,চরআড়ালিয়া,332
+3095,Char Madhua,চরমধুয়া,332
+3096,Char Subuddi,চরসুবুদ্দি,332
+3097,Daukar Char,ডৌকারচর,332
+3098,Hairmara,হাইরমারা,332
+3099,Maheshpur,মহেষপুর,332
+3100,Marjal,মরজাল,332
+3101,Mirzanagar,মির্জানগর,332
+3102,Mirzapur,মির্জাপুর,332
+3103,Mirzarchar,মির্জারচর,332
+3104,Musapur,মুছাপুর,332
+3105,Nilakhya,নিলক্ষ্যা,332
+3106,Palashtali,পলাশতলী,332
+3107,Paratali,পাড়াতলী,332
+3108,Radhanagar,রাধানগর,332
+3109,Roypura,রায়পুরা,332
+3110,Sreenagar,শ্রীনগর,332
+3111,Uttar Bakharnagar,উত্তর বাখরনগর,332
+3112,Ayubpur,আয়ুবপুর,333
+3113,Baghaba,বাঘাব,333
+3114,Chak Radha,চক্রধা,333
+3115,Dulalpur,দুলালপুর,333
+3116,Josar,যোশর,333
+3117,Joynagar,জয়নগর,333
+3118,Masimpur,মাছিমপুর,333
+3119,Putia,পুটিয়া,333
+3120,Sadhar Char,সাধারচর,333
+3121,Bagatipara,বাগাতিপাড়া,334
+3122,Dayarampur,দয়ারামপুর,334
+3123,Faguardiar,ফাগুয়ারদিয়াড়,334
+3124,Jamnagar,জামনগর,334
+3125,Panka,পাঁকা,334
+3126,Baraigram,বড়াইগ্রাম,335
+3127,Chandi,চান্দাই,335
+3128,Gopalpur,গোপালপুর,335
+3129,Joari,জোয়াড়ী,335
+3130,Jonail,জোনাইল,335
+3131,Majgoan,মাঝগাও,335
+3132,Nagar,নগর,335
+3133,Biaghat,বিয়াঘাট,336
+3134,Chapila,চাপিলা,336
+3135,Dharabarisha,ধারাবারিষা,336
+3136,Khubjipur,খুবজীপুর,336
+3137,Moshinda,মসিন্দা,336
+3138,Nazirpur,নাজিরপুর,336
+3139,Arbab,আড়বাব,337
+3140,Arjunpur Boromhati,অর্জুনপুর বরমহাটী,337
+3141,Bilmaria,বিলমাড়িয়া,337
+3142,Changdhupail,চংধুপইল,337
+3143,Duaria,দুয়ারিয়া,337
+3144,Durduria,দুড়দুরিয়া,337
+3145,Ishwardi,ঈশ্বরদী,337
+3146,Kadam Chilan,কদিমচিলান,337
+3147,Lalpur,লালপুর,337
+3148,Oalia,ওয়ালিয়া,337
+3149,Biprobelghoria,বিপ্রবেলঘড়িয়া,338
+3150,Brahmapur,ব্রহ্মপুর,338
+3151,Khajura,খাজুরা,338
+3152,Madhnagar,মাধনগর,338
+3153,Piprul,পিপরুল,338
+3154,Barahorispur,বড়হরিশপুর,339
+3155,Chhatni,ছাতনী,339
+3156,Dighapatia,দিঘাপতিয়া,339
+3157,Halsa,হালসা,339
+3158,Kaphuria,কাফুরিয়া,339
+3159,Lakshmipur Kholaba,লক্ষীপুর খোলাবাড়িয়া,339
+3160,Tebaria,তেবাড়িয়া,339
+3161,Chamari,চামারী,340
+3162,Chaugram,চৌগ্রাম,340
+3163,Chhatar Dighi,ছাতারদিঘী,340
+3164,Dahia,ডাহিয়া,340
+3165,Hatiandaha,হাতিয়ানদহ,340
+3166,Italy,ইটালী,340
+3167,Kalam,কলম,340
+3168,Lalore,লালোর,340
+3169,Ramanandakhajura,রামান্দখাজুরা,340
+3170,Sherkul,শেরকোল,340
+3171,Sukash,শুকাশ,340
+3172,Tajpur,তাজপুর,340
+3173,Baniajan,বানিয়াজান,341
+3174,Duaz,দুওজ,341
+3175,Loneshwar,লুনেশ্বর,341
+3176,Sarmaisa,স্বরমুশিয়া,341
+3177,Sonai,শুনই,341
+3178,Sukhari,সুখারী,341
+3179,Teligati,তেলিগাতী,341
+3180,Asma,আসমা,342
+3181,Barhatta,বারহাট্টা,342
+3182,Baushi,বাউশী,342
+3183,Chhiram,চিরাম,342
+3184,Roypur,রায়পুর,342
+3185,Sahata,সাহতা,342
+3186,Singdha,সিংধা,342
+3187,Bakaljora,বাকলজোড়া,343
+3188,Birisiri,বিরিশিরি,343
+3189,Chandigarh,চণ্ডিগড়,343
+3190,Durgapur,দূর্গাপুর,343
+3191,Gaokandia,গাঁওকান্দিয়া,343
+3192,Kakairgara,কাকৈরগড়া,343
+3193,Kullagora,কুল্লাগড়া,343
+3194,Borokhapon,বড়খাপন,344
+3195,Kailati,কৈলাটী,344
+3196,Kalmakanda,কলমাকান্দা,344
+3197,Kharnai,খারনৈ,344
+3198,Lengura,লেংগুরা,344
+3199,Nazirpur,নাজিরপুর,344
+3200,Pogla,পোগলা,344
+3201,Rongchati,রংছাতি,344
+3202,Asujia,আশুজিয়া,345
+3203,Balaishimul,বলাইশিমুল,345
+3204,Chirang,চিরাং,345
+3205,Dalpa,দলপা,345
+3206,Garadoba,গড়াডোবা,345
+3207,Gonda,গণ্ডা,345
+3208,Kandiura,কান্দিউড়া,345
+3209,Mashka,মাসকা,345
+3210,Muzafarpur,মোজাফরপুর,345
+3211,Noapara,নওপাড়া,345
+3212,Paikura,পাইকুড়া,345
+3213,Roailbariamtala,রোয়াইলবাড়ী আমতলা,345
+3214,Sandikona,সান্দিকোনা,345
+3215,Chakua,চাকুয়া,346
+3216,Gazipur,গাজীপুর,346
+3217,Khaliajuri,খালিয়াজুরী,346
+3218,Krishnapur,কৃষ্ণপুর,346
+3219,Mendipur,মেন্দিপুর,346
+3220,Nagar,নগর,346
+3221,Chandgaon,চানগাঁও,347
+3222,Fatehpur,ফতেপুর,347
+3223,Gobindasree,গেবিন্দশ্রী,347
+3224,Kaitail,কাইটাল,347
+3225,Madan,মদন,347
+3226,Maghan,মাঘান,347
+3227,Nayekpur,নায়েকপুর,347
+3228,Tiasree,তিয়শ্রী,347
+3229,Barkashia Biramp,বড়কাশিয়া-বিরামপুর,348
+3230,Borokashiabirampur,বড়কাশিয়া বিরামপুর,348
+3231,Borotolibanihari,বড়তলী বানিহারী,348
+3232,Gaglajur,গাগলাজুর,348
+3233,Maghan Siadhar,মাঘান সিয়াদার,348
+3234,Samaj Sahildeo,সমাজ সহিলদেও,348
+3235,Suair,সুয়াইর,348
+3236,Amtala,আমতলা,349
+3237,Challisha,চল্লিশা,349
+3238,Dakshin Bishiura,দক্ষিণ বিশিউড়া ই্উনিয়ন,349
+3239,Kailati,কাইলাটি,349
+3240,Kaliara Gabragat,কালিয়ারা গাবরাগাতি,349
+3241,Lakshmiganj,লক্ষীগঞ্জ,349
+3242,Madanpur,মদনপুর,349
+3243,Medni,মেদনী,349
+3244,Mougati,মৌগাতি,349
+3245,Rauha,রৌহা,349
+3246,Singhar Bangla,সিংহের বাংলা,349
+3247,Thakurakona,ঠাকুরাকোণা,349
+3248,Agia,আগিয়া,350
+3249,Bairaty,বৈরাটী,350
+3250,Bishkakuni,বিশকাকুনী,350
+3251,Dhala Mulgaon,ধলামুলগাঁও,350
+3252,Ghagra,ঘাগড়া,350
+3253,Gohalakanda,গোহালাকান্দা,350
+3254,Hogla,হোগলা,350
+3255,Jaria,জারিয়া,350
+3256,Khalishaur,খলিশাউড়,350
+3257,Narandia,নারান্দিয়া,350
+3258,Purbadhala,পূর্বধলা,350
+3259,Balapara,বালাপাড়া,351
+3260,Dimlasadar,ডিমলা সদর,351
+3261,Gayabari,গয়াবাড়ী,351
+3262,Jhunagachh Chapani,ঝুনাগাছ চাপানী,351
+3263,Khalishachapani,খালিশা চাপানী,351
+3264,Khoga Kharibari,খগা খড়িবাড়ী,351
+3265,Noutara,নাউতারা,351
+3266,Paschimchhatnay,পশ্চিম ছাতনাই,351
+3267,Purbachhatnay,পুর্ব ছাতনাই,351
+3268,Tepakhribari,টেপা খরীবাড়ী,351
+3269,Bamunia,বামুনীয়া,352
+3270,Bhogdaburi,ভোগডাবুড়ী,352
+3271,Boragari,বোড়াগাড়ী,352
+3272,Domar,ডোমার,352
+3273,Gomnati,গোমনাতি,352
+3274,Harinchara,হরিণচরা,352
+3275,Jorabari,জোড়াবাড়ী,352
+3276,Ketkibari,কেতকীবাড়ী,352
+3277,Pangamotukpur,পাংগা মটকপুর,352
+3278,Sonaray,সোনারায়,352
+3279,Balagram,বালাগ্রাম,353
+3280,Daoabari,ডাউয়াবাড়ী,353
+3281,Dharmapal,ধর্মপাল,353
+3282,Golmunda,গোলমুন্ডা,353
+3283,Golna,গোলনা,353
+3284,Kaimari,কৈমারী,353
+3285,Kathali,কাঠালী,353
+3286,Khutamara,খুটামারা,353
+3287,Mirganj,মীরগঞ্জ,353
+3288,Saulmari,শৌলমারী,353
+3289,Simulbari,শিমুলবাড়ী,353
+3290,Bahagili,বাহাগিলি,354
+3291,Barabhita,বড়ভিটা,354
+3292,Chandkhana,চাঁদখানা,354
+3293,Garagram,গাড়াগ্রাম,354
+3294,Kishoreganj,কিশোরগঞ্জ,354
+3295,Magura,মাগুরা,354
+3296,Nitai,নিতাই,354
+3297,Putimari,পুটিমারী,354
+3298,Ranachandi,রনচন্ডি,354
+3299,Chaorabargacha,চওড়া বড়গাছা,355
+3300,Chapra Saramjani,চাপড়া সরমজানি,355
+3301,Charaikhola,চড়াইখোলা,355
+3302,Gorgram,গোড়গ্রাম,355
+3303,Itakhola,ইটাখোলা,355
+3304,Kachukata,কচুকাটা,355
+3305,Khokshabari,খোকশাবাড়ী,355
+3306,Kunda Pukur,কুন্দপুকুর,355
+3307,Lakshmi Chap,লক্ষ্মীচাপ,355
+3308,Palasbari,পলাশবাড়ী,355
+3309,Panch Pukur,পঞ্চপুকুর,355
+3310,Ramnagar,রামনগর,355
+3311,Sangalshi,সংগলশী,355
+3312,Sonaroy,সোনারায়,355
+3313,Tupamari,টুপামারী,355
+3314,Bangalipur,বাঙ্গালীপুর,356
+3315,Botlagari,বোতলাগাড়ী,356
+3316,Kamar Pukur,কামারপুকুর,356
+3317,Kasirambelpukur,কাশিরামবেলপুকুর,356
+3318,Khata Madhupur,খাতা মধুপুর,356
+3319,Alyerapur,আলাইয়ারপুর,357
+3320,Amanullapur,আমানউল্ল্যাপুর,357
+3321,Begumganj,বেগমগঞ্জ,357
+3322,Chhayani,ছয়ানী,357
+3323,Durgapur,দূর্গাপুর,357
+3324,Eklashpur,একলাশপুর,357
+3325,Gopalpur,গোপালপুর,357
+3326,Hajipur,হাজীপুর,357
+3327,Jirtali,জিরতলী,357
+3328,Kadirpur,কাদিরপুর,357
+3329,Kutubpur,কুতবপুর,357
+3330,Mir Warishpur,মিরওয়ারিশপুর,357
+3331,Narottampur,নরোত্তমপুর,357
+3332,Rajganj,রাজগঞ্জ,357
+3333,Rasulpur,রসুলপুর,357
+3334,Sharifpur,শরীফপুর,357
+3335,Badalkot,বদলকোট,358
+3336,Hatpukuria Ghatlabag,হাট-পুকুরিয়া ঘাটলাবাগ,358
+3337,Khil Para,খিলপাড়া,358
+3338,Mohammadpur,মোহাম্মদপুর,358
+3339,Noakhala,নোয়াখলা,358
+3340,Panchgaon,পাঁচগাঁও,358
+3341,Parkote,পরকোট,358
+3342,Ramnarayanpur,রামনারায়নপুর,358
+3343,Sahapur,সাহাপুর,358
+3344,Char Elahi,চরএলাহী,359
+3345,Char Fakira,চরফকিরা,359
+3346,Char Hazari,চরহাজারী,359
+3347,Char Kakra,চরকাঁকড়া,359
+3348,Char Parbati,চরপার্বতী,359
+3349,Musapur,মুসাপুর,359
+3350,Rampur,রামপুর,359
+3351,Sirajpur,সিরাজপুর,359
+3352,Burirchar,বুড়িরচর,360
+3353,Char Ishwar,চরঈশ্বর,360
+3354,Char King,চরকিং,360
+3355,Jahajmara,জাহাজমারা,360
+3356,Nalchira,নলচিরা,360
+3357,Nijum Dip,নিঝুমদ্বীপ,360
+3358,Sonadiya,সোনাদিয়া,360
+3359,Sukh Char,সুখচর,360
+3360,Tamaruddin,তমরদ্দি,360
+3361,Batoiya,বাটইয়া,361
+3362,Chaprashirhat,চাপরাশিরহাট,361
+3363,Dhanshalik,ধানশালিক,361
+3364,Dhanshiri,ধানসিঁড়ি,361
+3365,Ghoshbag,ঘোষবাগ,361
+3366,Narottampur,নরোত্তমপুর,361
+3367,Sundalpur,সুন্দলপুর,361
+3368,Anderchar,আন্ডারচর,362
+3369,Ashwadia,অশ্বদিয়া,362
+3370,Aujbalia,এওজবালিয়া,362
+3371,Binodpur,বিনোদপুর,362
+3372,Char Matua,চরমটুয়া,362
+3373,Dadpur,দাদপুর,362
+3374,Dharmapur,ধর্মপুর,362
+3375,Kadir Hanif,কাদির হানিফ,362
+3376,Kaladarap,কালাদরপ,362
+3377,Newajpur,নিয়াজপুর,362
+3378,Noakhali,নোয়াখালী,362
+3379,Noannoi,নোয়ান্নই,362
+3380,Purba Char Matua,পূর্ব চরমটুয়া,362
+3381,Arjuntala,অর্জুনতলা,363
+3382,Bejbagh,বিজবাগ,363
+3383,Chhatarpaia,ছাতারপাইয়া,363
+3384,Dumurua,ডুমুরুয়া,363
+3385,Kabilpur,কাবিলপুর,363
+3386,Kadra,কাদরা,363
+3387,Kesharpar,কেশরপাড়া,363
+3388,Mohammadpur,,363
+3389,Nabipur,নবীপুর,363
+3390,Ambarnagar,অম্বরনগর,364
+3391,Amisha Para,আমিশাপাড়া,364
+3392,Barogaon,বারগাঁও,364
+3393,Bazra,বজরা,364
+3394,Chashirhat,চাষীরহাট,364
+3395,Deoti,দেওটি,364
+3396,Joyag,জয়াগ,364
+3397,Nadana,নদনা,364
+3398,Nateshwar,নাটেশ্বর,364
+3399,Sonapur,সোনাপুর,364
+3400,Char Amanullah,চরআমান উল্যা,365
+3401,Char Bata,চরবাটা,365
+3402,Char Clerk,চরক্লার্ক,365
+3403,Char Jabbar,চরজাব্বার,365
+3404,Char Jubille,চরজুবলী,365
+3405,Char Wapda,চরওয়াপদা,365
+3406,Mohammadpur,মোহাম্মদপুর,365
+3407,Purba Char Bata,পূর্ব চরবাটা,365
+3408,Chandba,চাঁদভা,366
+3409,Debottar,দেবোত্তর,366
+3410,Ekdanta,একদন্ত,366
+3411,Lakshmipur,লক্ষীপুর,366
+3412,Majh Para,মাজপাড়া,366
+3413,Chakla,চাকলা,367
+3414,Dhalar Char,ঢালার চর,367
+3415,Haturia Nakalia,হাটুরিয়া নাকালিয়া,367
+3416,Jatsakhini,জাতসাখিনি,367
+3417,Kytola,কৈটোলা,367
+3418,Masumdia,মাসুমদিয়া,367
+3419,Nutan Bharenga,নতুন ভারেঙ্গা,367
+3420,Puran Bharenga,পুরান ভারেঙ্গা,367
+3421,Ruppur,রূপপুর,367
+3422,Ashta Manisha,অষ্টমণিষা,368
+3423,Bhangura,ভাঙ্গুড়া,368
+3424,Dil Pasar,দিলপাশার,368
+3425,Khan Marich,খানমরিচ,368
+3426,Mandatosh,মন্ডতোষ,368
+3427,Parbhangura,পারভাঙ্গুড়া,368
+3428,Bilchalan,বিলচলন,369
+3429,Chhaikhola,ছাইকোলা,369
+3430,Danthia Bamangram,দাতিয়া বামনগ্রাম,369
+3431,Failjana,ফৈলজানা,369
+3432,Gunaigachha,গুনাইগাছা,369
+3433,Handial,হান্ডিয়াল,369
+3434,Haripur,হরিপুর,369
+3435,Mothurapur,মথুরাপুর,369
+3436,Mulgram,মুলগ্রাম,369
+3437,Nimaichara,নিমাইচড়া,369
+3438,Parshadanga,পার্শ্বডাঙ্গা,369
+3439,Banwarinagar,বনওয়ারীনগর,370
+3440,Brilahiribari,বৃলাহিড়ীবাড়ী,370
+3441,Demra,ডেমড়া,370
+3442,Faridpur,ফরিদপুর,370
+3443,Hadal,হাদল,370
+3444,Pungali,পুঙ্গুলি,370
+3445,Dashuria,দাশুরিয়া,371
+3446,Luxmikunda,লক্ষীকুন্ডা,371
+3447,Muladuli,মুলাডুলি,371
+3448,Pakshi,পাকশী,371
+3449,Sahapur,সাহাপুর,371
+3450,Sara,সাঁড়া,371
+3451,Silimpur,ছলিমপুর,371
+3452,Ataikola,আতাইকুলা,372
+3453,Bharara,ভাঁড়ারা,372
+3454,Char Tarapur,চরতারাপুর,372
+3455,Dapunia,দাপুনিয়া,372
+3456,Dogachhi,দোগাছী,372
+3457,Gayeshpur,গয়েশপুর,372
+3458,Hemayetpur,হেমায়েতপুর,372
+3459,Malanchi,মালঞ্চি,372
+3460,Maligachha,মালিগাছা,372
+3461,Sadullahpur,সাদুল্লাপুর,372
+3462,Ataikola,আর-আতাইকুলা,373
+3463,Bhulbaria,ভুলবাড়ীয়া,373
+3464,Dhopadaha,ধোপাদহ,373
+3465,Dhulauri,ধুলাউড়ি,373
+3466,Gaurigram,গৌরীগ্রাম,373
+3467,Karanja,করমজা,373
+3468,Kashinathpur,কাশিনাথপুর,373
+3469,Khatu Para,ক্ষেতুপাড়া,373
+3470,Nagdemra,নাগডেমড়া,373
+3471,Nandanpur,নন্দনপুর,373
+3472,Ahammedpur,আহম্মদপুর,374
+3473,Bhayna (Sujanagar),ভায়না,374
+3474,Dulai,দুলাই,374
+3475,Hatkhali,হাটখালী,374
+3476,Manikhat,মানিকহাট,374
+3477,Nazirganj,নাজিরগঞ্জ,374
+3478,Raninagar,রাণীনগর,374
+3479,Sagarkandi,সাগরকান্দি,374
+3480,Satbaria,সাতবাড়ীয়া,374
+3481,Tantibonda,তাঁতিবন্দ,374
+3482,Alowa Khowa,আলোয়াখোয়া,375
+3483,Balarampur,বলরামপুর,375
+3484,Dhamor,ধামোর,375
+3485,Mirzapur,মির্জাপুর,375
+3486,Radhanagar,রাধানগর,375
+3487,Taria,তোড়িয়া,375
+3488,Banghari,বেংহারী,376
+3489,Boda,বোদা,376
+3490,Boroshoshi,বড়শশী,376
+3491,Chandanbari,চন্দনবাড়ী,376
+3492,Jhalaishalsiri,ঝলইশাল শিরি,376
+3493,Kajoldighikaliyagonj,কাজলদিঘী কালিয়াগঞ্জ,376
+3494,Mareabamonhat,মাড়েয়া বামনহাট,376
+3495,Moidandighi,ময়দান দীঘি,376
+3496,Panchpir,পাচপীর,376
+3497,Sakoa,সাকোয়া,376
+3498,Chilahati,চিলাহাটি,377
+3499,Dandapal,দন্ডপাল,377
+3500,Debidoba,দেবীডুবা,377
+3501,Debiganj,দেবীগঞ্জ সদর,377
+3502,Hazradanga,চেংঠী হাজরা ডাঙ্গা,377
+3503,Pamuli,পামুলী,377
+3504,Shaldanga,শালডাঙ্গা,377
+3505,Sonaharmollikadaha,সোনাহার মল্লিকাদহ,377
+3506,Sundar Dighi,সুন্দরদিঘী,377
+3507,Tepriganj,টেপ্রীগঞ্জ,377
+3508,Amarkhana,অমরখানা,378
+3509,Chaklarhat,চাকলাহাট,378
+3510,Dhakkamara,ধাক্কামারা,378
+3511,Garinabari,গরিনাবাড়ী,378
+3512,Hafizabad,হাফিজাবাদ,378
+3513,Haribhasa,হাড়িভাসা,378
+3514,Kamat Kajal Dighi,কামাত কাজল দীঘি,378
+3515,Magura,মাগুড়া,378
+3516,Panchagarh,পঞ্চগড় সদর,378
+3517,Satmara,সাতমেরা,378
+3518,Banglabandha,বাংলাবান্ধা,379
+3519,Bhojanpur,ভজনপুর,379
+3520,Buraburi,বুড়াবুড়ী,379
+3521,Debnagar,দেবনগর,379
+3522,Salbahan,শালবাহান,379
+3523,Tentulia,,379
+3524,Timaihat,তিরনইহাট,379
+3525,Adabaria,আদাবারিয়া,380
+3526,Baga,বগা,380
+3527,Bauphal,বাউফল,380
+3528,Chandradip,চন্দ্রদ্বীপ,380
+3529,Daspara,দাস পাড়া,380
+3530,Dhulia,ধুলিয়া,380
+3531,Kachipara,কাছিপাড়া,380
+3532,Kalaiya,কালাইয়া,380
+3533,Kalisuri,কালিশুরী,380
+3534,Kanakdia,কনকদিয়া,380
+3535,Keshabpur,কেশবপুর,380
+3536,Modonpur,মদনপুরা,380
+3537,Najirpur,নাজিরপুর,380
+3538,Naumala,নওমালা,380
+3539,Surjomoni,সূর্য্যমনি,380
+3540,Alipur,আলীপুর,381
+3541,Bahrampur,বহরমপুর,381
+3542,Bashbaria,বাঁশবাড়ীয়া,381
+3543,Betagi Sankipura,বেতাগী সানকিপুর,381
+3544,Charoborhan,চরবোরহান,381
+3545,Dashmina,দশমিনা,381
+3546,Rangopaldi,রণগোপালদী,381
+3547,Angaria,আংগারিয়া,382
+3548,Lebukhali,লেবুখালী,382
+3549,Muradia,মুরাদিয়া,382
+3550,Pangasia,পাংগাশিয়া,382
+3551,Sreerampur,শ্রীরামপুর,382
+3552,Amkhola,আমখোলা,383
+3553,Bakulbaria,বকুলবাড়ীয়া,383
+3554,Charbiswas,চরবিশ্বাস,383
+3555,Charkajol,চরকাজল,383
+3556,Chiknikandi,চিকনিকান্দী,383
+3557,Dakua,ডাকুয়া,383
+3558,Galachipa,গলাচিপা,383
+3559,Gazalia,গজালিয়া,383
+3560,Golkhali,গোলখালী,383
+3561,Kalagachhia,কলাগাছিয়া,383
+3562,Panpatty,পানপট্টি,383
+3563,Ratanditaltali,রতনদী তালতলী,383
+3564,Baliatoli,বালিয়াতলী,384
+3565,Chakamaiya,চাকামইয়া,384
+3566,Champapur,চম্পাপুর,384
+3567,Dalbuganj,ডালবুগঞ্জ,384
+3568,Dhankhali,ধানখালী,384
+3569,Dhulasar,ধুলাসার,384
+3570,Lalua,লালুয়া,384
+3571,Lata Chapli,লতাচাপলী,384
+3572,Mithaganj,মিঠাগঞ্জ,384
+3573,Mohipur,মহিপুর,384
+3574,Nilganj,নীলগঞ্জ,384
+3575,Tiakhali,টিয়াখালী,384
+3576,Amragachia,আমড়াগাছিয়া,385
+3577,Deuli Subidkhali,দেউলী সুবিদখালী,385
+3578,Kakrabunia,কাকড়াবুনিয়া,385
+3579,Madhabkhali,মাধবখালী,385
+3580,Majidbaria,মজিদবাড়িয়া,385
+3581,Mirzaganj,মির্জাগঞ্জ,385
+3582,Auliapur,আউলিয়াপুর,386
+3583,Badarpur,বদরপুর,386
+3584,Bara Bighai,বড় বিঘাই,386
+3585,Chhota Bighai,ছোট বিঘাই,386
+3586,Itabaria,ইটবাড়ীয়া,386
+3587,Jainkati,জৈনকাঠী,386
+3588,Kalikapur,কালিকাপুর,386
+3589,Kamalapur,কমলাপুর,386
+3590,Laukati,লাউকাঠী,386
+3591,Lohalia,লোহালিয়া,386
+3592,Madarbunia,মাদারবুনিয়া,386
+3593,Marichbunia,মরিচবুনিয়া,386
+3594,Moukoron,মৌকরণ,386
+3595,ভুরিয়া ইউনিয়ন,ভুরিয়া,386
+3596,Bara Baisdia,বড়বাইশদিয়া,387
+3597,Chalitabunia,চালিতাবুনিয়া,387
+3598,Char Montaz,চরমোন্তাজ,387
+3599,Chhota Baisdia,ছোটবাইশদিয়া,387
+3600,Rangabali,রাঙ্গাবালী,387
+3601,মৌডুবী ইউনিয়ন,মৌডুবী,387
+3602,Dhaoa,ধাওয়া,388
+3603,Ekree,ইকড়ী,388
+3604,Gauripur,গৌরীপুর,388
+3605,Nudmulla,নদমূলা শিয়ালকাঠী,388
+3606,Telikhali,তেলিখালী,388
+3607,Vitabaria,ভিটাবাড়িয়া,388
+3608,Bali Para,বালিপাড়া,389
+3609,Chandipur,চন্ডিপুর,389
+3610,Indurkani Sadar,ইন্দুরকানী সদর,389
+3611,Parerhat,পাড়েরহাট,389
+3612,Pattashi,পত্তাশি,389
+3613,Amrazuri,আমড়াজুড়ি,390
+3614,Chirapara,চিরাপাড়া,390
+3615,Kawkhalisadar,কাউখালি সদর,390
+3616,Saynarogunathpur,সয়না রঘুনাথপুর,390
+3617,Shialkhathi,শিয়ালকাঠী,390
+3618,Amragachia,আমড়াগাছিয়া,391
+3619,Betmor Rajpara,বেতমোর রাজপাড়া,391
+3620,Boromasua,বড়মাছুয়া,391
+3621,Daudkhali,দাউদখালী,391
+3622,Dhanisafa,ধানীসাফা,391
+3623,Holta Gulishakhali,হলতাগুলিশাখালী,391
+3624,Mirkhali,মিরুখালী,391
+3625,Motbaria,মঠবাড়িয়া,391
+3626,Sapleja,শাপলেজা,391
+3627,Tikikata,টিকিকাটা,391
+3628,Tuskhali,তুষখালী,391
+3629,Deulbari Dobra,দেউলবাড়ী দোবড়া,392
+3630,Dirgha,দীর্ঘা,392
+3631,Kolar Doania,কলারদোয়ানিয়া,392
+3632,Malikhali,মালিখালী,392
+3633,Mativanga,মাটিভাংগা,392
+3634,Nazirpursadar,নাজিরপুর সদর,392
+3635,Sekhmatia,সেখমাটিয়া,392
+3636,Shakharikathi,শাখারীকাঠী,392
+3637,Sriramkatti,শ্রীরামকাঠী,392
+3638,Atghar Kuriana,আটঘর কুড়িয়ানা,393
+3639,Boldia,বলদিয়া,393
+3640,Daihari,দৈহারী,393
+3641,Guarekha,গুয়ারেখা,393
+3642,Jolabari,জলাবাড়ী,393
+3643,Nesarabad (Swarupkati),স্বরুপকাঠী,393
+3644,Sarengkati,সারেংকাঠী,393
+3645,Sohagdal,সোহাগদল,393
+3646,Somudoykathi,সমুদয়কাঠী,393
+3647,Sutiakathi,সুটিয়াকাঠী,393
+3648,Durgapur,দূর্গাপুর,394
+3649,Kodortola,কদমতলা,394
+3650,Kolakhali,কলাখালী,394
+3651,Sangkarpasha,শংকরপাশা,394
+3652,Sikhdar Mallik,শিকদার মল্লিক,394
+3653,Soriktola,শরিকতলা,394
+3654,Tona,টোনা,394
+3655,Baharpur,বহরপুর,395
+3656,Baliakandi,বালিয়াকান্দি,395
+3657,Islampur,ইসলামপুর,395
+3658,Jamalpur,জামালপুর,395
+3659,Janjal,জঙ্গল,395
+3660,Narua,নারুয়া,395
+3661,Nawabpur,নবাবপুর,395
+3662,Chhota Bhakla,ছোটভাকলা,396
+3663,Debagram,দেবগ্রাম,396
+3664,Doulatdia,দৌলতদিয়া,396
+3665,Ujan Char,উজানচর,396
+3666,Boalia,বোয়ালিয়া,397
+3667,Kalikapur,কালিকাপুর,397
+3668,Madapur,মদাপুর,397
+3669,Majbari,মাজবাড়ী,397
+3670,Mrigi,মৃগী,397
+3671,Ratandia,রতনদিয়া,397
+3672,Saorail,সাওরাইল,397
+3673,Babupara,বাবুপাড়া,398
+3674,Bahadurpur,বাহাদুরপুর,398
+3675,Habaspur,হাবাসপুর,398
+3676,Jashai,যশাই,398
+3677,Kalimahar,কলিমহর,398
+3678,Kasba Majhail,কসবামাজাইল,398
+3679,Machh Para,মাছপাড়া,398
+3680,Maurat,মৌরাট,398
+3681,Patta,পাট্টা,398
+3682,Sarisha,সরিষা,398
+3683,Alipur,আলীপুর,399
+3684,Banibaha,বানীবহ,399
+3685,Barat,বরাট,399
+3686,Basantapur,বসন্তপুর,399
+3687,Chandani,চন্দনী,399
+3688,Dadshi,দাদশী,399
+3689,Khanganj,খানগঞ্জ,399
+3690,Khankhanapur,খানখানাপুর,399
+3691,Mizanpur,মিজানপুর,399
+3692,Mulghar,মুলঘর,399
+3693,Panchuria,পাঁচুরিয়া,399
+3694,Ramkantapur,রামকান্তপুর,399
+3695,Shahid Wahabpur,শহীদওহাবপুর,399
+3696,Sultanpur,সুলতানপুর,399
+3697,Arani,আড়ানী,400
+3698,Bajubagha,বাজুবাঘা,400
+3699,Bausa,বাউসা,400
+3700,Chakrajapur,চকরাজাপুর,400
+3701,Gargari,গড়গড়ি,400
+3702,Manigram,মনিগ্রাম,400
+3703,Pakuria,পাকুড়িয়া,400
+3704,Auch Para,আউচপাড়া,401
+3705,Basu Para,বাসুপাড়া,401
+3706,Borobihanoli,বড়বিহানলী,401
+3707,Dwippur,দ্বীপপুর,401
+3708,Ganipur,গণিপুর,401
+3709,Gobindopara,গোবিন্দপাড়া,401
+3710,Gualkandi,গোয়ালকান্দি,401
+3711,Hamir Kutsha,হামিরকুৎসা,401
+3712,Jhikra,ঝিকড়া,401
+3713,Jogi Para,যোগিপাড়া,401
+3714,Kacharikoalipara,কাচাড়ী কোয়লিপাড়া,401
+3715,Maria,মাড়িয়া,401
+3716,Nordas,নরদাস,401
+3717,Sonadanga,সোনাডাঙ্গা,401
+3718,Sreepur,শ্রীপুর,401
+3719,Subhadanga,শুভডাঙ্গা,401
+3720,Charghat,চারঘাট,402
+3721,Nimpara,নিমপাড়া,402
+3722,Sardah,সরদহ,402
+3723,Solua,শলুয়া,402
+3724,Vialuxmipur,ভায়ালক্ষ্মীপুর,402
+3725,Yusufpur,ইউসুফপুর,402
+3726,Deluabari,দেলুয়াবাড়ী,403
+3727,Dharmapur (Pananagar),পানানগর,403
+3728,Jhaluka,ঝালুকা,403
+3729,Joynogor,জয়নগর,403
+3730,Kismatgankoir,কিসমতগণকৈড়,403
+3731,Maria,মাড়িয়া,403
+3732,Naopara,নওপাড়া,403
+3733,Asariadaha,আষাড়িয়াদহ,404
+3734,Basudebpur,বাসুদেবপুর,404
+3735,Dewpara,দেওপাড়া,404
+3736,Godagari,গোদাগাড়ী,404
+3737,Gogram,গোগ্রাম,404
+3738,Matikata,মাটিকাটা,404
+3739,Mohanpur,মোহনপুর,404
+3740,Pakri,পাকড়ী,404
+3741,Rishikul,রিশিকুল,404
+3742,Baksimoil,বাকশিমইল,405
+3743,Dhuroil,ধুরইল,405
+3744,Ghasigram,ঘাসিগ্রাম,405
+3745,Jahanabad,জাহানাবাদ,405
+3746,Mougachi,মৌগাছি,405
+3747,Raighati,রায়ঘাটি,405
+3748,Borgachi,বড়্গাছি,406
+3749,Damkura,দামকুড়া,406
+3750,Darsanpara,দর্শনপাড়া,406
+3751,Harian,হরিয়ান,406
+3752,Haripur,হরিপুর,406
+3753,Horogram,হড়গ্রাম,406
+3754,Hujuri Para,হুজুরী পাড়া,406
+3755,Parila,পারিলা,406
+3756,Baneshwar,বানেশ্বর,407
+3757,Belpukuria,বেলপুকুরিয়া,407
+3758,Bhalukgachhi,ভালুক গাছি,407
+3759,Jewpara,জিউপাড়া,407
+3760,Puthia,পুঠিয়া,407
+3761,Shilmaria,শিলমাড়িয়া,407
+3762,Badhair,বাধাইড়,408
+3763,Chanduria,চান্দুড়িয়া,408
+3764,Kalma,কলমা,408
+3765,Kamargaon,কামারগাঁ,408
+3766,Pachandar,পাঁচন্দর,408
+3767,Saranjai,সরঞ্জাই,408
+3768,Talanda,তালন্দ,408
+3769,Amtali,আমতলী,409
+3770,Baghai Chhari,বাঘাইছড়ি,409
+3771,Bangaltali,বঙ্গলতলী,409
+3772,Kedarmara,খেদারমারা,409
+3773,Marishya,মারিশ্যা,409
+3774,Rupokari,রুপকারী,409
+3775,Sajek,সাজেক,409
+3776,Sarboatali,সারোয়াতলী,409
+3777,Aima Chhara,আইমাছড়া,410
+3778,Barkal,বরকল,410
+3779,Borohorina,বড় হরিণা,410
+3780,Bushanchara,ভূষনছড়া,410
+3781,Subalong,সুবলং,410
+3782,Baratholi,বড়থলি,411
+3783,Belai Chhari,বিলাইছড়ি,411
+3784,Farua,ফারুয়া,411
+3785,Kangara Chhari,কেংড়াছড়ি,411
+3786,Banjugi Chhara,বনযোগীছড়া,412
+3787,Dumdumya,দুমদুম্যা,412
+3788,Jurai Chhari,জুরাছড়ি,412
+3789,Maidang,মৈদং,412
+3790,Chandraghona,চন্দ্রঘোনা,413
+3791,Chitmaram,চিৎমরম,413
+3792,Kaptai,কাপ্তাই,413
+3793,Raikhali,রাইখালী,413
+3794,Wagga,ওয়াজ্ঞা,413
+3795,Betbunia,বেতবুনিয়া,414
+3796,Fatik Chhari,ফটিকছড়ি,414
+3797,Ghagra,ঘাগড়া,414
+3798,Kalampati,কলমপতি,414
+3799,Atarak Chara,আটারকছড়া,415
+3800,Bagachatar,বগাচতর,415
+3801,Bhasanya Adam,ভাসান্যাদম,415
+3802,Gulshakhali,গুলশাখালী,415
+3803,Kalapakurjya,কালাপাকুজ্যা,415
+3804,Langadu,লংগদু,415
+3805,Mayanimukh,মাইনীমুখ,415
+3806,Burighat,বুড়িঘাট,416
+3807,Ghila Chhari,ঘিলাছড়ি,416
+3808,Naniarchar,নানিয়ারচর,416
+3809,Sabekhyong,সাবেক্ষ্যং,416
+3810,Bangalhalia,বাঙ্গালহালিয়া,417
+3811,Gainda,গাইন্দ্যা,417
+3812,Ghila Chhari,ঘিলাছড়ি,417
+3813,Balukhali,বালুখালী,418
+3814,Banduk Bhanga,বন্দুকভাঙ্গা,418
+3815,Jibtali,জীবতলি,418
+3816,Kutuk Chhari,কুতুকছড়ি,418
+3817,Magban,মগবান,418
+3818,Sapchhari,সাপছড়ি,418
+3819,Bishnapur,বিষ্ণপুর,419
+3820,Damodarpur,দামোদরপুর,419
+3821,Gopalpur,গোপালপুর,419
+3822,Gopinathpur,গোপীনাথপুর,419
+3823,Kalu Para,কালুপাড়া,419
+3824,Kutubpur,কুতুবপুর,419
+3825,Lohani Para,লোহানীপাড়া,419
+3826,Madhupur,মধুপুর,419
+3827,Radhanagar,রাধানগর,419
+3828,Ramnathpur,রামনাথপুর,419
+3829,Alam Biditar,আলমবিদিতর,420
+3830,Betgari,বেতগাড়ী,420
+3831,Borobil,বড়বিল,420
+3832,Gajaghanta,গজঘন্টা,420
+3833,Gongachora,গংগাচড়া,420
+3834,Kolkanda,কোলকোন্দ,420
+3835,Lakshmitari,লক্ষীটারী,420
+3836,Morneya,মর্ণেয়া,420
+3837,Nohali,নোহালী,420
+3838,Balapara,বালাপাড়া,421
+3839,Haragachh,হারাগাছ,421
+3840,Kursha,কুর্শা,421
+3841,Sarai,সারাই,421
+3842,Shahidbagh,শহীদবাগ,421
+3843,Tepa Madhupur,টেপামধুপুর,421
+3844,Balarhat,বালারহাট,422
+3845,Balua Masimpur,বালুয়া মাসিমপুর,422
+3846,Bhangni,ভাংনী,422
+3847,Borobala,বড়বালা,422
+3848,Borohazratpur,বড় হযরতপুর,422
+3849,Chengmari,চেংমারী,422
+3850,Durgapur,দূর্গাপুর,422
+3851,Emadpur,ইমাদপুর,422
+3852,Gopalpur,গোপালপুর,422
+3853,Kafrikhal,কাফ্রিখাল,422
+3854,Khoragachh,খোরাগাছ,422
+3855,Latifpur,লতিবপুর,422
+3856,Mayenpur,ময়েনপুর,422
+3857,Milanpur,মিলনপুর,422
+3858,Mirzapur,মির্জাপুর,422
+3859,Payrabond,পায়রাবন্দ,422
+3860,Rani Pukur,রাণীপুকুর,422
+3861,Annadanagar,অন্নদানগর,423
+3862,Chhaola,ছাওলা,423
+3863,Itakumari,ইটাকুমারী,423
+3864,Kaikuri,কৈকুড়ী,423
+3865,Kalyani,কল্যাণী,423
+3866,Kandi,কান্দি,423
+3867,Parul,পারুল,423
+3868,Pirgachha,পীরগাছা,423
+3869,Tambulpur,তাম্বুলপুর,423
+3870,Bara Dargah,বড়দরগাহ,424
+3871,Bhendabari,ভেন্ডাবাড়ী,424
+3872,Boroalampur,বড় আলমপুর,424
+3873,Chaitrakul,চৈত্রকোল,424
+3874,Chatra,চতরা,424
+3875,Kabilpur,কাবিলপুর,424
+3876,Kumedpur,কুমেদপুর,424
+3877,Madankhali,মদনখালী,424
+3878,Mithapur,মিঠিপুর,424
+3879,Panchgachha,পাঁচগাছী,424
+3880,Pirgonj,পীরগঞ্জ,424
+3881,Ramnathpur,রামনাথপুর,424
+3882,Roypur,রায়পুর,424
+3883,Shanerhat,শানেরহাট,424
+3884,Tukuria,টুকুরিয়া,424
+3885,Chandanpat,চন্দনপাট,425
+3886,Haridebpur,হরিদেবপুর,425
+3887,Kholeya,খলেয়া,425
+3888,Mominpur,মমিনপুর,425
+3889,Sadwapuskoroni,সদ্যপুস্করনী,425
+3890,Alampur,আলমপুর,426
+3891,Ekarchali,ইকরচালী,426
+3892,Hariarkuthi,হাড়িয়ারকুঠি,426
+3893,Kursha,কুর্শা,426
+3894,Sayar,সয়ার,426
+3895,Anulia,আনুলিয়া,427
+3896,Assasuni,আশাশুনি,427
+3897,Baradal,বড়দল,427
+3898,Budhhata,বুধহাটা,427
+3899,Durgapur,দরগাহপুর,427
+3900,Kadakati,কাদাকাটি,427
+3901,Khajra,খাজরা,427
+3902,Kulla,কুল্যা,427
+3903,Pratap Nagar,প্রতাপনগর,427
+3904,Sobhnali,শোভনালী,427
+3905,Sreeula,শ্রীউলা,427
+3906,Debhata,দেবহাটা,428
+3907,Kulia,কুলিয়া,428
+3908,Noapara,নওয়াপাড়া,428
+3909,Parulia,পারুলিয়া,428
+3910,Sakhipur,সখিপুর,428
+3911,Chandanpur,চন্দনপুর,429
+3912,Deara,দেয়ারা,429
+3913,Helatala,হেলাতলা,429
+3914,Jallabad,জালালাবাদ,429
+3915,Jogikhali,যুগিখালী,429
+3916,Joynagar,জয়নগর,429
+3917,Kaila,কয়লা,429
+3918,Keragachhi,কেঁড়াগাছি,429
+3919,Keralkata,কেরালকাতা,429
+3920,Kushadanga,কুশোডাংগা,429
+3921,Langaljhara,লাঙ্গলঝাড়া,429
+3922,Sonabaria,সোনাবাড়িয়া,429
+3923,Bhara Simla,ভাড়াশিমলা,430
+3924,Bishnupur,বিষ্ণুপুর,430
+3925,Champaphul,চাম্পাফুল,430
+3926,Dakshin Sreepur,দক্ষিণ শ্রীপুর,430
+3927,Dhalbaria,ধলবাড়িয়া,430
+3928,Krishnanagar,কৃষ্ণনগর,430
+3929,Kushlia,কুশুলিয়া,430
+3930,Mathureshpur,মথুরেশপুর,430
+3931,Mautala,মৌতলা,430
+3932,Nalta,নলতা,430
+3933,Ratanpur,রতনপুর,430
+3934,Tarali,তারালী,430
+3935,Agardari,আগরদাড়ী,431
+3936,Alipur,আলিপুর,431
+3937,Baikari,বৈকারী,431
+3938,Balli,বল্লী,431
+3939,Banshdaha,বাঁশদহ,431
+3940,Bhomra,ভোমরা,431
+3941,Brahma Rajpur,ব্রক্ষ্মরাজপুর,431
+3942,Dhulihar,ধুলিহর,431
+3943,Fingri,ফিংড়ি,431
+3944,Ghona,ঘোনা,431
+3945,Jhaudanga,ঝাউডাঙ্গা,431
+3946,Kuskhali,কুশখালী,431
+3947,Labsa,লাবসা,431
+3948,Shibpur,শিবপুর,431
+3949,Atulia,আটুলিয়া,432
+3950,Bhurulia,ভুরুলিয়া,432
+3951,Buri Goalini,বুড়িগোয়ালিনী,432
+3952,Gabura,গাবুরা,432
+3953,Ishwaripur,ঈশ্বরীপুর,432
+3954,Kaikhali,কৈখালী,432
+3955,Kashimari,কাশিমাড়ী,432
+3956,Munshiganj,মুন্সীগজ্ঞ,432
+3957,Nurnagar,নুরনগর,432
+3958,Padma Pukur,পদ্মপুকুর,432
+3959,Ramjan Nagar,রমজাননগর,432
+3960,Dhandia,ধানদিয়া,433
+3961,Islamkati,ইসলামকাটি,433
+3962,Jalalpur,জালালপুর,433
+3963,Khalilnagar,খলিলনগর,433
+3964,Khalishkhali,খলিশখালী,433
+3965,Khesra,খেশরা,433
+3966,Kumira,কুমিরা,433
+3967,Nagarghata,নগরঘাটা,433
+3968,Sarulia,সরুলিয়া,433
+3969,Tala,তালা,433
+3970,Tentulia,তেতুলিয়া,433
+3971,Arsinagar,আরশিনগর,434
+3972,Char Bhaga,চরভাগা,434
+3973,Char Kumaria,চরকুমারিয়া,434
+3974,Charsensas,চরসেনসাস,434
+3975,Dmkhali,ডি.এম খালি,434
+3976,Kachikata,কাচিকাঁটা,434
+3977,Mahisar,মহিষার,434
+3978,Narayanpur,নারায়নপুর,434
+3979,Rambhadrapur,রামভদ্রপুর,434
+3980,Sakhipur,সখিপুর,434
+3981,Saygaon,ছয়গাঁও,434
+3982,Southtarabunia,দক্ষিন তারাবুনিয়া,434
+3983,Tarabunia,উত্তর তারাবুনিয়া,434
+3984,Darul Aman,দারুল আমান,435
+3985,Dhankati,ধানকাটি,435
+3986,Islam Pur,ইসলামপুর,435
+3987,Kaneshar,কনেস্বর,435
+3988,Purba Damudya,পুর্ব ডামুড্যা,435
+3989,Shidulkura,শিধলকুড়া,435
+3990,Sidya,সিড্যা,435
+3991,Aladlpur Char,আলাওলপুর,436
+3992,Gosairhat,গোসাইরহাট,436
+3993,Idilpur,ইদিলপুর,436
+3994,Kodalpur,কোদালপুর,436
+3995,Kuchaipatti,কুচাইপট্টি,436
+3996,Nager Para,নাগের পাড়া,436
+3997,Nalmuri,নলমুড়ি,436
+3998,Samantasar,সামন্তসার,436
+3999,Bijari,বিঝারি,437
+4000,Chamta,চামটা,437
+4001,Char Atra,চরআত্রা,437
+4002,Dinga Manik,ডিংগামানিক,437
+4003,Fateh Jangapur,ফতেজংপুর,437
+4004,Garishar,ঘড়িষার,437
+4005,Japsa,জপসা,437
+4006,Kedarpur,কেদারপুর,437
+4007,Moktererchar,মোত্তারেরচর,437
+4008,Nashason,নশাসন,437
+4009,Nowpara,নওপাড়া,437
+4010,Rajnagar,রাজনগর,437
+4011,Vojeshwar,ভোজেশ্বর,437
+4012,Vumkhara,ভূমখাড়া,437
+4013,Angaria,আংগারিয়া,438
+4014,Binodpur,বিনোদপুর,438
+4015,Chandrapur,চন্দ্রপুর,438
+4016,Chikondi,চিকন্দি,438
+4017,Chitolia,চিতলয়া,438
+4018,Domsar,ডোমসার,438
+4019,Mohammadpur,মাহমুদপুর,438
+4020,Palong,পালং,438
+4021,Rudrakar,রুদ্রকর,438
+4022,Shulpara,শৌলপাড়া,438
+4023,Tulasar,তুলাসার,438
+4024,Barakandi,বড়কান্দি,439
+4025,Barogopalpur,বড়গোপালপুর,439
+4026,Bilaspur,বিলাসপুর,439
+4027,Bknagar,বি. কে. নগর,439
+4028,Jaynagor,জয়নগর,439
+4029,Kunder Char,কুন্ডেরচর,439
+4030,Mulna,মূলনা,439
+4031,Naodoba,নাওডোবা,439
+4032,Paler Char,পালেরচর,439
+4033,Purbanawdoba,পুর্ব নাওডোবা,439
+4034,Sener Char,সেনেরচর,439
+4035,Zanjira,জাজিরা সদর,439
+4036,Dhanshail,ধানশাইল,440
+4037,Gauripur,গৌরিপুর,440
+4038,Hatibandha Malijhikanda,হাতিবান্দা,440
+4039,Jhenaigati,ঝিনাইগাতী,440
+4040,Kangsha,কাংশা,440
+4041,Malijhikanda,মালিঝিকান্দা,440
+4042,Nalkura,নলকুড়া,440
+4043,Baneshwardi,বানেশ্বর্দী,441
+4044,Chandrakona,চন্দ্রকোনা,441
+4045,Char Ashtadhar,চরঅষ্টধর,441
+4046,Gonopoddi,গণপদ্দী,441
+4047,Gourdwar,গৌড়দ্বার,441
+4048,Nakla,নকলা,441
+4049,Pathakata,পাঠাকাটা,441
+4050,Talki,টালকী,441
+4051,Urpha,উরফা,441
+4052,Bagber,বাঘবেড়,442
+4053,Juganiya,যোগনীয়া,442
+4054,Kakorkandhi,কাকরকান্দি,442
+4055,Kalaspur,কলসপাড়,442
+4056,Morichpuran,মরিচপুরাণ,442
+4057,Nalitabari,নালিতাবাড়ী,442
+4058,Nayabil,নয়াবীল,442
+4059,Nunni,নন্নী,442
+4060,Puragau,পোড়াগাও,442
+4061,Rajnogor,,442
+4062,Ramchandrakura Mandalia,রামচন্দ্রকুড়া,442
+4063,Rupnarayankura,রূপনারায়নকুড়া,442
+4064,Bajitkhila,বাজিতখিলা,443
+4065,Balair Char,বলাইরচর,443
+4066,Betmari Ghughurakandi,বেতমারি ঘুঘুরাকান্দি,443
+4067,Bhatsala,ভাতশালা,443
+4068,Char Mucharia,চরমোচারিয়া,443
+4069,Char Sherpur,চরশেরপুর,443
+4070,Chorpokhimari,চরপক্ষীমারি,443
+4071,Dhala,ধলা,443
+4072,Ghazir Khamar,গাজির খামার,443
+4073,Kamarer Char,কামারের চর,443
+4074,Kamaria,কামারিয়া,443
+4075,Losmonpur,লছমনপুর,443
+4076,Pakuriya,পাকুরিয়া,443
+4077,Rauha,রৌহা,443
+4078,Bhelua,ভেলুয়া,444
+4079,Garjaripa,গড়জরিপা,444
+4080,Gosaipur,গোশাইপুর,444
+4081,Kakilakura,কাকিলাকুড়া,444
+4082,Kharia Kazir Char,খড়িয়া কাজিরচর,444
+4083,Kurikahonia,কুড়িকাহনিয়া,444
+4084,Rani Shimul,রানীশিমুল,444
+4085,Singa Baruna,সিংগাবরুনা,444
+4086,Sreebordi Sadar,"শ্রীবরদী, সদর",444
+4087,Tatihati,তাতীহাটি,444
+4088,Bara Dhul,বড়ধুল,445
+4089,Belkuchi,বেলকুচি সদর,445
+4090,Bhangabari,ভাঙ্গাবাড়ী,445
+4091,Daulatpur,দৌলতপুর,445
+4092,Dhukuriabera,ধুকুরিয়া বেড়া,445
+4093,Rajapur,রাজাপুর,445
+4094,Bagutia,বাঘুটিয়া,446
+4095,Gharjan,ঘোরজান,446
+4096,Khas Kaulia,খাসকাউলিয়া,446
+4097,Khas Pukuria,খাসপুকুরিয়া,446
+4098,Omarpur,উমারপুর,446
+4099,Sadia Chandpur,সদিয়া চাঁদপুর,446
+4100,Sthal,স্থল,446
+4101,Bhadraghat,ভদ্রঘাট,447
+4102,Jamtail,জামতৈল,447
+4103,Jhawail,ঝাঐল,447
+4104,Roy Daulatpur,রায়দৌলতপুর,447
+4105,Chalitadanga,চালিতাডাঙ্গা,448
+4106,Char Girish,চরগিরিশ,448
+4107,Gandail,গান্ধাইল,448
+4108,Kazipur,কাজিপুর সদর,448
+4109,Khas Rajbari,খাসরাজবাড়ী,448
+4110,Maijbari,মাইজবাড়ী,448
+4111,Mansur Nagar,মনসুর নগর,448
+4112,Natuar Para,নাটুয়ারপাড়া,448
+4113,Nishchintapur,নিশ্চিন্তপুর,448
+4114,Sonamukhi,সোনামুখী,448
+4115,Subhagachha,শুভগাছা,448
+4116,Tekani,তেকানী,448
+4117,Brahmagachha,ব্রহ্মগাছা,449
+4118,Chandaikona,চান্দাইকোনা,449
+4119,Dhamainagar,ধামাইনগর,449
+4120,Dhangora,ধানগড়া,449
+4121,Dhubil,ধুবিল,449
+4122,Ghurka,ঘুড়কা,449
+4123,Nalka,নলকা,449
+4124,Pangashi,পাঙ্গাসী,449
+4125,Sonakhara,সোনাখাড়া,449
+4126,Beltail,বেলতৈল,450
+4127,Gala,গালা,450
+4128,Garadaha,গাড়াদহ,450
+4129,Habibullahnagar,হাবিবুল্লাহ নগর,450
+4130,Jalalpur,জালালপুর,450
+4131,Kaijuri,কৈজুরী,450
+4132,Kayempure,কায়েমপুর,450
+4133,Khukni,খুকনী,450
+4134,Narina,নরিনা,450
+4135,Porjana,পোরজনা,450
+4136,Potajia,পোতাজিয়া,450
+4137,Rupabati,রূপবাটি,450
+4138,Sonatani,সোনাতনী,450
+4139,Baghbati,বাগবাটি,451
+4140,Bahuli,বহুলী,451
+4141,Chhongachha,ছোনগাছা,451
+4142,Kalia Haripur,কালিয়াহরিপুর,451
+4143,Khokshabari,খোকশাবাড়ী,451
+4144,Kowakhola,কাওয়াখোলা,451
+4145,Mesra,মেছড়া,451
+4146,Ratankandi,রতনকান্দি,451
+4147,Shialkul,শিয়ালকোল,451
+4148,Soydabad,সয়দাবাদ,451
+4149,Baruhas,বারুহাস,452
+4150,Deshigram,দেশীগ্রাম,452
+4151,Madhainagar,মাধাইনগর,452
+4152,Magura Binod,মাগুড়া বিনোদ,452
+4153,Naogaon,নওগাঁ,452
+4154,Saguna,সগুনা,452
+4155,Talam,তালম,452
+4156,Tarash,তাড়াশ সদর,452
+4157,Bangala,বাঙ্গালা,453
+4158,Borohor,বড়হর,453
+4159,Boropangashi,বড়পাঙ্গাসী,453
+4160,Durganagar,দুর্গা নগর,453
+4161,Hatikumrul,হাটিকুমরুল,453
+4162,Koyra,কয়রা,453
+4163,Mohanpur,মোহনপুর,453
+4164,Pancha Krushi,পঞ্চক্রোশী,453
+4165,Purnimagati,পূর্ণিমাগাতী,453
+4166,Ramkrishnapur,রামকৃষ্ণপুর,453
+4167,Salanga,সলঙ্গা,453
+4168,Salap,সলপ,453
+4169,Udhunia,উধুনিয়া,453
+4170,Ullaparasadar,উল্লাপাড়া সদর,453
+4171,Dakshin Badaghat,বাদাঘাট দক্ষিণ,454
+4172,Dhonpur,ধনপুর,454
+4173,Fatehpur,ফতেপুর,454
+4174,Palash,পলাশ,454
+4175,Sholukabad,সলুকাবাদ,454
+4176,Bhatgaon,ভাতগাঁও,455
+4177,Charmohalla,চরমহল্লা,455
+4178,Chhatak,ছাতক সদর,455
+4179,Dakshin Islampur,ইসলামপুর,455
+4180,Dular Bazar,দোলারবাজার,455
+4181,Gobindganjsyedergaon,গোবিন্দগঞ্জ-সৈদেরগাঁও,455
+4182,Jawar Bazar,জাউয়া বাজার,455
+4183,Kalaruka,কালারুকা,455
+4184,Khurmanorth,খুরমা উত্তর,455
+4185,Khurmasouth,খুরমা দক্ষিণ,455
+4186,Noarai,নোয়ারাই,455
+4187,Saila Afzalabad,ছৈলা আফজলাবাদ,455
+4188,Sing Chapair,সিংচাপইড়,455
+4189,Bhati Para,ভাটিপাড়া,456
+4190,Charnar Char,চরনারচর,456
+4191,Derai Sarmangal,দিরাই সরমঙ্গল,456
+4192,Jagaddal,জগদল,456
+4193,Karimpur,করিমপুর,456
+4194,Kulanj,কুলঞ্জ,456
+4195,Rafinagar,রফিনগর,456
+4196,Rajanagar,রাজানগর,456
+4197,Taral,তাড়ল,456
+4198,Bongshikundanorth,বংশীকুন্ডা উত্তর,457
+4199,Bongshikundasouth,বংশীকুন্ডা দক্ষিণ,457
+4200,Chamardani,চামরদানী,457
+4201,Dharmapasha,ধর্মপাশা সদর,457
+4202,Joysree,জয়শ্রী,457
+4203,Madhyanagar,মধ্যনগর,457
+4204,Paikurati,পাইকুরাটী,457
+4205,Selborash,সেলবরষ,457
+4206,Sukhairrajapurnorth,সুখাইড় রাজাপুর উত্তর,457
+4207,Sukhairrajapursouth,সুখাইড় রাজাপুর দক্ষিণ,457
+4208,Bangla Bazar,বাংলাবাজার,458
+4209,Bougla Bazar,বোগলাবাজার,458
+4210,Dakshin Dowarabazar,দোয়ারাবাজার,458
+4211,Duhalia,দোহালিয়া,458
+4212,Lakshmipur,লক্ষীপুর,458
+4213,Mannargaon,মান্নারগাঁও,458
+4214,Norsingpur,নরসিংপুর,458
+4215,Pandergaon,পান্ডারগাঁও,458
+4216,Surma,সুরমা,458
+4217,Asharkandi,আশারকান্দি,459
+4218,Chilauraholdipur,চিলাউড়া হলদিপুর,459
+4219,Kalkalia,কলকলিয়া,459
+4220,Mirpur,মীরপুর,459
+4221,Pailgaon,পাইলগাঁও,459
+4222,Patali,পাটলী,459
+4223,Raniganj,রানীগঞ্জ,459
+4224,Syedpurshaharpara,সৈয়দপুর শাহাড়পাড়া,459
+4225,Beheli,বেহেলী,460
+4226,Fenarbak,ফেনারবাক,460
+4227,Jamalganj North,জামালগঞ্জ উত্তর,460
+4228,Jamalganjsadar,জামালগঞ্জ সদর,460
+4229,Sachna Bazar,সাচনাবাজার,460
+4230,Vimkhali,ভীমখালী,460
+4231,Atgaon,আটগাও,462
+4232,Bahara,বাহারা,462
+4233,Habibpur,হবিবপুর,462
+4234,Sulla,শাল্লা সদর,462
+4235,Dorgapasha,দরগাপাশা,463
+4236,Joikolosh,জয়কলস,463
+4237,Paschimbirgaon,পশ্চিম বীরগাঁও,463
+4238,Paschimpagla,পশ্চিম পাগলা,463
+4239,Patharia,পাথারিয়া,463
+4240,Purbabirgaon,পূর্ব বীরগাঁও,463
+4241,Purbapagla,পূর্ব পাগলা,463
+4242,Shimulbak,শিমুলবাক,463
+4243,Gourararang,গৌরারং,464
+4244,Jahangirnagar,জাহাঙ্গীরনগর,464
+4245,Katair,কাঠইর,464
+4246,Kurbannagar(Aftabnagar),কুরবান নগর,464
+4247,Lakshmansree,লক্ষণশ্রী,464
+4248,Mohanpur,মোহনপুর,464
+4249,Mollapara,মোল্লাপাড়া,464
+4250,Rangar Char,রংগারচর,464
+4251,Surma,সুরমা,464
+4252,Balijuri,বালিজুরী,465
+4253,Bordalnorth,বড়দল উত্তর,465
+4254,Bordalsouth,বড়দল দক্ষিণ,465
+4255,Sreepurnorth,শ্রীপুর উত্তর,465
+4256,Sreepursouth,শ্রীপুর দক্ষিণ,465
+4257,Tahirpur,তাহিরপুর সদর,465
+4258,Uttar Badaghat,বাদাঘাট,465
+4259,Balaganj,বালাগঞ্জ,466
+4260,Boaljur Bazar,বোয়ালজুর,466
+4261,Dewan Bazar,দেওয়ান বাজার,466
+4262,Eastgouripur,পূর্ব গৌরীপুর,466
+4263,Eastpoilanpur,পূর্ব পৈলনপুর,466
+4264,Paschim Gauripur,পশ্চিম গৌরীপুর,466
+4265,Alinagar,আলীনগর,467
+4266,Charkhai,চরখাই,467
+4267,Dobhag,দুবাগ,467
+4268,Kurar Bazar,কুড়ারবাজার,467
+4269,Lauta,লাউতা,467
+4270,Mathiura,মাথিউরা,467
+4271,Mollahpur,মোল্লাপুর,467
+4272,Muria,মুড়িয়া,467
+4273,Sheola,শেওলা,467
+4274,Tilpara,তিলপাড়া,467
+4275,Alankari,অলংকারী,468
+4276,Bishwanath,বিশ্বনাথ,468
+4277,Dasghar,দশঘর,468
+4278,Daulatpur,দৌলতপুর,468
+4279,Deokalas,দেওকলস,468
+4280,Khazanchigaon,খাজাঞ্চী,468
+4281,Lama Kazi,লামাকাজী,468
+4282,Rampasha,রামপাশা,468
+4283,Ishakalas,ইসাকলস,469
+4284,Islampurpaschim,ইসলামপুর পশ্চিম,469
+4285,Islampurpurba,ইসলামপুর পূর্ব,469
+4286,Ranikhai Dakshin,দক্ষিন রনিখাই,469
+4287,Ranikhai Uttar,উত্তর রনিখাই,469
+4288,Telikhal,তেলিখাল,469
+4289,Daudpur,দাউদপুর,470
+4290,Jalalpur,জালালপুর,470
+4291,Kamal Bazar,কামালবাজার,470
+4292,Lala Bazar,লালাবাজার,470
+4293,Mogla Bazar,মোগলাবাজার,470
+4294,Mollargaon,মোল্লারগাঁও,470
+4295,Silam,সিলাম,470
+4296,Tetli,তেতলী,470
+4297,Fenchuganj,ফেঞ্চুগঞ্জ,471
+4298,Ghilachhara,ঘিলাছড়া,471
+4299,Maijgaon,মাইজগাঁও,471
+4300,Uttarfenchuganj,উত্তর ফেঞ্চুগঞ্জ,471
+4301,Uttarkushiara,উত্তর কুশিয়ারা,471
+4302,Bagha,বাঘা,472
+4303,Bhadeshwar,ভাদেশ্বর,472
+4304,Budbari Bazar,বুধবারীবাজার,472
+4305,Dhaka Dakshin,ঢাকাদক্ষিন,472
+4306,Fulbari,,472
+4307,Golapganj,,472
+4308,Lakshanaband,লক্ষনাবন্দ,472
+4309,Lakshmi Pasha,লক্ষ্মীপাশা,472
+4310,Shorifgonj,শরিফগঞ্জ,472
+4311,Uttar Bade Pasha,উত্তর বাদেপাশা,472
+4312,Westamura,পশ্চিম আমুরা,472
+4313,Daubari,ডৌবাড়ী,473
+4314,Fatehpur,ফতেপুর,473
+4315,Goainghat Sadar,গোয়াইনঘাট সদর,473
+4316,Lengura,লেঙ্গুড়া,473
+4317,Nandirgaon,নন্দিরগাঁও,473
+4318,Paschim Alirgaon,পশ্চিম আলীরগাঁও,473
+4319,Paschimjaflong,পশ্চিম জাফলং,473
+4320,Purbajaflong,পূর্ব জাফলং,473
+4321,Purbo Alirgaon,পূর্ব আলীরগাঁও,473
+4322,Rustampur,রুস্তমপুর,473
+4323,Towakul,তোয়াকুল,473
+4324,Charikata,চারিকাটা,474
+4325,Chiknagul,চিকনাগুল,474
+4326,Darbasta,দরবস্ত,474
+4327,Fatehpur,ফতেপুর,474
+4328,Jaintapur,জৈন্তাপুর,474
+4329,Nijpat,নিজপাট,474
+4330,Bara Chatul,বড়চতুল,475
+4331,Dakshin Banigram,দক্ষিন বানিগ্রাম,475
+4332,Jhingrabari,ঝিঙ্গাবাড়ী,475
+4333,Kanaighat,কানাইঘাট,475
+4334,Lakshiprashadpashim,লক্ষীপ্রাসাদ পশ্চিম,475
+4335,Lakshiprashadpurbo,লক্ষীপ্রাসাদ পূর্ব,475
+4336,Purba Dighirpar,দিঘিরপার পূর্ব,475
+4337,Rajaganj,রাজাগঞ্জ,475
+4338,Satbak (Paschim Dighirpar),সাতবাক,475
+4339,Burungabazar,বুরুঙ্গাবাজার,476
+4340,Doyamir,দয়ামীর,476
+4341,Goalabazar,গোয়ালাবাজার,476
+4342,Sadipur,সাদিরপুর,476
+4343,Tazpur,তাজপুর,476
+4344,Umorpur,উমরপুর,476
+4345,Usmanpur,উসমানপুর,476
+4346,Westpoilanpur,পশ্চিম পৈলনপুর,476
+4347,Hatkhola,হাটখোলা,477
+4348,Jalalabad,জালালাবাদ,477
+4349,Kandigaon,কান্দিগাও,477
+4350,Khadim Para,খাদিমপাড়া,477
+4351,Khadimnagar,খাদিমনগর,477
+4352,Mogalgaon,মোগলগাও,477
+4353,Tuker Bazar,টুকেরবাজার,477
+4354,Bara Thakuri,বারঠাকুরী,478
+4355,Barahal,বারহাল,478
+4356,Birasree,বিরশ্রী,478
+4357,Kajalshar,কাজলশার,478
+4358,Kashkanakpur,কসকনকপুর,478
+4359,Kholachhara,খলাছড়া,478
+4360,Manikpur,মানিকপুর,478
+4361,Sultanpur,সুলতানপুর,478
+4362,Zakiganj,জকিগঞ্জ,478
+4363,Basail,বাসাইল,479
+4364,Fulki,ফুলকি,479
+4365,Habla,হাবলা,479
+4366,Kanchanpur,কাঞ্চনপুর,479
+4367,Kaoaljani,কাউলজানী,479
+4368,Kashil,কাশিল,479
+4369,Aloa,আলোয়া,480
+4370,Arjuna,অর্জুনা,480
+4371,Falda,ফলদা,480
+4372,Gabsara,গাবসারা,480
+4373,Gobindasi,গোবিন্দাসী,480
+4374,Nikrail,নিকরাইল,480
+4375,Atia,আটিয়া,481
+4376,Delduar,দেলদুয়ার,481
+4377,Deuli,দেউলী,481
+4378,Dubail,ডুবাইল,481
+4379,Elasin,এলাসিন,481
+4380,Fazilhati,ফাজিলহাটি,481
+4381,Lauhati,লাউহাটি,481
+4382,Pathrail,পাথরাইল,481
+4383,Balibhadra,বলিভদ্র,482
+4384,Baniajan,বানিয়াজান,482
+4385,Birtara,বীরতারা,482
+4386,Dhopakhali,ধোপাখালী,482
+4387,Jadunathpur,যদুনাথপুর,482
+4388,Mushuddi,মুশুদ্দি,482
+4389,Paiska,পাইস্কা,482
+4390,Anehola,আনেহলা,483
+4391,Deopara,দেওপাড়া,483
+4392,Deulabari,দেউলাবাড়ী,483
+4393,Dhala Para,ধলাপাড়া,483
+4394,Digar,দিগড়,483
+4395,Dighalkandia,দিঘলকান্দি,483
+4396,Ghatail,ঘাটাইল,483
+4397,Jamuria,জামুরিয়া,483
+4398,Lakkhindar,লক্ষিন্দর,483
+4399,Lokerpara,লোকেরপাড়া,483
+4400,Rasulpur,রসুলপুর,483
+4401,Sagardighi,সাগরদিঘি,483
+4402,Sandhanpur,সন্ধানপুর,483
+4403,Sangrampur,সংগ্রামপুর,483
+4404,Alamnogor,আলমনগর,484
+4405,Dhopakandi,ধোপাকান্দি,484
+4406,Hadira,হাদিরা,484
+4407,Hemnagar,হেমনগর,484
+4408,Jhawail,ঝাওয়াইল,484
+4409,Mirzapur,মির্জাপুর,484
+4410,Nagda Simla,নগদাশিমলা,484
+4411,Balla,বল্লা,485
+4412,Bangra,বাংড়া,485
+4413,Bir Basunda,বীরবাসিন্দা,485
+4414,Dashokia,দশকিয়া,485
+4415,Durgapur,দুর্গাপুর,485
+4416,Gohaliabari,গোহালিয়াবাড়ী,485
+4417,Kok Dahara,কোকডহরা,485
+4418,Nagbari,নাগবাড়ী,485
+4419,Narandia,নারান্দিয়া,485
+4420,Paikara,পাইকড়া,485
+4421,Parki,পারখী,485
+4422,Sahadebpur,সহদেবপুর,485
+4423,Salla,সল্লা,485
+4424,Alokdia,আলোকদিয়া,486
+4425,Arankhola,অরণখোলা,486
+4426,Ausnara,আউশনারা,486
+4427,Golabari,গোলাবাড়ী,486
+4428,Mirjabari,মির্জাবাড়ী,486
+4429,Sholakuri,শোলাকুড়ি,486
+4430,কুড়াগাছা ইউনিয়,কুড়াগাছা ইউনিয়,486
+4431,কুড়ালিয়া ইউনিয়ন,কুড়ালিয়া,486
+4432,ফুলবাগচালা ইউনিয়ন,ফুলবাগচালা,486
+4433,বেরীবাইদ ইউনিয়ন,বেরীবাইদ,486
+4434,মহিষমারা ইউনিয়ন,মহিষমারা,486
+4435,Ajgana,আজগানা,487
+4436,Anaitara,আনাইতারা,487
+4437,Bahuria,বহুরিয়া,487
+4438,Banail,বানাইল,487
+4439,Banshtail,বাঁশতৈল,487
+4440,Baora,ভাওড়া,487
+4441,Bhatgram,ভাতগ্রাম,487
+4442,Fatehpur,ফতেপুর,487
+4443,Gorai,গোড়াই,487
+4444,Jamurki,জামুর্কী,487
+4445,Latifpur,লতিফপুর,487
+4446,Mahera,মহেড়া,487
+4447,Tarafpur,তরফপুর,487
+4448,Warshi,ওয়ার্শী,487
+4449,Bekra,বেকড়া আটগ্রাম,488
+4450,Bhadra,ভাদ্রা,488
+4451,Bharra,ভারড়া,488
+4452,Dhuburia,ধুবড়িয়া,488
+4453,Doptior,দপ্তিয়র,488
+4454,Goyhata,গয়হাটা,488
+4455,Mamudnagar,মামুদনগর,488
+4456,Mokhna,মোকনা,488
+4457,Nagarpur,নাগরপুর,488
+4458,Pakutia,পাকুটিয়া,488
+4459,Sahabatpur,সহবতপুর,488
+4460,Salimabad,সলিমাবাদ,488
+4461,Baharatoil,বহেড়াতৈল,489
+4462,Bahuria,বহুরিয়া,489
+4463,Bara Chaona,বড় চওনা,489
+4464,Dariapur,দাড়িয়াপুর,489
+4465,Gajaria,গজারিয়া,489
+4466,Hatea Rajbari,হতেয়া রাজাবাড়ী,489
+4467,Hatibandha,হাতীবান্ধা,489
+4468,Jadabpur,যাদবপুর,489
+4469,Kakrajan,কাকড়াজান,489
+4470,Kalia,কালিয়া,489
+4471,Baghil,বাঘিল,490
+4472,Danya,দাইন্যা,490
+4473,Gala,গালা,490
+4474,Gharinda,ঘারিন্দা,490
+4475,Hugra,হুগড়া,490
+4476,Kakua,কাকুয়া,490
+4477,Karatia,করটিয়া,490
+4478,Katuli,কাতুলী,490
+4479,Mahamudnagar,মাহমুদনগর,490
+4480,Mogra,মগড়া,490
+4481,Porabari,পোড়াবাড়ী,490
+4482,Silimpur,ছিলিমপুর,490
+4483,Amjankhore,আমজানখোর,491
+4484,Bhanor,ভানোর,491
+4485,Borobari,বড়বাড়ী,491
+4486,Boropalashbari,বড়পলাশবাড়ী,491
+4487,Charol,চারোল,491
+4488,Dhantala,ধনতলা,491
+4489,Duosuo,দুওসুও,491
+4490,Paria,পাড়িয়া,491
+4491,Amgaon,আমগাঁও,492
+4492,Bakua,বকুয়া,492
+4493,Bhaturia,ভাতুরিয়া,492
+4494,Dangi Para,ডাঙ্গীপাড়া,492
+4495,Gedura,গেদুড়া,492
+4496,Haripur,হরিপুর,492
+4497,Bairchuna,বৈরচুনা,493
+4498,Bhomradaha,ভোমরাদহ,493
+4499,Daulatpur,,493
+4500,Hajipur,,493
+4501,Jabarhat,জাবরহাট,493
+4502,Khangaon,খনগাঁও,493
+4503,Kosharaniganj,কোষারাণীগঞ্জ,493
+4504,Pirganj,পীরগঞ্জ,493
+4505,Saidpur,সৈয়দপুর,493
+4506,Sengaon,সেনগাঁও,493
+4507,Bachor,বাচোর,494
+4508,Dharmagarh,ধর্মগড়,494
+4509,Hossain Gaon,হোসেনগাঁও,494
+4510,Kashipur,কাশিপুর,494
+4511,Lehemba,লেহেম্বা,494
+4512,Nekmarad,নেকমরদ,494
+4513,Nonduar,নন্দুয়ার,494
+4514,Rator,রাতোর,494
+4515,Akcha,আকচা,495
+4516,Begunbari,বেগুনবাড়ী,495
+4517,Chilarang,চিলারং,495
+4518,Gareya,গড়েয়া,495
+4519,Jagannathpur,জগন্নাথপুর,495
+4520,Jamalpur,জামালপুর,495
+4521,Mohammadpur,মোহাম্মদপুর,495
+4522,Nargun,নারগুন,495
+4523,Rahimanpur,রহিমানপুর,495
+4524,Roypur,রায়পুর,495
+4525,Salandar,সালন্দর,495
+4526,Deuly,দেউলি,496
+4527,Maidanhata,ময়দানহাট্টা,496
+4528,Mokamtala,মোকামতলা,496
+4529,Sayedpur,সৈয়দপুর,496
+4530,Shibganj,শিবগঞ্জ,496
+4531,Basikpur,বশিকপুর,498
+4532,Chandrogonj,চন্দ্রগঞ্জ,498
+4533,Charshahi,চরশাহী,498
+4534,Dattapara,দত্তপাড়া,498
+4535,Digli,দিঘলী,498
+4536,Hazirpara,হাজিরপাড়া,498
+4537,Kusakhali,কুশাখালী,498
+4538,Mandari,মান্দারী,498
+4539,North Joypur,উত্তর জয়পুর,498
+4540,Akhanagar,আখানগর,499
+4541,Dholarhat,ঢোলারহাট,499
+4542,Rajagaon,রাজাগাঁও,499
+4543,Ruhea,রুহিয়া,499
+4544,Ruhiapashchim,রুহিয়া পশ্চিম,499
+4545,Senua,সেনুয়া,499
+4546,Auliapur,আউলিয়াপুর,500
+4547,Balia,বালিয়া,500
+4548,Baragaon,বড়গাঁও,500
+4549,Debipur,দেবীপুর,500
+4550,Sukhanpukhari,শুখানপুকুরী,500
+4551,Akubpur,আকুবপুর,501
+4552,Andicot,আন্দিকোট,501
+4553,Bangaraeast,বাঙ্গরা (পূর্ব),501
+4554,Bangarawest,বাঙ্গরা (পশ্চিম),501
+4555,Chapitala,চাপিতলা,501
+4556,Purbadaireast,পুর্বধৈইর (পুর্ব),501
+4557,Purbadairwest,পুর্বধৈইর (পশ্চিম),501
+4558,Ramachandrapurnorth,রামচন্দ্রপুর (উত্তর),501
+4559,Sreekail,শ্রীকাইল,501
+4560,Tanki,টনকী,501
+4561,Baganbazar,বাগান বাজার,502
+4562,Bhujpur,ভূজপুর,502
+4563,Dantmara,দাঁতমারা,502
+4564,Harualchari,হারুয়ালছড়ি,502
+4565,Narayanhat,নারায়নহাট,502
+4566,Suabil,সুয়াবিল,502
