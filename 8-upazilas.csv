@@ -1,0 +1,504 @@
+﻿id,name,name_bn,district_id
+1,Bagerhat Sadar,বাগেরহাট সদর,1
+2,Chitalmari,চিতলমারী,1
+3,Fakirhat,ফকিরহাট,1
+4,Kachua,কচুয়া,1
+5,Mollahat,মোল্লাহাট,1
+6,Mongla,মোংলা,1
+7,Morelganj,মোড়েলগঞ্জ,1
+8,Rampal,রামপাল,1
+9,Sharankhola,শরণখোলা,1
+10,Alikadam,আলীকদম,2
+11,Bandarban Sadar,বান্দরবান সদর,2
+12,Lama,লামা,2
+13,Naikkhongchhari,নাইক্ষ্যংছড়ি,2
+14,Rowangchhari,রোয়াংছড়ি,2
+15,Ruma,রুমা,2
+16,Thanchi,থানচি,2
+17,Amtali,আমতলী,3
+18,Bamna,বামনা,3
+19,Barguna Sadar,বরগুনা সদর,3
+20,Betagi,বেতাগী,3
+21,Patharghata,চারঘাট,3
+22,Taltali,তালতলি,3
+23,Agailjhara,আগৈলঝাড়া,4
+24,Babuganj,বাবুগঞ্জ,4
+25,Bakerganj,বাকেরগঞ্জ,4
+26,Banaripara,বানারীপাড়া,4
+27,Barishal Sadar (Kotwali),বরিশাল সদর (কোতোয়ালি),4
+28,Gaurnadi,গৌরনদী,4
+29,Hijla,হিজলা,4
+30,Mehendiganj,মেহেন্দিগঞ্জ,4
+31,Muladi,মুলাদী,4
+32,Ujirpur,মিরপুর,4
+33,Bhola Sadar,ভোলা সদর,5
+34,Borhanuddin,বোরহানউদ্দিন,5
+35,Charfasson,চরফ্যাশন,5
+36,Daulatkhan,দৌলতখান,5
+37,Lalmohan,লালমোহন,5
+38,Monpura,মনপুরা,5
+39,Tazumuddin,তজুমদ্দিন,5
+40,Adamdighi,আদমদিঘি,6
+41,Bogura Sadar,মাগুরা সদর,6
+42,Dhunat,ধুনট,6
+43,Dupchachia,দুপচাঁচিয়া,6
+44,Gabtali,গাবতলী,6
+45,Kahaloo,কাহালু,6
+46,Nandigram,নন্দিগ্রাম,6
+47,Sariakandi,সারিয়াকান্দি,6
+48,Shajahanpur,শাজাহানপুর,6
+49,Sherpur,শেরপুর,6
+50,Shibganj,শিবগঞ্জ,6
+51,Sonatala,সোনাতলা,6
+52,Akhaura,আখাউড়া,7
+53,Ashuganj,আশুগঞ্জ,7
+54,Banchharampur,বাঞ্ছারামপুর,7
+55,Bijoynagar,বিজয়নগর,7
+56,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,7
+57,Kasba,কসবা,7
+58,Nabinagar,নবীনগর,7
+59,Nasirnagar,নাসিরনগর,7
+60,Sarail,সরাইল,7
+61,Chandpur Sadar,চাঁদপুর সদর,8
+62,Faridganj,ফরিদগঞ্জ,8
+63,Haimchar,হাইমচর,8
+64,Hajiganj,হাজীগঞ্জ,8
+65,Kachua,কচুয়া,8
+66,Matlab Dakkhin,মতলব দক্ষিণ,8
+67,Matlab Uttar,মতলব উত্তর,8
+68,Shahrasti,শাহরাস্তি,8
+69,Bholahat,ভোলাহাট,9
+70,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,9
+71,Gomastapur,গোমস্তাপুর,9
+72,Nachole,নাচোল,9
+73,Shibganj,শিবগঞ্জ,9
+74,Anwara,আনোয়ারা,10
+75,Banshkhali,বাঁশখালী,10
+76,Boalkhali,বোয়ালখালী,10
+77,Chandanaish,চন্দনাইশ,10
+78,Fatikchhari,ফটিকছড়ি,10
+79,Hathazari,হাটহাজারী,10
+80,Karnaphuli,কর্ণফুলী,10
+81,Lohagara,লোহাগড়া,10
+82,Mirsarai,সরাইল,10
+83,Patiya,পটিয়া,10
+84,Rangunia,রাঙ্গুনিয়া,10
+85,Raozan,রাউজান,10
+86,Sandwip,সন্দ্বীপ,10
+87,Satkania,সাতকানিয়া,10
+88,Sitakunda,সীতাকুন্ড,10
+89,Alamdanga,আলমডাঙ্গা,11
+90,Chuadanga Sadar,চুয়াডাঙ্গা সদর,11
+91,Damurhuda,দামুড়হুদা,11
+92,Jibannagar,জীবননগর,11
+93,Chakaria,চকরিয়া,12
+94,Coxs Bazar Sadar,কক্সবাজার সদর,12
+95,Eidgaon,ঈদগাঁও,12
+96,Kutubdia,কুতুবদিয়া,12
+97,Maheshkhali,মহেশখালী,12
+98,Pekua,পেকুয়া,12
+99,Ramu,রামু,12
+100,Teknaf,টেকনাফ,12
+101,Ukhia,উখিয়া,12
+102,Adarsha Sadar,আদর্শ সদর,13
+103,Barura,বরুড়া,13
+104,Brahmanpara,ব্রাহ্মণপাড়া,13
+105,Burichang,বুড়িচং,13
+106,Chandina,চান্দিনা,13
+107,Chauddagram,চৌদ্দগ্রাম,13
+108,Daudkandi,দাউদকান্দি,13
+109,Debidwar,দেবিদ্বার,13
+110,Homna,হোমনা,13
+111,Laksam,লাকসাম,13
+112,Lalmai,লালমাই,13
+113,Manoharganj,মনোহরগঞ্জ,13
+114,Meghna,মেঘনা,13
+115,Muradnagar,মুরাদনগর,13
+116,Nangalkot,নাঙ্গলকোট,13
+117,Sadar Dakkhin,সদর দক্ষিণ,13
+118,Titas,তিতাস,13
+119,Dhamrai,ধামরাই,14
+120,Dohar,দোহার,14
+121,Keraniganj,কেরাণীগঞ্জ,14
+122,Nawabganj,নবাবগঞ্জ,14
+123,Savar,সাভার,14
+124,Birampur,বিরামপুর,15
+125,Birganj,বীরগঞ্জ,15
+126,Birol,বিরল,15
+127,Bochaganj,বোচাগঞ্জ,15
+128,Chirirbandar,চিরিরবন্দর,15
+129,Dinajpur Sadar,দিনাজপুর সদর,15
+130,Fulbari,ফুলবাড়ী,15
+131,Ghoraghat,ঘোড়াঘাট,15
+132,Hakimpur,হাকিমপুর,15
+133,Kaharole,কাহারোল,15
+134,Khansama,খানসামা,15
+135,Nababganj,নবাবগঞ্জ,15
+136,Parbatipur,পার্বতীপুর,15
+137,Alfadanga,আলফাডাঙ্গা,16
+138,Bhanga,ভাঙ্গা,16
+139,Boalmari,বোয়ালমারী,16
+140,Char Bhadrasan,চরভদ্রাসন,16
+141,Faridpur Sadar,ফরিদপুর সদর,16
+142,Madhukhali,মধুখালী,16
+143,Nagarkanda,নগরকান্দা,16
+144,Sadarpur,সদরপুর,16
+145,Saltha,সালথা,16
+146,Chhagalnaiya,ছাগলনাইয়া,17
+147,Daganbhuiyan,দাগনভূঞা,17
+148,Feni Sadar,ফেনী সদর,17
+149,Fulgazi,ফুলগাজী,17
+150,Parashuram,পরশুরাম,17
+151,Sonagazi,সোনাগাজী,17
+152,Fulchhari,ফুলছড়ি,18
+153,Gaibandha Sadar,গাইবান্ধা সদর,18
+154,Gobindaganj,গোবিন্দগঞ্জ,18
+155,Palashbari,পলাশবাড়ী,18
+156,Sadullapur,সাদুল্লাপুর,18
+157,Saghata,সাঘাটা,18
+158,Sundarganj,সুন্দরগঞ্জ,18
+159,Gazipur Sadar,গাজীপুর সদর,19
+160,Kaliakair,কালিয়াকৈর,19
+161,Kaliganj,কালীগঞ্জ,19
+162,Kapasia,কাপাসিয়া,19
+163,Sreepur,শ্রীপুর,19
+164,Gopalganj Sadar,গোপালগঞ্জ সদর,20
+165,Kashiani,কাশিয়ানী,20
+166,Kotalipara,কোটালীপাড়া,20
+167,Muksudpur,মুকসুদপুর,20
+168,Tungipara,টুংগীপাড়া,20
+169,Ajmiriganj,আজমিরীগঞ্জ,21
+170,Bahubal,বাহুবল,21
+171,Baniachong,বানিয়াচং,21
+172,Chunarughat,চুনারুঘাট,21
+173,Habiganj Sadar,হবিগঞ্জ সদর,21
+174,Lakhai,লাখাই,21
+175,Madhabpur,মাধবপুর,21
+176,Nabiganj,নবীগঞ্জ,21
+177,Shayestaganj,শায়েস্তাগঞ্জ,21
+178,Bakshiganj,বকশীগঞ্জ,22
+179,Dewanganj,দেওয়ানগঞ্জ,22
+180,Islampur,ইসলামপুর,22
+181,Jamalpur Sadar,জামালপুর সদর,22
+182,Madarganj,মাদারগঞ্জ,22
+183,Melandaha,মেলান্দহ,22
+184,Sarishabari,সরিষাবাড়ী,22
+185,Abhaynagar,অভয়নগর,23
+186,Bagharpara,বাঘারপাড়া,23
+187,Chaugachha,চৌগাছা,23
+188,Jashore Sadar,নাটোর সদর,23
+189,Jhikargachha,ঝিকরগাছা,23
+190,Keshabpur,কেশবপুর,23
+191,Manirampur,মণিরামপুর,23
+192,Sharsha,শার্শা,23
+193,Jhalokathi Sadar,ঝালকাঠি সদর,24
+194,Kanthalia,কাঠালিয়া,24
+195,Nalchhity,নলছিটি,24
+196,Rajapur,রাজাপুর,24
+197,Harinakundu,হরিণাকুন্ডু,25
+198,Jhenaidah Sadar,ঝিনাইদহ সদর,25
+199,Kaliganj,কালীগঞ্জ,25
+200,Kotchandpur,কোটচাঁদপুর,25
+201,Maheshpur,মহেশপুর,25
+202,Shailkupa,শৈলকুপা,25
+203,Akkelpur,আক্কেলপুর,26
+204,Joypurhat Sadar,জয়পুরহাট সদর,26
+205,Kalai,কালাই,26
+206,Khetlal,ক্ষেতলাল,26
+207,Panchbibi,পাঁচবিবি,26
+208,Dighinala,দিঘীনালা,27
+209,Guimara,গুইমারা,27
+210,Khagrachhari Sadar,খাগড়াছড়ি সদর,27
+211,Lakkhichhari,লক্ষ্মীছড়ি,27
+212,Mahalchhari,মহালছড়ি,27
+213,Manikchhari,ফটিকছড়ি,27
+214,Matiranga,মাটিরাঙ্গা,27
+215,Panchhari,পানছড়ি,27
+216,Ramgarh,রামগড়,27
+217,Batiaghata,বটিয়াঘাটা,28
+218,Dacope,দাকোপ,28
+219,Dighalia,কাঠালিয়া,28
+220,Dumuria,ডুমুরিয়া,28
+221,Koyra,কয়রা,28
+222,Paikgachha,চৌগাছা,28
+223,Phultala,ফুলতলা,28
+224,Rupsa,রূপসা,28
+225,Terokhada,তেরখাদা,28
+226,Austagram,অষ্টগ্রাম,29
+227,Bajitpur,বাজিতপুর,29
+228,Bhairab,ভৈরব,29
+229,Hossainpur,হোসেনপুর,29
+230,Itna,ইটনা,29
+231,Karimganj,করিমগঞ্জ,29
+232,Katiadi,কটিয়াদী,29
+233,Kishoreganj Sadar,কিশোরগঞ্জ সদর,29
+234,Kuliarchar,কুলিয়ারচর,29
+235,Mithamain,মিঠামইন,29
+236,Nikli,নিকলী,29
+237,Pakundia,পাকুন্দিয়া,29
+238,Tarail,তাড়াইল,29
+239,Bhurungamari,ভুরুঙ্গামারী,30
+240,Chilmari,চিলমারী,30
+241,Kurigram Sadar,কুড়িগ্রাম সদর,30
+242,Nageshwari,নাগেশ্বরী,30
+243,Phulbari,ফুলবাড়ী,30
+244,Rajarhat,রাজারহাট,30
+245,Rajibpur,চর রাজিবপুর,30
+246,Roumari,রৌমারী,30
+247,Ulipur,উলিপুর,30
+248,Bheramara,ভেড়ামারা,31
+249,Daulatpur,দৌলতপুর,31
+250,Khoksa,খোকসা,31
+251,Kumarkhali,কুমারখালী,31
+252,Kushtia Sadar,কুষ্টিয়া সদর,31
+253,Mirpur,মিরপুর,31
+254,Kamalnagar,কমলনগর,32
+255,Lakshmipur Sadar,লক্ষ্মীপুর সদর,32
+256,Raipur,রায়পুর,32
+257,Ramganj,রামগঞ্জ,32
+258,Ramgati,রামগতি,32
+259,Aditmari,আদিতমারী,33
+260,Hatibandha,হাতীবান্ধা,33
+261,Kaliganj,কালীগঞ্জ,33
+262,Lalmonirhat Sadar,লালমনিরহাট সদর,33
+263,Patgram,পাটগ্রাম,33
+264,Dasar,ডাসার,34
+265,Kalkini,কালকিনি,34
+266,Madaripur Sadar,মাদারীপুর সদর,34
+267,Rajoir,রাজৈর,34
+268,Shibchar,শিবচর,34
+269,Magura Sadar,মাগুরা সদর,35
+270,Mohammadpur,মহম্মদপুর,35
+271,Shalikha,শালিখা,35
+272,Sreepur,শ্রীপুর,35
+273,Daulatpur,দৌলতপুর,36
+274,Ghior,ঘিওর,36
+275,Harirampur,হরিরামপুর,36
+276,Manikganj Sadar,মানিকগঞ্জ সদর,36
+277,Saturia,সাটুরিয়া,36
+278,Shibalay,শিবালয়,36
+279,Singair,সিংগাইর,36
+280,Gangni,গাংনী,37
+281,Meherpur Sadar,মেহেরপুর সদর,37
+282,Mujibnagar,মুজিবনগর,37
+283,Baralekha,বড়লেখা,38
+284,Juri,জুড়ী,38
+285,Kamalganj,জামালগঞ্জ,38
+286,Kulaura,কুলাউড়া,38
+287,Moulvibazar Sadar,মৌলভীবাজার সদর,38
+288,Rajnagar,রাজনগর,38
+289,Sreemangal,শ্রীমঙ্গল,38
+290,Gazaria,গজারিয়া,39
+291,Louhajang,লৌহজং,39
+292,Munshiganj Sadar,মুন্সিগঞ্জ সদর,39
+293,Sirajdikhan,সিরাজদিখান,39
+294,Sreenagar,শ্রীনগর,39
+295,Tongibari,টংগীবাড়ি,39
+296,Bhaluka,ভালুকা,40
+297,Dhobaura,ধোবাউড়া,40
+298,Fulbaria,ফুলবাড়ীয়া,40
+299,Fulpur,ফুলপুর,40
+300,Gafargaon,গফরগাঁও,40
+301,Gouripur,গৌরীপুর,40
+302,Haluaghat,হালুয়াঘাট,40
+303,Ishwarganj,ঈশ্বরগঞ্জ,40
+304,Muktagachha,মুক্তাগাছা,40
+305,Mymensingh Sadar,ময়মনসিংহ সদর,40
+306,Nandail,নান্দাইল,40
+307,Tarakanda,তারাকান্দা,40
+308,Trishal,ত্রিশাল,40
+309,Atrai,আত্রাই,41
+310,Badalgachhi,বদলগাছী,41
+311,Dhamoirhat,ধামইরহাট,41
+312,Mahadebpur,মহাদেবপুর,41
+313,Manda,মান্দা,41
+314,Naogaon Sadar,নওগাঁ সদর,41
+315,Niamatpur,নিয়ামতপুর,41
+316,Patnitala,পত্নিতলা,41
+317,Porsha,পোরশা,41
+318,Raninagar,রাণীনগর,41
+319,Sapahar,সাপাহার,41
+320,Kalia,কালিয়া,42
+321,Lohagara,লোহাগড়া,42
+322,Narail Sadar,নড়াইল সদর,42
+323,Araihazar,আড়াইহাজার,43
+324,Bandar,বন্দর,43
+325,Narayanganj Sadar,নারায়নগঞ্জ সদর,43
+326,Rupganj,রূপগঞ্জ,43
+327,Sonargaon,সোনারগাঁ,43
+328,Belabo,বেলাবো,44
+329,Manohardi,মনোহরদী,44
+330,Narsingdi Sadar,নরসিংদী সদর,44
+331,Palash,পলাশ,44
+332,Raipura,রায়পুরা,44
+333,Shibpur,শিবপুর,44
+334,Bagatipara,বাগাতিপাড়া,45
+335,Baraigram,বড়াইগ্রাম,45
+336,Gurudaspur,গুরুদাসপুর,45
+337,Lalpur,লালপুর,45
+338,Naldanga,নলডাঙ্গা,45
+339,Natore Sadar,নাটোর সদর,45
+340,Singra,সিংড়া,45
+341,Atpara,আটপাড়া,46
+342,Barhatta,বারহাট্টা,46
+343,Durgapur,দুর্গাপুর,46
+344,Kalmakanda,কলমাকান্দা,46
+345,Kendua,কেন্দুয়া,46
+346,Khaliajuri,খালিয়াজুরী,46
+347,Madan,মদন,46
+348,Mohanganj,মোহনগঞ্জ,46
+349,Netrakona Sadar,নেত্রকোণা সদর,46
+350,Purbadhala,পূর্বধলা,46
+351,Dimla,ডিমলা,47
+352,Domar,ডোমার,47
+353,Jaldhaka,জলঢাকা,47
+354,Kishoreganj,কিশোরগঞ্জ সদর,47
+355,Nilphamari Sadar,নীলফামারী সদর,47
+356,Saidpur,ফরিদপুর,47
+357,Begumganj,বেগমগঞ্জ,48
+358,Chatkhil,চাটখিল,48
+359,Companiganj,কোম্পানীগঞ্জ,48
+360,Hatiya,পটিয়া,48
+361,Kabirhat,কবিরহাট,48
+362,Noakhali Sadar,নোয়াখালী সদর,48
+363,Senbag,সেনবাগ,48
+364,Sonaimuri,সোনাইমুড়ী,48
+365,Subarnachar,সুবর্ণচর,48
+366,Atgharia,আটঘরিয়া,49
+367,Bera,বেড়া,49
+368,Bhangura,ভাঙ্গুড়া,49
+369,Chatmohar,চাটমোহর,49
+370,Faridpur,ফরিদপুর,49
+371,Ishwardi,ঈশ্বরদী,49
+372,Pabna Sadar,পাবনা সদর,49
+373,Santhia,সাঁথিয়া,49
+374,Sujanagar,সুজানগর,49
+375,Atowari,আটোয়ারী,50
+376,Boda,বোদা,50
+377,Debiganj,দেবীগঞ্জ,50
+378,Panchagarh Sadar,পঞ্চগড় সদর,50
+379,Tetulia,তেতুলিয়া,50
+380,Bauphal,বাউফল,51
+381,Dashmina,দশমিনা,51
+382,Dumki,দুমকি,51
+383,Galachipa,গলাচিপা,51
+384,Kalapara,কলাপাড়া,51
+385,Mirzaganj,মির্জাগঞ্জ,51
+386,Patuakhali Sadar,পটুয়াখালী সদর,51
+387,Rangabali,রাঙ্গাবালী,51
+388,Bhandaria,ভান্ডারিয়া,52
+389,Indurkani,ইন্দুরকানী,52
+390,Kawkhali,কাউখালী,52
+391,Mathbaria,মঠবাড়ীয়া,52
+392,Nazirpur,নাজিরপুর,52
+393,Nesarabad (Swarupkathi),নেছারাবাদ (স্বরূপকাঠি),52
+394,Pirojpur Sadar,পিরোজপুর সদর,52
+395,Baliakandi,বালিয়াকান্দি,53
+396,Goalanda,গোয়ালন্দ,53
+397,Kalukhali,কালুখালী,53
+398,Pangsha,পাংশা,53
+399,Rajbari Sadar,রাজবাড়ী সদর,53
+400,Bagha,বাঘা,54
+401,Bagmara,বাগমারা,54
+402,Charghat,চারঘাট,54
+403,Durgapur,দুর্গাপুর,54
+404,Godagari,গোদাগাড়ী,54
+405,Mohanpur,লালমোহন,54
+406,Paba,পবা,54
+407,Puthia,পুঠিয়া,54
+408,Tanore,তানোর,54
+409,Baghaichhari,বাঘাইছড়ি,55
+410,Barkal,বরকল,55
+411,Belaichhari,বিলাইছড়ি,55
+412,Jurachhari,জুরাছড়ি,55
+413,Kaptai,কাপ্তাই,55
+414,Kawkhali,কাউখালী,55
+415,Langadu,লংগদু,55
+416,Naniarchar,নানিয়ারচর,55
+417,Rajasthali,রাজস্থলী,55
+418,Rangamati Sadar,রাঙ্গামাটি সদর,55
+419,Badarganj,মাদারগঞ্জ,56
+420,Gangachara,গংগাচড়া,56
+421,Kaunia,কাউনিয়া,56
+422,Mithapukur,মিঠাপুকুর,56
+423,Pirgachha,পীরগাছা,56
+424,Pirganj,পীরগঞ্জ,56
+425,Rangpur Sadar,রংপুর সদর,56
+426,Taraganj,বালাগঞ্জ,56
+427,Ashashuni,আশাশুনি,57
+428,Debhata,দেবহাটা,57
+429,Kalaroa,কলারোয়া,57
+430,Kaliganj,কালীগঞ্জ,57
+431,Satkhira Sadar,সাতক্ষীরা সদর,57
+432,Shyamnagar,শ্যামনগর,57
+433,Tala,তালা,57
+434,Bhedarganj,ভেদরগঞ্জ,58
+435,Damudya,ডামুড্যা,58
+436,Gosairhat,গোসাইরহাট,58
+437,Naria,নড়িয়া,58
+438,Shariatpur Sadar,শরিয়তপুর সদর,58
+439,Zajira,জাজিরা,58
+440,Jhenaigati,ঝিনাইগাতী,59
+441,Nakla,নকলা,59
+442,Nalitabari,নালিতাবাড়ী,59
+443,Sherpur Sadar,শেরপুর সদর,59
+444,Sreebardi,শ্রীবরদী,59
+445,Belkuchi,বেলকুচি,60
+446,Chouhali,চৌহালি,60
+447,Kamarkhanda,কামারখন্দ,60
+448,Kazipur,কাজীপুর,60
+449,Rayganj,রায়গঞ্জ,60
+450,Shahjadpur,শাহজাদপুর,60
+451,Sirajganj Sadar,সিরাজগঞ্জ সদর,60
+452,Tarash,তাড়াশ,60
+453,Ullapara,উল্লাপাড়া,60
+454,Bishwambharpur,বিশ্বম্ভরপুর,61
+455,Chhatak,ছাতক,61
+456,Derai,দিরাই,61
+457,Dharmapasha,ধর্মপাশা,61
+458,Dowarabazar,দোয়ারাবাজার,61
+459,Jagannathpur,জগন্নাথপুর,61
+460,Jamalganj,জামালগঞ্জ,61
+461,Madhyanagar,মধ্যনগর,61
+462,Shalla,শাল্লা,61
+463,Shantiganj,শান্তিগঞ্জ,61
+464,Sunamganj Sadar,সুনামগঞ্জ সদর,61
+465,Tahirpur,তাহিরপুর,61
+466,Balaganj,বালাগঞ্জ,62
+467,Beanibazar,বিয়ানীবাজার,62
+468,Bishwanath,বিশ্বনাথ,62
+469,Companiganj,কোম্পানীগঞ্জ,62
+470,Dakkhin Surma,দক্ষিণ সুরমা,62
+471,Fenchuganj,ফেঞ্চুগঞ্জ,62
+472,Golapganj,গোলাপগঞ্জ,62
+473,Gowainghat,গোয়াইনঘাট,62
+474,Jaintapur,জৈন্তাপুর,62
+475,Kanaighat,কানাইঘাট,62
+476,Osmaninagar,ওসমানী নগর,62
+477,Sylhet Sadar,সিলেট সদর,62
+478,Zakiganj,জকিগঞ্জ,62
+479,Basail,বাসাইল,63
+480,Bhuanpur,ভূঞাপুর,63
+481,Delduar,দেলদুয়ার,63
+482,Dhanbari,ধনবাড়ী,63
+483,Ghatail,ঘাটাইল,63
+484,Gopalpur,গোপালপুর,63
+485,Kalihati,কালিহাতী,63
+486,Madhupur,মধুপুর,63
+487,Mirzapur,মির্জাপুর,63
+488,Nagarpur,নাগরপুর,63
+489,Sakhipur,সখিপুর,63
+490,Tangail Sadar,টাঙ্গাইল সদর,63
+491,Baliadangi,বালিয়াডাঙ্গী,64
+492,Haripur,হরিপুর,64
+493,Pirganj,পীরগঞ্জ,64
+494,Ranishankail,রাণীশংকৈল,64
+495,Thakurgaon Sadar,ঠাকুরগাঁও সদর,64
+496,Mokamtola,মোকামতলা,6
+497,Matamuhuri,মাতামুহুরী,12
+498,Chandraganj,চন্দ্রগঞ্জ,32
+499,Ruhia,রুহিয়া,64
+500,Bhully,ভূল্লী,64
+501,Bangra,বাঙ্গরা,13
+502,Fatikchhari North,ফটিকছড়ি উত্তর,10
+503,South Gafargaon,দক্ষিণ গফরগাঁও,40
