@@ -1,4 +1,4 @@
-﻿id,name,name_bn,district_id
+id,name,name_bn,district_id
 1,Bagerhat Sadar,বাগেরহাট সদর,1
 2,Chitalmari,চিতলমারী,1
 3,Fakirhat,ফকিরহাট,1
@@ -19,7 +19,7 @@
 18,Bamna,বামনা,3
 19,Barguna Sadar,বরগুনা সদর,3
 20,Betagi,বেতাগী,3
-21,Patharghata,চারঘাট,3
+21,Patharghata,পাথরঘাটা,3
 22,Taltali,তালতলি,3
 23,Agailjhara,আগৈলঝাড়া,4
 24,Babuganj,বাবুগঞ্জ,4
@@ -30,7 +30,7 @@
 29,Hijla,হিজলা,4
 30,Mehendiganj,মেহেন্দিগঞ্জ,4
 31,Muladi,মুলাদী,4
-32,Ujirpur,মিরপুর,4
+32,Ujirpur,উজিরপুর,4
 33,Bhola Sadar,ভোলা সদর,5
 34,Borhanuddin,বোরহানউদ্দিন,5
 35,Charfasson,চরফ্যাশন,5
@@ -39,7 +39,7 @@
 38,Monpura,মনপুরা,5
 39,Tazumuddin,তজুমদ্দিন,5
 40,Adamdighi,আদমদিঘি,6
-41,Bogura Sadar,মাগুরা সদর,6
+41,Bogura Sadar,বগুড়া সদর,6
 42,Dhunat,ধুনট,6
 43,Dupchachia,দুপচাঁচিয়া,6
 44,Gabtali,গাবতলী,6
@@ -79,8 +79,8 @@
 78,Fatikchhari,ফটিকছড়ি,10
 79,Hathazari,হাটহাজারী,10
 80,Karnaphuli,কর্ণফুলী,10
-81,Lohagara,লোহাগড়া,10
-82,Mirsarai,সরাইল,10
+81,Lohagara,লোহাগাড়া,10
+82,Mirsarai,মীরসরাই,10
 83,Patiya,পটিয়া,10
 84,Rangunia,রাঙ্গুনিয়া,10
 85,Raozan,রাউজান,10
@@ -186,7 +186,7 @@
 185,Abhaynagar,অভয়নগর,23
 186,Bagharpara,বাঘারপাড়া,23
 187,Chaugachha,চৌগাছা,23
-188,Jashore Sadar,নাটোর সদর,23
+188,Jashore Sadar,যশোর সদর,23
 189,Jhikargachha,ঝিকরগাছা,23
 190,Keshabpur,কেশবপুর,23
 191,Manirampur,মণিরামপুর,23
@@ -211,16 +211,16 @@
 210,Khagrachhari Sadar,খাগড়াছড়ি সদর,27
 211,Lakkhichhari,লক্ষ্মীছড়ি,27
 212,Mahalchhari,মহালছড়ি,27
-213,Manikchhari,ফটিকছড়ি,27
+213,Manikchhari,মানিকছড়ি,27
 214,Matiranga,মাটিরাঙ্গা,27
 215,Panchhari,পানছড়ি,27
 216,Ramgarh,রামগড়,27
 217,Batiaghata,বটিয়াঘাটা,28
 218,Dacope,দাকোপ,28
-219,Dighalia,কাঠালিয়া,28
+219,Dighalia,দিঘলিয়া,28
 220,Dumuria,ডুমুরিয়া,28
 221,Koyra,কয়রা,28
-222,Paikgachha,চৌগাছা,28
+222,Paikgachha,পাইকগাছা,28
 223,Phultala,ফুলতলা,28
 224,Rupsa,রূপসা,28
 225,Terokhada,তেরখাদা,28
@@ -283,7 +283,7 @@
 282,Mujibnagar,মুজিবনগর,37
 283,Baralekha,বড়লেখা,38
 284,Juri,জুড়ী,38
-285,Kamalganj,জামালগঞ্জ,38
+285,Kamalganj,কমলগঞ্জ,38
 286,Kulaura,কুলাউড়া,38
 287,Moulvibazar Sadar,মৌলভীবাজার সদর,38
 288,Rajnagar,রাজনগর,38
@@ -352,13 +352,13 @@
 351,Dimla,ডিমলা,47
 352,Domar,ডোমার,47
 353,Jaldhaka,জলঢাকা,47
-354,Kishoreganj,কিশোরগঞ্জ সদর,47
+354,Kishoreganj,কিশোরগঞ্জ,47
 355,Nilphamari Sadar,নীলফামারী সদর,47
-356,Saidpur,ফরিদপুর,47
+356,Saidpur,সৈয়দপুর,47
 357,Begumganj,বেগমগঞ্জ,48
 358,Chatkhil,চাটখিল,48
 359,Companiganj,কোম্পানীগঞ্জ,48
-360,Hatiya,পটিয়া,48
+360,Hatiya,হাতিয়া,48
 361,Kabirhat,কবিরহাট,48
 362,Noakhali Sadar,নোয়াখালী সদর,48
 363,Senbag,সেনবাগ,48
@@ -387,7 +387,7 @@
 386,Patuakhali Sadar,পটুয়াখালী সদর,51
 387,Rangabali,রাঙ্গাবালী,51
 388,Bhandaria,ভান্ডারিয়া,52
-389,Indurkani,ইন্দুরকানী,52
+389,Zianagar,জিয়ানগর,52
 390,Kawkhali,কাউখালী,52
 391,Mathbaria,মঠবাড়ীয়া,52
 392,Nazirpur,নাজিরপুর,52
@@ -403,7 +403,7 @@
 402,Charghat,চারঘাট,54
 403,Durgapur,দুর্গাপুর,54
 404,Godagari,গোদাগাড়ী,54
-405,Mohanpur,লালমোহন,54
+405,Mohanpur,মোহনপুর,54
 406,Paba,পবা,54
 407,Puthia,পুঠিয়া,54
 408,Tanore,তানোর,54
@@ -417,14 +417,14 @@
 416,Naniarchar,নানিয়ারচর,55
 417,Rajasthali,রাজস্থলী,55
 418,Rangamati Sadar,রাঙ্গামাটি সদর,55
-419,Badarganj,মাদারগঞ্জ,56
+419,Badarganj,বদরগঞ্জ,56
 420,Gangachara,গংগাচড়া,56
 421,Kaunia,কাউনিয়া,56
 422,Mithapukur,মিঠাপুকুর,56
 423,Pirgachha,পীরগাছা,56
 424,Pirganj,পীরগঞ্জ,56
 425,Rangpur Sadar,রংপুর সদর,56
-426,Taraganj,বালাগঞ্জ,56
+426,Taraganj,তারাগঞ্জ,56
 427,Ashashuni,আশাশুনি,57
 428,Debhata,দেবহাটা,57
 429,Kalaroa,কলারোয়া,57
